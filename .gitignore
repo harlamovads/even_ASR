@@ -1,0 +1,11 @@
+# audio and archives: too heavy for git, and they are field recordings of consultants
+*.zip
+*.wav
+*.WAV
+*.mp3
+extracted/
+even_asr_dataset/clips/
+even_asr_splits/
+# caches
+__pycache__/
+.ipynb_checkpoints/

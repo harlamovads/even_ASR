@@ -1,0 +1,21 @@
+{
+ "test": [
+  "BTE",
+  "CNG",
+  "INE",
+  "KEP",
+  "LMP",
+  "PJI",
+  "SAN",
+  "TJE"
+ ],
+ "dev": [
+  "APA",
+  "BKV",
+  "CVS",
+  "KMN",
+  "SKE",
+  "TMN",
+  "XNN"
+ ]
+}
