@@ -1,0 +1,389 @@
+uid,consultants,seen_text,seen_translation,duration,hyp,ref
+eve_00139,"BTE,PJI",False,False,1.545,kašteki urekče,tartaki urǯim
+eve_00140,"BTE,PJI",False,False,1.942,ajawram bi eredei,bi ajawrəm ereddeji
+eve_00141,"BTE,PJI",False,True,2.154,gilapremi bašakan,in oronši inmašukan
+eve_00142,"BTE,PJI",False,False,1.544,dɨgɨngi deššule,dəɣəngidaštule
+eve_00143,"BTE,PJI",False,False,1.304,dejengida,dəɣəngidele
+eve_00144,"BTE,PJI",False,False,1.148,otili bakur,etikenmakan
+eve_00145,CNG,False,False,1.441,anɨ oronši,adɨ orolši
+eve_00146,CNG,False,False,1.2,umtəčan,umtɨčan
+eve_00147,CNG,False,False,1.847,mini emd'inni,ok i emd'inni
+eve_00148,CNG,False,False,2.841,irekle muturdiw,irekle mɨt ɵrd'ip
+eve_00149,CNG,False,False,1.532,irgɨčin kakolin,irrɵčin awanni
+eve_00150,CNG,False,False,0.945,bugelte,bulle
+eve_00151,CNG,False,False,0.7,budekeš,bodeku
+eve_00152,CNG,False,False,1.06,bi budiŋgaw,i bud'inne
+eve_00153,CNG,False,False,2.481,noŋar dɨden bod'ip noŋar,noŋartan bud'ir
+eve_00154,CNG,False,False,5.69,bi bakəldariwu abakaldunariw mušon,bi arč arčamkanariwu nuji
+eve_00155,CNG,False,False,2.327,orol urriten noŋkanariten,orol urriten oŋkanariten
+eve_00156,CNG,False,True,1.282,tokrariš ilu,takrariš il'u
+eve_00157,CNG,False,False,1.342,gibidde millu,bi dibeddem il'u
+eve_00158,CNG,False,False,2.368,unkanəč debəddər,bi unkanɨč dibeddem
+eve_00159,CNG,False,False,2.063,onkand'i debəddəm,unkand'i d'ibeddem
+eve_00160,CNG,False,False,1.967,bi mo miroddem,bi momireddem
+eve_00161,CNG,False,False,1.723,temčiddem momid'i,temčiddem momid'i
+eve_00162,CNG,False,False,2.606,noŋan tenin momid'i,noŋan tenen momid'i
+eve_00163,CNG,False,False,2.905,bi moč teniwu,bi moč tenewu
+eve_00164,CNG,False,True,2.984,noŋan ušiŋdarin d'ollu,noŋan ušiŋdarin d'olu
+eve_00165,CNG,True,True,1.324,noŋan d'oldarin,noŋan d'oldarin
+eve_00166,CNG,False,True,1.445,d'ola d'oldarin,d'olč d'oldarin
+eve_00167,CNG,True,False,1.364,moč ulerin,moč ulerin
+eve_00168,CNG,False,False,0.983,moldarin,moldarin
+eve_00169,CNG,False,False,1.002,awaddɨw,awaddɨw
+eve_00170,CNG,False,False,2.548,ekənni aaddan awaddɨw,ekenni awaddɨn awaddɨw
+eve_00171,CNG,False,False,3.525,ekenni kuŋaŋi awaddilbu,ekenni kuŋani awaddɨlbə
+eve_00172,CNG,False,False,2.929,awaddɨlbə akanni geletedden,awaddɨlbə akanni geleteddən
+eve_00173,CNG,False,False,2.704,akadmer geletedden awaddilbə,akadmar geleteddən awaddɨlbə
+eve_00174,CNG,False,True,4.07,oromŋe beɣdarin orom,oromŋe begderin orom
+eve_00175,CNG,False,True,2.023,oromŋə begdečewen,oromŋe begdečewen
+eve_00176,CNG,False,False,2.928,etikan alačidden kuŋaŋi,atikan alačeddən kuŋani
+eve_00177,CNG,False,False,4.491,van'a beleddən ašatkandu,van'a beleddən ašatkandu
+eve_00178,CNG,False,False,4.531,bi aram ašatkam beliddɨ van'adu,bi aram ašatkam beleddɨ van'adu
+eve_00179,CNG,False,False,1.886,beliddɨw van'adu,beleddɨw van'adu
+eve_00180,CNG,False,False,0.861,nimkaŋi,nimkani
+eve_00181,CNG,False,False,3.77,etikan girkaddin d'utki nimkanilkan,etikan girkaddɨn d'utkij nimkanɨlkan
+eve_00182,CNG,False,False,1.803,orondašnin selotki,orondašnen selotki
+eve_00183,CNG,False,False,1.945,ŋindašnin eu,ŋindašnen selotki
+eve_00184,CNG,False,False,1.963,bujurin munnukam,bujurin munnukam
+eve_00185,CNG,True,False,1.421,munnukamarin,munnukamarin
+eve_00186,CNG,False,False,2.286,noŋan ečim aramən nukam,noŋan ič mare munnukan
+eve_00187,CNG,False,False,5.373,bej manarin munnukan turkurin maŋa,bej manarin munnukan no turkurin maŋa
+eve_00188,CNG,False,False,1.706,manarin mannukam,manarin munnukam
+eve_00189,CNG,False,False,1.405,munnukamanarin,munnukamanarin
+eve_00190,CNG,False,False,2.865,noŋan telenerin,noŋan telinarin
+eve_00191,CNG,False,False,2.766,noŋan manarin mannukan magazintaki,noŋan manarin munnukam magazinteki
+eve_00192,CNG,False,False,0.821,gad'irin,gadɨrin
+eve_00193,CNG,False,False,1.727,mannukan unijerin,munnukan nijarin
+eve_00194,CNG,False,False,1.264,č'aiw gadirin,čaiv gadirin
+eve_00195,CNG,False,False,1.666,čaiŋgai gaderi,čaiŋgai gadirin
+eve_00196,CNG,False,False,2.263,aimarin čaniŋgaj,ajmarin ga čaiŋgai
+eve_00197,CNG,False,False,1.024,anidaj,anidaj
+eve_00198,CNG,False,True,1.184,animšəldən,animšanddən
+eve_00199,CNG,False,False,2.604,oleg beririn n'ončam moram,oleg beririn n'ončaw muram
+eve_00200,CNG,False,False,1.763,bakčawan antuan,bakčawan anton
+eve_00201,CNG,False,False,1.184,etikend'im,etikand'im
+eve_00202,CNG,False,True,2.548,uličan gojunɨn munnukam,uličan gojunnɨn munnukam
+eve_00203,CNG,False,False,1.543,n'eneli turkitki,ɵneneli turkitki
+eve_00204,CNG,False,False,0.862,elekke,elekke
+eve_00205,CNG,False,False,4.724,murundarin nasabalɨ ŋindarin,orondarin murundarin ŋindarin
+eve_00206,CNG,False,False,1.041,melderin,elderin
+eve_00207,CNG,False,False,2.544,noŋan urrin n'učattu,noŋan urrin n'učatki
+eve_00208,CNG,False,False,1.767,bej uličamidden,bej uličamidden
+eve_00209,CNG,False,False,1.512,goru ličamiddə,goru uličamidden
+eve_00210,CNG,False,False,1.745,goru uličamašen,goru uličamašen
+eve_00211,CNG,True,False,1.581,uličan umnurukanarin,uličan munnukamirin
+eve_00212,CNG,False,False,1.121,molidden,molidden
+eve_00213,CNG,False,False,1.602,čakačiddɨn mow,čakačidden mow
+eve_00214,CNG,False,False,1.281,bej molɨddɨwu,bi moliddewu
+eve_00215,CNG,False,False,1.423,bu elgečiddu,bu ilgečiddu
+eve_00216,CNG,False,True,1.477,ešni bore,wɨšniburre
+eve_00217,CNG,False,True,1.064,uličan minarin,uličaminarin
+eve_00218,CNG,False,False,2.144,maŋazintaki tebekilarin,magazinteki tebekilerin
+eve_00219,CNG,True,False,3.128,ašatkan mol'arin,ašatkan mɵlarin
+eve_00220,CNG,False,False,1.564,unijarin mo,unijarin mɵw
+eve_00221,CNG,False,False,1.084,gadirinmo,gaderin mɵw
+eve_00222,CNG,False,False,1.522,ollɨwu nijarin,ollɨw unijarin
+eve_00223,CNG,False,False,2.824,noŋartan ollaw bejčidd'iš,noŋartan olləw bɨjčidd'ir
+eve_00224,CNG,False,True,3.217,bbi ešəm maša bišin,bi ešəm maša bišə
+eve_00225,CNG,False,False,5.145,i ešənniš aša bišə i bišenni ašatkan,i ešənni aši bišə i bišenni ašatkan
+eve_00226,CNG,False,False,3.738,bi oroč ešni bi čajčeba,i orəč ešni bi čajčiba
+eve_00227,CNG,False,False,1.324,i oroč bišenni,i orəč bišenni
+eve_00228,CNG,False,False,2.308,ešni bi tajčeba bišim,ešni bi čajčiba bišem
+eve_00229,CNG,False,False,1.763,ešni n'umči,ešni i n'uči
+eve_00230,CNG,False,True,1.358,ŋi bišenni,ŋi bišenni
+eve_00231,CNG,False,False,1.043,ŋi bešeni,ŋi bišenni
+eve_00232,CNG,False,True,1.072,erek marad,erek marat
+eve_00233,CNG,False,False,1.144,erek marat,erek marat
+eve_00234,INE,False,False,0.661,ekmu,ekmu
+eve_00235,INE,False,True,0.721,ekken,ekɨn
+eve_00236,INE,False,True,0.741,menne,memme
+eve_00237,INE,False,True,0.681,akkəm,akɨn
+eve_00238,INE,False,False,0.722,kolakən,qoqa
+eve_00239,INE,False,False,1.023,udɨnd'idɨn,udɨnd'idɨn
+eve_00240,INE,False,False,1.783,i mel dɨdin,imɨnd'idɨn
+eve_00241,INE,False,False,0.681,eden,edən
+eve_00242,INE,False,False,1.162,tɨk nul'ten,tik nulten
+eve_00243,INE,False,False,1.083,nul'tedden,n'ulteddɨn
+eve_00244,INE,False,False,2.949,bik aje i neŋlin,tik aje ineŋin
+eve_00245,INE,False,False,1.557,pik ilŋen,tik iŋine
+eve_00246,INE,False,False,1.445,eŋenike,iŋinikeee
+eve_00247,INE,False,False,0.821,banmari,tanmari
+eve_00248,INE,False,False,3.77,bakčenadip ile tɨgɨčigd'ip,bakčinad'ip ile tɨɣɨčidd'ip
+eve_00249,INE,False,False,2.207,ok urdišən abdajtaki,ok urd'iš anawgajteki
+eve_00250,INE,False,False,1.202,tɨmin akla,timiniqla
+eve_00251,INE,False,False,0.741,nište,n'efte
+eve_00252,INE,False,False,1.144,nirtɨkeken,n'eftekeken
+eve_00253,INE,False,False,0.962,bej gete,bejkeken
+eve_00254,INE,False,False,4.006,tekčene urrin urekčenteki,tɨkčine urrin urekčenteki
+eve_00255,INE,False,False,3.185,erekčendula girkawatten,urekčendula girkawatten
+eve_00256,INE,False,False,1.362,bi bišim bujdu,bi bišɨm bujdu
+eve_00257,INE,False,False,1.462,bi bešim buila,bi bišim bujla
+eve_00258,INE,False,False,3.245,bi čakabuttiwu deweni bujula,bi čakabuttɨwu deweni bujla
+eve_00259,INE,False,False,2.304,oron bɨriptɨn buila,oron bɨliptɨn bujla
+eve_00260,INE,False,False,3.205,bi tɨɣəčind'im tedekele,bi tɨgɨčɨdd'im tedekele
+eve_00261,INE,False,True,2.284,bula n'oča iddin,bujla n'uče iddɨn
+eve_00262,INE,False,False,4.446,awlandula iddin n'uče,awlandula iddɨn n'uče
+eve_00263,INE,False,False,3.185,awlandula bišni noča,awlandula bišni n'uče
+eve_00264,INE,False,False,1.562,bu maskvaduk,bu moskvaduk
+eve_00265,INE,False,False,2.043,bi tamčatkala,bi kamčatkala
+eve_00266,INE,False,False,1.863,bi anawgaj dula,bi anawgajdula
+eve_00267,INE,False,False,2.464,bi bi d'im anaw gajdu,bi bidd'im anawgajdu
+eve_00268,INE,False,False,1.483,noŋən ele bišen,noŋan ele bišin
+eve_00269,INE,False,False,4.787,min diblewu eotten šaladil nikla,min d'iblewu ilɨtten holodil'nikla
+eve_00270,INE,False,False,5.688,min n'oɣe olapčiten enewgajdula,min n'ulle ulaptɨtɨn anawgajdula
+eve_00271,INE,False,False,4.106,min ŋinawu ovaptɨn enagajdula,min ŋin ulaptɨn anawgajdula
+eve_00272,INE,False,False,3.265,ŋinɨwu ulapten tulle,min ŋin ulaptɨn tulle
+eve_00273,INE,False,False,2.985,tobor munwu rele,tobor muŋgurɨle
+eve_00274,INE,False,False,1.763,tolbor turkiwor,tobor turkirala
+eve_00275,INE,False,False,3.946,tobor tikrin imənnəla,tobor tɨkrin imɨnnɨla
+eve_00276,INE,False,False,2.284,tobor emənnəla dɨščin,tobor imɨnnɨla dɨščin
+eve_00277,INE,False,False,2.063,diblile bišni tak,d'iblile bišni tak
+eve_00278,INE,False,False,3.005,mu dulila bišni olla,mu dolila bišni olla
+eve_00279,INE,False,True,3.205,okatla bišni olla,okatla bišni olla
+eve_00280,INE,False,False,3.565,bi dɨščiddem imennəla,bi dɨščiddɨm imɨnnɨla
+eve_00281,INE,False,False,4.287,noŋan dɨščidden emenula,noŋan dɨščɨddɨn imɨnnɨla
+eve_00282,INE,False,False,4.567,bu d'urid'ur dɨščiddep imenula,bu d'urid'ur dɨščiddɨp imɨnnɨla
+eve_00283,INE,False,False,0.9,orriŋli,urli
+eve_00284,INE,False,False,0.58,d'ur,d'ur
+eve_00285,INE,False,False,1.441,bu iwənəč,bu ilɨnɨč
+eve_00286,INE,False,False,1.481,bu ilnad'ur,bu ilnəd'ur
+eve_00287,INE,False,False,1.541,gali uddɨw,gali untəw
+eve_00288,INE,False,False,3.867,gir kolgir geləw mo,ed'i kolgir gilləw mu
+eve_00289,INE,False,False,1.06,ed'i kollɨ,ed'i kolla
+eve_00290,INE,False,False,4.282,gnikold'in gelšəwbu,ed'i kollɨ gillšəw mu
+eve_00291,INE,False,False,1.501,kemene emŋenni,tɨməna emŋenni
+eve_00292,INE,False,False,2.941,temina ŋinteki emŋedu,tɨməna minteki emŋenni
+eve_00293,INE,False,False,2.301,aič otaran bide,ai č ottaran bidden
+eve_00294,INE,False,False,1.361,čaša orger,čaš ɵrger
+eve_00295,INE,False,False,2.041,saš koplečidger,čaš koplečitger
+eve_00296,INE,False,False,2.482,aje kotaram bide,aje ottaran biden
+eve_00297,INE,False,False,2.181,čaš emedlile aič,čaš emɨdlille aič
+eve_00298,INE,False,False,1.441,akgakmiddli,abgar bidlille
+eve_00299,INE,False,False,1.481,biddli abgarəč,bidli abgarɨč
+eve_00300,INE,False,False,1.381,awgar bid gen,abgar bidŋenni
+eve_00301,INE,False,False,1.741,jaw tolan ekeddiš,jaw tala nɨkɨddəš
+eve_00302,INE,False,False,1.542,urli tartaki,urli tartəki
+eve_00303,INE,False,False,1.362,urli əwəški,urli awuški
+eve_00304,INE,False,False,1.28,urli toleške,urli toleški
+eve_00305,INE,False,False,1.24,urni čaški,urli čaški
+eve_00306,INE,False,False,1.361,urgd'im tulin,urdim tulli
+eve_00307,INE,False,False,2.421,i urli tuleški,i urli tuleški
+eve_00308,INE,False,False,4.083,i urdəkə duleški bi alameddɨwu,i urdəkəš tuleški bi aŋanɨddɨwu
+eve_00309,INE,False,False,2.141,timina or ŋenni duleški,tɨməna i urŋenni tuleški
+eve_00310,INE,False,False,2.001,temina bidd'init tollle,tɨməna bid'inne tulle
+eve_00311,INE,False,False,0.9,ɵrnelle,urlille
+eve_00312,INE,False,False,0.76,urud'iš,urd'iš
+eve_00313,INE,False,False,1.241,oraŋ ŋešrin,urŋešen
+eve_00314,INE,False,False,6.163,i tɨmena urdinni koetnaǯi kojenaǯiš orom,i tɨməna urd'inne koetned'iš oraw
+eve_00315,INE,False,False,1.12,ewəškimne,əwuški əmne
+eve_00316,INE,False,False,1.781,bojetli aməške,koetli aməški
+eve_00317,INE,False,False,0.86,n'ončeri,n'ončeri
+eve_00318,INE,False,False,2.823,oron n'ončirin,oran n'ončerɨn
+eve_00319,INE,False,False,1.601,oron n'ončašlin,oran n'ončešni
+eve_00320,INE,False,False,1.121,n'ulgidgeli,n'ulgešli
+eve_00321,INE,False,False,1.0,nimalgadli,n'ulgedli
+eve_00322,INE,False,False,0.9,nulgidli,n'ulgegreli
+eve_00323,INE,False,False,4.462,n'ulgadle tiel erečinni,n'ulgedli tɨtel urečinne
+eve_00324,INE,False,False,3.442,id'i kolla uksemu,ed'i kolle uksimu
+eve_00325,INE,False,False,1.519,bid'i tebekiw kolaw,ed'i tebekiw kolle
+eve_00326,INE,False,False,1.39,nigen kola,ineken kolle
+eve_00327,INE,False,False,1.421,enɨken urre,ineken urre
+eve_00328,INE,False,False,1.601,eniken kolarə,ineken kollərɨ
+eve_00329,INE,False,False,1.044,onŋuŋd'ip,on gɵndip
+eve_00330,INE,False,True,3.405,anton ewrin orekčenduk,anton ewrin urekčenduk
+eve_00331,INE,False,False,3.268,kuŋa urin d'utkinuč upkučetki,kuŋa ɵrrin d'utkinuč upkučetki
+eve_00332,INE,False,True,4.608,noŋan urrin toŋergič d'utkitki,noŋan ɵrrin tɵnergič d'utkii
+eve_00333,INE,False,False,2.162,l'oša tɨkrɨn tɨɣen mejduk,l'oša tɨkrin tegenmejduk
+eve_00334,INE,False,False,5.591,olekdumen urrin krešatki nan taduk tikrin,oleg ɵrrin krɨšatki n'an taduk tɨkrin
+eve_00335,INE,False,False,3.948,ekele uidde noŋan tala nedin ulləw,ekele ujudden noŋan tala neri ulliv
+eve_00336,INE,False,False,4.433,noŋan n'urin toleški n'an ŋinəw debliken,noŋan n'ɵrin tolleški nan ŋinu deblikan
+eve_00337,INE,False,False,2.848,nan dibləw borin ŋindu,nan debl'u bɵrin ŋindu
+eve_00338,INE,False,True,3.048,ŋim etikenen bejduk,ŋin etɨkenɨn bejduk
+eve_00339,INE,False,False,3.364,bu ittɨwun anin builagduk,bu ittɨwun anin builagduk
+eve_00340,INE,False,False,2.597,girkawatnadip gotla,girkawatnaǯip nogdak
+eve_00341,INE,False,True,3.725,bi ešem maša biši bi tekčele,bi ešəm maša biši bi tekčene
+eve_00342,INE,False,False,3.108,erek ijak maša erek tekčen,erek iak maša erek tekčene
+eve_00343,INE,False,False,1.845,erek jak maša bišin,erek iak maša bišin
+eve_00344,INE,False,True,3.25,erek iak maša bišen erek tekčene,erek iak maša bišin erek tekčene
+eve_00345,INE,False,True,1.615,erek taša iin,erek saša bišin
+eve_00346,INE,False,False,1.663,minŋi ačča murəm,minŋi ačča murən
+eve_00347,INE,False,False,2.467,minŋi binni muram,minŋi binni murən
+eve_00348,INE,False,True,1.596,minŋi binni oral,minŋi binni murəl
+eve_00349,INE,False,True,1.606,minŋimural binni,minŋi murəl binni
+eve_00350,INE,False,True,1.44,minŋi mural bišni,minŋi murəl bišni
+eve_00351,INE,False,True,2.657,min d'ur mural biš,min ǯur murəl biš
+eve_00352,INE,False,True,3.1,erek ešni min uǯ'in bišli,erek ešni min uǯin bišni
+eve_00353,INE,False,True,1.799,erekk ešni minud'in,erek ešni min uǯin
+eve_00354,INE,False,False,2.886,ešnei bi ičiwu tala biši,ešni bi ečiwu tala bišə
+eve_00355,INE,False,False,3.572,nonŋan ešnite noŋan anŋan biši,mindu ešni tunŋan anŋan bišə
+eve_00356,INE,False,False,3.248,mindɨm d'ormer anŋanɨn,mindu ǯor m'ar anŋanən
+eve_00357,INE,False,True,2.629,tarakie kutkaduk emnin,tarak iakutskaduk emnin
+eve_00358,INE,False,False,4.111,iče noŋan emnin epkudal maskladuk,ečə noŋan emnin moskvaduk
+eve_00359,INE,False,True,0.66,čaji,čai
+eve_00360,INE,False,False,2.147,ittiwu oje irkarbəw,ittiwu oja irkarbəw
+eve_00361,INE,False,False,1.103,baram dimtɨ,barəm ǯiptə
+eve_00362,INE,False,True,1.728,menii uwuški,menei uwuški
+eve_00363,KEP,False,False,3.37,anton magazin tɨkurian iman ola urn,anton magazintək urrin n'an elgele imannaləwrin
+eve_00364,KEP,False,False,1.702,el'gdu timunalar,elgele imannaləwrin
+eve_00365,KEP,False,False,1.102,ai kawda,aikaɣdə
+eve_00366,KEP,False,False,2.587,antondulaj kawdaj munuddant,antondula aikaɣdə mun udanət
+eve_00367,KEP,False,False,0.961,təwlidar,təwlid'ak
+eve_00368,KEP,False,False,1.303,tewlašitən,təwl'ašiten
+eve_00369,KEP,False,False,1.121,tewliddə,təwliddə
+eve_00370,KEP,False,False,2.444,erek ajawn uliniddaje,erek ajawrən ul'neddaje
+eve_00371,KEP,False,False,3.382,bi iriwu bujlale andu lawariwu,bi irriwu bujla nan udalawriwu
+eve_00372,KEP,False,False,1.023,boɣənnɨn,buɣannin
+eve_00373,KEP,False,False,1.462,ilkanudalawriten,ilkan udalawriten
+eve_00374,KEP,False,False,2.908,tala udandiddən gelen ultɨn,tala udand'idən eleš n'ul'ten
+eve_00375,KEP,False,False,3.864,ereli bodandiddən mindule n'ultɨn,erele udand'idən mindu n'ulten
+eve_00376,KEP,False,False,1.423,baitkičiddən,baikəčəddən
+eve_00377,KEP,False,False,1.222,bai awariwu,bailəwriwu
+eve_00378,KEP,False,False,2.516,babuškulgimirin dibdinnə,babuška ulgimirin ǯebǯinni
+eve_00379,KEP,False,False,3.165,maksim gərbəttən mərgəč bišni,maksim gerbuten men mergəč bišni
+eve_00380,KEP,False,True,2.517,aka mergətten en merget bišei,maksim mərgətən men merget bišije
+eve_00381,KEP,False,False,2.446,tarad'iddauriwu orom,tarədit ǯawriwu orom
+eve_00382,KEP,False,False,2.048,bi awačan dipkiniwu,bi awajəčanǯi epkaniwu
+eve_00383,KEP,False,True,1.166,umən iluk,umən'iluk
+eve_00384,KEP,False,True,3.376,bu gul'dariwun buški ordawər,bu guldariwun bujuški ɵrdawər
+eve_00385,KEP,False,True,1.136,ŋišariwu,nišariwu
+eve_00386,KEP,False,False,1.163,erek iakbi,erek jak bi
+eve_00387,KEP,False,True,1.537,kuŋa d'uunnon,ǯuɣenon
+eve_00388,KEP,False,False,3.465,asloaladaki ednoddɨn,sodaki ednotten
+eve_00389,KEP,False,True,1.734,ešuw bu gawatte,əšu bu gowattə
+eve_00390,KEP,False,True,7.175,i erak ŋulan'ač awlačinnə ešni minŋi čulba n awan,i erek ŋulan'ač awəlačinni ešni minŋi čulban'a awən
+eve_00391,KEP,False,False,2.313,ešni min kawu ŋulen'a biši,ešni min awəmu ŋulan'a bišə
+eve_00392,KEP,False,False,4.144,ešne ulen'a biš awmu čulban'a,ešni ŋulan'a biš awəmu čulban'a
+eve_00393,KEP,False,True,2.093,jak ŋulin'amu sulban'a,jak ŋulan'a awəmu čulban'a
+eve_00394,KEP,False,False,3.451,noŋan jakəɣni tarba mərgəč,noŋan jak eŋi tarbə mərgəč
+eve_00395,KEP,False,True,3.271,tiniwŋən əwəmčiš be olamču,tiniwnun eməmčiš bi olamču
+eve_00396,KEP,False,True,2.881,emumčəštə bi olemču,eməmčiš bi olamču
+eve_00397,KEP,False,True,3.684,timina udandilnun tepawuskida urrə,timina udanǯinnun etep awuškida urre
+eve_00398,KEP,False,False,3.189,udald'in nun timtep uškid urri,udalǯinnun timina etep awuškida urre
+eve_00399,KEP,False,False,2.124,tiliwn a ogoro bimčə,tiniwnun aj pogoda bimči
+eve_00400,KEP,False,True,2.069,b tɨniw atčan ultə bišen,tiniw n'ulten ačča bišin
+eve_00401,KEP,False,False,0.903,gawu ga,gawgaw
+eve_00402,KEP,False,True,0.54,kobeu,kabew
+eve_00403,KEP,False,False,0.962,beril čaka,tekčaka
+eve_00404,KEP,False,False,0.922,karkar,karkar
+eve_00405,KEP,False,True,1.098,gourən,gowrən
+eve_00406,KEP,False,False,0.942,kobalnən,qobalnen
+eve_00407,KEP,False,False,0.842,towgič,tawgič
+eve_00408,KEP,False,False,1.162,əwənəkič,ewənkič
+eve_00409,KEP,False,False,3.569,bi olettu dalləw il'ušu ilezu,bi olettəwu dalləw ilušu
+eve_00410,KEP,False,False,1.462,bi ečusaja zuler,i ečiš aič oler
+eve_00411,KEP,False,False,1.22,addalnula,ač dalləla
+eve_00412,KEP,False,False,1.75,bi olaru jak dallɨš,bi oleriwu iak dalləč
+eve_00413,KEP,False,False,3.145,bi ačdallula olariwu,bi ač dalləla oleriwu
+eve_00414,KEP,False,False,1.947,bi olarujak dalləw nimu,bi oleriwu iak dalləw n'iməm
+eve_00415,KEP,False,False,2.643,bi ol'urjak dalləč niməm,bi oleriwu iak dalləč n'iməm
+eve_00416,KEP,False,False,3.845,noŋan ajawul ašnodla ašaw,noŋan ajawəllin ač nodla ašiw
+eve_00417,KEP,False,False,1.202,jak nodaši,iak nod aši
+eve_00418,KEP,False,True,2.926,noŋan ajawlɨn jak nodla ešen,noŋan ajawəllin iak nodla ašiw
+eve_00419,KEP,False,True,2.471,in ŋin irkanšə bišni,inŋi irkanši bišnni
+eve_00420,KEP,False,True,1.586,in irkanša bišni,in irkanši bišni
+eve_00421,KEP,False,False,0.883,bišni,bišni
+eve_00422,KEP,False,True,1.301,minŋi bišnirkamu,minŋi bišni irkamu
+eve_00423,KEP,False,False,1.966,bi irkalkantɨk bišim,bi irkalkan tik bišəm
+eve_00424,KEP,False,False,1.184,jakta bišni,iakta bišni
+eve_00425,KEP,False,False,1.284,i aš nodla,i ač nodla
+eve_00426,KEP,False,False,1.623,i jak nodbisenni,i jak nod bišenni
+eve_00427,KEP,False,False,2.604,i jak nod okla bišen,i jak nodla bišenni
+eve_00428,KEP,False,False,1.382,i ešni nodbiši,i ešni nod bišə
+eve_00429,KEP,False,True,1.7,at todla kuruške,ač nodla kuruška
+eve_00430,KEP,False,False,1.583,ešni dalla kile bišu,ešni dallə kileb bišə
+eve_00431,KEP,False,True,2.067,abalɨabalɨnkar,abəl unkan abəl unkar
+eve_00432,KEP,False,False,1.442,unkanabəl'čin,unkan abəlčin
+eve_00433,KEP,False,False,1.142,kiakawu tɨndɨ,iakawu tolle
+eve_00434,KEP,False,True,1.226,išelebden,išeleddən
+eve_00435,KEP,False,False,1.002,ukeleddən,išeleddən
+eve_00436,KEP,False,False,1.422,imannə manuddɨn,imanna manuddən
+eve_00437,KEP,False,False,0.943,nend'iddɨn,nenǯiddən
+eve_00438,KEP,False,False,1.043,ilkarin,ilkarin
+eve_00439,KEP,False,True,1.037,ektiwəm,ektiwun
+eve_00440,KEP,False,True,1.247,uešešnəš,əšəšniš
+eve_00441,KEP,False,False,1.402,kuaču deberiwu,kuču giwriwu
+eve_00442,KEP,False,False,5.327,ešem ar ŋia mačaw n'an maw kobalam ešeme,ešem ar ŋida n'amaw kobalam mar
+eve_00443,LMP,True,False,3.065,anton meni awaddan,anton meni awaddan
+eve_00444,LMP,True,True,1.2,anton awaddan,anton awaddan
+eve_00445,LMP,False,True,1.842,in ban'atodden,anton ban'itaddan
+eve_00446,LMP,False,False,1.341,anton milerin,anton minerin
+eve_00447,LMP,False,False,1.701,anton minerin ŋali,anton minerin nali
+eve_00448,LMP,False,False,1.521,n'umare mindu,n'umar mindu
+eve_00449,LMP,False,False,2.181,aši meni ešken,aši meni ešken
+eve_00450,LMP,False,False,2.622,tɨken m mend'i,etɨken mendi emenin
+eve_00451,LMP,False,True,4.352,atiqana unirin ollaŋgajin,atɨkan mendɨ unirin ollaŋaj
+eve_00452,LMP,False,False,5.269,menduki ulerin ojlnui mendukki,anton ulerin oji menduki
+eve_00453,LMP,False,False,3.942,bimen potografijalbi kuŋaldu,akantan ičukečedden men fotografiale kuŋaldu
+eve_00454,LMP,False,True,2.282,tog durullin,tog durellin
+eve_00455,LMP,True,True,1.641,okatčilkənni,okat tilkannin
+eve_00456,LMP,False,True,4.262,e bəriptəkən aqadmər noŋŋan gelled'in,kuŋan beripteken akadmar noŋman gelnedin
+eve_00457,LMP,False,False,5.757,kuŋal emniketen sewotke ejiɣetə enin,kuŋan emliketen selotki eŋiŋeten oknin
+eve_00458,LMP,False,False,3.755,etiken beririn val'amčii biri,etiken beririn valenkij
+eve_00459,LMP,False,False,3.743,bi vali oštola n'ediw,bi nali stolla nediw
+eve_00460,LMP,False,False,2.121,kojašiddiwu vali,bi koječiddɨwu nali
+eve_00461,LMP,False,False,4.242,anton kelmetenkarin ulideen ollaw,anton kelmetten karina uliden ollaw
+eve_00462,LMP,False,False,2.201,ollaŋaj unidej a jawram,etiken ollaŋaj unidej ajawran
+eve_00463,LMP,False,True,1.376,merurkojer,ašal merur kojer
+eve_00464,LMP,False,True,2.422,noŋan dipčin ollaw,noŋan deptin ollaw
+eve_00465,LMP,False,True,1.181,noŋan dipčin,noŋan deptin
+eve_00466,LMP,True,False,1.221,dəpčin ollaw,deptɨn ollaw
+eve_00467,LMP,False,False,3.762,noŋan iken ikeneddəken bi turkuwettem uklešle,noŋan ikew ikeneddeken bi turkuwettew uklešŋe
+eve_00468,LMP,False,False,3.442,etikenu n mendumi ukčened'ottem,etɨken mennuni ukčened'otten
+eve_00469,LMP,False,False,4.202,anton taŋnin kodigaw meri,anton taŋnin knigaw meni
+eve_00470,LMP,False,False,2.168,ereg dɨwət akmu gonče,er d'iwut akmu gončen
+eve_00471,LMP,False,False,2.462,kuŋal merdoliwu neimečidde,kuŋal merdur neimočedde
+eve_00472,SAN,False,False,2.808,tiniw mol'ešedd'in,tiniw molašeddin
+eve_00473,SAN,False,False,2.616,biučaŋli ukučid'iš min iŋiwu,ilneǯur upkučiddəš min inŋewu
+eve_00474,SAN,False,False,1.425,t'etake kemeŋe,čičika kəməŋa
+eve_00475,SAN,False,False,1.001,k emni,kemeŋə
+eve_00476,SAN,False,False,3.376,bi urriwu niwt'atki tuɣenidu,bi urriwu n'ewtetki tuɣənidu
+eve_00477,SAN,False,False,1.956,n'urita s elčattən,n'urit ilečatten
+eve_00478,SAN,False,False,2.888,kuŋaŋəlka emniten min entel'bu,kuŋaŋalkar emniten min entilbu
+eve_00479,SAN,False,False,0.997,utəddən,ətuddən
+eve_00480,SAN,False,True,3.003,innun pulegija ututdin,innun poligija ətuddən
+eve_00481,SAN,False,False,0.886,minnun,minnun
+eve_00482,SAN,False,False,0.742,minnun,minnun
+eve_00483,SAN,False,False,2.3,bi n'onkiriw utki debešəndaj,bi n'ončiriw ǯutki ǯebəšəndaje
+eve_00484,SAN,False,False,1.082,debnadiru,ǯebnaǯiru
+eve_00485,SAN,False,False,2.728,akəldən eniwəlleji,awkaldən eniwəllie
+eve_00486,SAN,False,False,1.899,olegčin enəwəlleji,olekčin eniwəllie
+eve_00487,SAN,False,False,3.182,čandar gunin kojetteku mom'erdelen,čander gunin kojetteku momi erdelen
+eve_00488,SAN,False,True,4.902,i gunn'i mindu ewli tike kadilɨ tɨwtiw,i gundi mindu iwli tik gadali tiwtiw
+eve_00489,SAN,False,False,5.166,elekkattimina omŋarin urdaje anugatki,əlekke timina omŋarin ɵrdaje anawgajteki
+eve_00490,SAN,False,False,3.212,bi ttik aram antonəmd'in anton əmd'in,bi tik arəm anton emǯin
+eve_00491,SAN,False,False,1.284,noŋan bɨriptɨn,noŋan beriptən
+eve_00492,SAN,False,False,3.89,bindu gunnir emdenni anton ileten,mindu gunǯir emǯinni anton ili eten
+eve_00493,SAN,False,False,2.52,bi inuwuetem gune,bi indu etem gunne
+eve_00494,SAN,False,False,2.422,tuɣnidu iŋəmnɨn n'iwta,tuɣənidu iŋinin n'ewte
+eve_00495,SAN,False,False,2.941,nelke kobalan illin,nəlkə kobalan illin
+eve_00496,SAN,False,False,1.802,čanargəl dawriwun basaki,čanderɣli dawuriwun baššaki
+eve_00497,SAN,False,False,1.461,olŋič irgarim,olgič ergəriwun
+eve_00498,SAN,False,False,2.601,bi ulgimniw ilačandar min puktrem,bi ulgimniwu ile čander min pukterewu
+eve_00499,SAN,False,False,3.141,be s'modim totašananibi tuči agečin,bi kojettiwu n'an'inteki
+eve_00500,SAN,False,False,5.302,i əwli d'utki gadaje təwtu lečawui,i iwli ǯutki gadajə olačaw tiwtiw
+eve_00501,TJE,False,False,5.119,pol'ina barin išačiklen burgewčideji,polina barin išačiklan gurgewčidaji
+eve_00502,TJE,False,False,1.175,orolkar,orəlkar
+eve_00503,TJE,False,True,3.309,palina menken oletedden,polina menken oletedden
+eve_00504,TJE,False,False,4.447,pal'ina minnun olettem čup,polina minnun oletten supu
+eve_00505,TJE,False,False,0.761,innun,innun
+eve_00506,TJE,False,False,1.933,ililan illa,ilan ijul'la
+eve_00507,TJE,False,False,1.681,akčidli matɨt,arčildəmattit
+eve_00508,TJE,False,True,3.944,bi aram anton ajawran nui,bi arəm anton ajawren nui
+eve_00509,TJE,False,False,4.022,bi ŋellem d'albu buteneld'ir,bi ŋellem ǯalbu butenelǯir
+eve_00510,TJE,False,False,6.183,l'oša omŋarin timina urdeji onewgandu,l'oša omŋarin timina urdei anawgajteki
+eve_00511,TJE,False,True,3.997,tarakan bi kund'im,bi arəm anton emǯin tarakam bi gunǯim
+eve_00512,TJE,False,False,2.487,bi undu etem guna,bi undu etem gunne
+eve_00513,TJE,False,False,5.16,gerbuttenštu noŋan noŋan buten elli,gerbutin što noŋan butenəllin
+eve_00514,TJE,False,False,3.663,bi nonnəm badudaj orandu,bi nunnem badudaj orondu
+eve_00515,TJE,False,False,5.338,bi arəmne petaw kuličankikarin,bi arem p'et'aw kuličan kikrin
+eve_00516,TJE,False,False,2.983,bi arəm o kurǯin makčəm,bi arem ok urǯin maksim
+eve_00517,TJE,False,False,6.005,bi aram jadu urǯin d'adu urdin,bi arem jadu urǯin maksim
+eve_00518,TJE,False,False,3.264,bi arəmadi inna kuŋaŋa,bi arəm adi inna kuŋalni
+eve_00519,TJE,False,False,4.038,bi ečiwar in emd'iŋadut,bi ečiwu ar in emdiŋaduš
+eve_00520,TJE,True,False,3.805,bi ŋelliwu kuŋa tɨkčiŋedu,bi ŋelliwu kuŋa tikčiŋadun
+eve_00521,TJE,False,False,4.139,bi d'oldariwu awlandula ikedde,bi doldariwu awlandula ikedde
+eve_00522,TJE,False,False,5.143,bi d'oldariwu awlandula kuŋal ikedde,bi doldariwu awlandula kuŋal ikedde
+eve_00523,TJE,False,False,4.009,bi kojektiwu awlandula koplečidde,bi kojettiwu awlandula kuŋal koplečidde
+eve_00524,TJE,False,False,4.703,bi kojettiwu ašatkan koplečiddə,bi kojettiwu ašatkan koplečidden
+eve_00525,TJE,False,False,4.339,olettei supu menmegɣčenmi,bi ajawrem ol'ottai supu memmeɣčimi
+eve_00526,TJE,False,False,3.405,bi ajawriwu kilebu čakanka,bi ajawriwu kilebu čakərlkan

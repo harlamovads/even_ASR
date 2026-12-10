@@ -9,3 +9,7 @@ even_asr_splits/
 # caches
 __pycache__/
 .ipynb_checkpoints/
+# local working folders
+verify_work/
+even_asr_dataset*/
+models/

@@ -1,0 +1,4 @@
+experiment,checkpoint,mode,best_step,minutes,dev_CER_lab,dev_WER_lab,dev_CER_red,dev_WER_red,dev_n,test_CER_lab,test_WER_lab,test_CER_red,test_WER_red,test_n,test_CER_lab_repeated_stimulus,test_CER_lab_new_stimulus,hse_CER_red,hse_WER_red
+mms1b_adapter,facebook/mms-1b-all,adapter,2500,80.2,22.06,68.12,20.36,64.98,139,22.68,70.87,20.45,67.42,388,20.06,23.33,31.56,92.94
+w2vbert2_full,facebook/w2v-bert-2.0,full,1600,98.8,20.18,63.04,18.13,56.76,139,21.58,65.06,19.05,59.98,388,20.2,21.92,29.95,86.86
+xlsr300m_full,facebook/wav2vec2-xls-r-300m,full,3200,74.6,22.66,67.39,20.94,63.77,139,22.77,68.87,20.52,64.79,388,20.69,23.29,33.61,92.35
