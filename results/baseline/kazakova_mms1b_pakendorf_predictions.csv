@@ -14,18 +14,18 @@ eve_00011,dev,APA,False,False,2.063,bi mendulej nedin,би мэндулэйи н
 eve_00012,dev,APA,False,False,3.389,bi karmandulaj nediwu,би кармандулайи нэддыву,bi karmandulaji neddɨwu
 eve_00013,dev,APA,False,False,2.863,bi meni n'omurem,би мэни нюмурэм,bi meni n'umurem
 eve_00014,dev,APA,False,True,1.606,tog durellin,тол дурэллэн,tol durellen
-eve_00015,dev,APA,False,True,1.582,tog menken durellin,атох мэн кэндурэлин,atoh men kendurelin
+eve_00015,dev,APA,True,True,1.582,tog menken durellin,атох мэн кэндурэлин,atoh men kendurelin
 eve_00016,dev,APA,False,False,7.366,imanna nennɨn temi okat tɨlkannɨn,иманна ненни тэми окат тылкэнни,imanna n'enni temi okat tɨlkenni
 eve_00017,dev,APA,False,False,4.711,čeled'i kuŋa ičemkendule kojetten meni,челэди куӈал ичимкэндулэкоеттэмэни,čeledi kuŋal ičimkendulekojettemeni
 eve_00018,dev,APA,False,True,2.606,čeled'i asal meni torer,челэди асал мэни торэр,čeledi asal meni torer
 eve_00019,dev,BKV,False,False,0.78,čakle,чоккулэн,čokkulen
-eve_00020,dev,BKV,False,True,2.239,ekmu unideji enikrɨn oram,эк мунидэ нэкэрэн орон,ek munide nekeren oron
-eve_00021,dev,BKV,False,True,3.587,ekmu mergečidden undideji orŋaji,рэкму мэргэчиддэн унидэй орнайи,rekmu mergečidden unidej ornaji
-eve_00022,dev,BKV,False,True,3.966,eleke ittɨn ollaw emčewen anton,элеккэ иккэн оллав эмчэвэн антон,el'ekke ikken ollaw emčewen anton
-eve_00023,dev,BKV,False,True,3.958,eleke ittɨn bejčeweji ollaw,эек итэн бэйчивыи олав,ejek iten bejčiwɨi olaw
+eve_00020,dev,BKV,False,False,2.239,ekmu unideji enikrɨn oram,эк мунидэ нэкэрэн орон,ek munide nekeren oron
+eve_00021,dev,BKV,False,False,3.587,ekmu mergečidden undideji orŋaji,рэкму мэргэчиддэн унидэй орнайи,rekmu mergečidden unidej ornaji
+eve_00022,dev,BKV,False,False,3.966,eleke ittɨn ollaw emčewen anton,элеккэ иккэн оллав эмчэвэн антон,el'ekke ikken ollaw emčewen anton
+eve_00023,dev,BKV,False,False,3.958,eleke ittɨn bejčeweji ollaw,эек итэн бэйчивыи олав,ejek iten bejčiwɨi olaw
 eve_00024,dev,BKV,False,False,3.968,eleke ittɨn men bejčičaji ollaw,элэкэ иттынмэнн бэйчичэй оллан,eleke ittɨnmenn bejčičej ollan
 eve_00025,dev,BKV,False,False,2.483,koška ɨpkənin čumakčam,гостэ эпкэнин чукачам,goste epkenin čukačam
-eve_00026,dev,BKV,False,True,1.811,kuŋal merur toredde,хуӈал мэруторэнду,huŋal merutorendu
+eve_00026,dev,BKV,False,False,1.811,kuŋal merur toredde,хуӈал мэруторэнду,huŋal merutorendu
 eve_00027,dev,BKV,False,False,3.366,kuŋal guniten ikənteki urriten okattəki,куӈал гони этэн экэнтэкиури мэммэткиури,kuŋal goni eten ekentekiuri memmetkiuri
 eve_00028,dev,BKV,False,False,3.986,kuŋakan menken okattki ɨmnin,кунгакан мэнкэн укатким эӈӈин,kungakan menken ukatkim eŋŋin
 eve_00029,dev,BKV,False,False,3.381,var'a kuŋalbə kušikačəddirbə kuširin,варя кусикачиддылбы тоест дирус,wara kusikačiddɨlbɨ tojest dirus
@@ -43,20 +43,20 @@ eve_00040,dev,BKV,False,False,2.343,bi ekmi d'ulan bišem,би этми дюла
 eve_00041,dev,BKV,False,False,1.865,bi bišəm n'obatə d'ula,бидисэн нёмэтидюла,bidisen n'ometid'ula
 eve_00042,dev,BKV,False,False,3.019,inŋi bišni ŋinəš,имни би бисни нимэс,imni bi bisni nimes
 eve_00043,dev,BKV,False,False,2.829,inŋi binni ŋinəš,ӈиӈни биннин ӈинуш,ŋiŋni binnin ŋinuš
-eve_00044,dev,BKV,False,True,1.828,mindule bišni ŋinu,тр миндулэй бисининниннэ,tr mindulej bisininninne
-eve_00045,dev,BKV,False,True,2.176,mindule bišni ŋin,миндулай бисни и,mindulaj bisni i
-eve_00046,dev,BKV,False,True,4.45,onaši ni ununni uməkə mətkə oročil bišəp,а орачинни уна миумутгэ орочил бичин,a oračinni una miumutge oročil bičin
+eve_00044,dev,BKV,False,False,1.828,mindule bišni ŋinu,тр миндулэй бисининниннэ,tr mindulej bisininninne
+eve_00045,dev,BKV,False,False,2.176,mindule bišni ŋin,миндулай бисни и,mindulaj bisni i
+eve_00046,dev,BKV,False,False,4.45,onaši ni ununni uməkə mətkə oročil bišəp,а орачинни уна миумутгэ орочил бичин,a oračinni una miumutge oročil bičin
 eve_00047,dev,BKV,False,False,4.208,noŋan eč ojettə debdan,ноӈан эч оеппэ дебдэ,noŋan eč ojeppe d'ebde
-eve_00048,dev,BKV,False,True,6.289,anton eč ojettə tekčenedu debden mandan dibleŋi,антони эчин оитты тэкчэнэду деббэн мандан геблэн,antoni ečin oittɨ tekčenedu d'ebben mandan geblen
+eve_00048,dev,BKV,False,False,6.289,anton eč ojettə tekčenedu debden mandan dibleŋi,антони эчин оитты тэкчэнэду деббэн мандан геблэн,antoni ečin oittɨ tekčenedu d'ebben mandan geblen
 eve_00049,dev,BKV,False,False,1.966,tinipanŋanu čidalan,ину панӈун учидалан,inu panŋun učidalan
 eve_00050,dev,BKV,False,False,2.187,i oroč bišenni ili n'uči,и орил бисэнни или нюди,i oril bisenni ili n'udi
 eve_00051,dev,BKV,False,False,3.489,ešni i oroč bišenni,эшни и ороч бишини,ešni i oroč bišini
-eve_00052,dev,BKV,False,True,4.739,bi ešem biši maša bige min gerbewu tekčene,би эсэн биси маса биигэ мин гэрбэвутэкчэнэ,bi esen bisi masa biige min gerbewutekčene
+eve_00052,dev,BKV,False,False,4.739,bi ešem biši maša bige min gerbewu tekčene,би эсэн биси маса бигэ мин гэрбэвутэкчэнэ,bi esen bisi masa bige min gerbewutekčene
 eve_00053,dev,BKV,False,False,3.704,ešni biš oron erek oromkar,эсни бис оророн эрек оромкар,esni bis ororon erek oromkar
-eve_00054,dev,BKV,False,True,4.434,ešni eŋi bišə noŋan mərgəč,ла бэсни энни бисе ноӈан бэлигэч,la besni enni bise noŋan beligeč
-eve_00055,dev,BKV,False,True,4.369,min awšəkandulawu binni jakawu pamada,мина андалаву бинни якал памада,mina andalawu binni jakal pamada
-eve_00056,dev,BKV,False,True,4.389,min awšəlawu geki ǯodan binni,мин авшилабу геки дёдэн бинни,min awšilabu geki d'oden binni
-eve_00057,dev,BKV,False,True,1.58,kuruškal binni,курушкан бинни,kuruškan binni
+eve_00054,dev,BKV,False,False,4.434,ešni eŋi bišə noŋan mərgəč,ла бэсни энни бисе ноӈан бэлигэч,la besni enni bise noŋan beligeč
+eve_00055,dev,BKV,False,False,4.369,min awšəkandulawu binni jakawu pamada,мина андалаву бинни якал памада,mina andalawu binni jakal pamada
+eve_00056,dev,BKV,False,False,4.389,min awšəlawu geki ǯodan binni,мин авшилабу геки дёдэн бинни,min awšilabu geki d'oden binni
+eve_00057,dev,BKV,False,False,1.58,kuruškal binni,курушкан бинни,kuruškan binni
 eve_00058,dev,BKV,False,False,3.585,tobarəš irkanši binni elekleš,долбарыр ирканчи бинни элэклэш,dolbarɨr irkanči binni elekleš
 eve_00059,dev,BKV,False,False,1.403,toɣečinm iččinni,то эчим мичэнни,to ečim mičenni
 eve_00060,dev,CVS,False,False,1.002,tekčene,тэкчэнэ,tekčene
@@ -68,7 +68,7 @@ eve_00065,dev,CVS,False,False,3.745,jurtala d'allɨ ollɨ mošnin,юртэла �
 eve_00066,dev,CVS,False,False,1.723,d'ulaš ollɨmšan,дюлэс оллэмсин,d'ules ollemsin
 eve_00067,dev,CVS,False,False,2.203,bi aič gurgevčinadaku,би айич гургэвкинэдэку,bi ajič gurgewkinedeku
 eve_00068,dev,CVS,False,True,1.735,bi inu ajavrem,ихинну аявр,ihinnu ajawr
-eve_00069,dev,CVS,False,False,4.411,bi upkučiddem oratɨč toradaj,биукуччиддэм ориткич торэдэхи,biukuččiddem oritkič toredehi
+eve_00069,dev,CVS,False,False,4.411,bi upkučiddem oratɨč toradaj,биукуччиддэм ориткич торэдэи,biukuččiddem oritkič toredei
 eve_00070,dev,CVS,False,False,3.729,noŋan ipkənarin munnukam,ноӈэн эпкэнэрин муннукам,noŋen epkenerin munnukam
 eve_00071,dev,CVS,False,False,2.384,noŋan munnukam bejčinarin,ноӈэн муннукан бэйчэнэрин,noŋen munnukan bejčenerin
 eve_00072,dev,CVS,False,False,2.504,noŋan bejčinarin uličam,ноӈэн бэйчэнэрин уличам,noŋen bejčenerin uličam
@@ -93,24 +93,24 @@ eve_00090,dev,CVS,False,False,0.943,orger,оргэл,orgel
 eve_00091,dev,CVS,False,False,3.389,noŋan debədden unkanəč,ноӈэн дибэддэн унканич,noŋen dibedden unkanič
 eve_00092,dev,CVS,False,False,2.248,noŋən diptən ullɨw,ноӈэн диптын уллив,noŋen diptɨn ulliw
 eve_00093,dev,CVS,False,False,2.065,bu il'ud'ottu sataro,буелудёрту сатарох,bujelud'ortu sataroh
-eve_00094,dev,"KMN,TMN",False,True,3.907,noŋan n'arkaw nubgiddən,уӈан нянни яркав нукикиддэн,uŋan n'anni jarkaw nukikidden
+eve_00094,dev,"KMN,TMN",False,False,3.907,noŋan n'arkaw nubgiddən,уӈан нянни яркав нукикиддэн,uŋan n'anni jarkaw nukikidden
 eve_00095,dev,"KMN,TMN",False,False,1.625,n'arkaw kamgirin,няркав каӈдирин,n'arkaw kaŋdirin
 eve_00096,dev,"KMN,TMN",False,False,2.163,n'arkaw kamgidej nəkrɨn,а някал кангиддай нэкрэн,a n'akal kangiddaj nekren
-eve_00097,dev,"KMN,TMN",False,True,6.022,tital bilekla kilebu merker iriddətən,тытэль белэкла килебу килэбу мэркар и риддэтан,tɨtel belekla kil'ebu kilebu merkar i riddetan
-eve_00098,dev,"KMN,TMN",False,True,2.471,kilebriten,килебритэн тилебритэн,kil'ebriten til'ebriten
+eve_00097,dev,"KMN,TMN",False,False,6.022,tital bilekla kilebu merker iriddətən,тытэль белэкла килебу килэбу мэркар и риддэтан,tɨtel belekla kil'ebu kilebu merkar i riddetan
+eve_00098,dev,"KMN,TMN",False,False,2.471,kilebriten,килебритэн тилебритэн,kil'ebriten til'ebriten
 eve_00099,dev,"KMN,TMN",False,False,1.233,kilebriten,киле бриттэ,kil'e britte
-eve_00100,dev,"KMN,TMN",False,True,0.963,jariš,я рис,ja ris
-eve_00101,dev,"KMN,TMN",False,True,4.36,očimŋəl otəram palanatki oriten,ааран очим ӈал оттарам паланатки оритана,aaran očim ŋal ottaram palanatki oritana
-eve_00102,dev,"KMN,TMN",False,True,3.678,d'ur olləw kamgirin,юла оллав оллав камгирин,jula ollaw ollaw kamgirin
-eve_00103,dev,"KMN,TMN",False,True,6.193,turkidarin turkirin turkid'in,турукирин туруки дэрин труркир прехнна,turukirin turuki derin trurkir prehnna
-eve_00104,dev,"KMN,TMN",False,True,2.343,atikalberin etikelberin,эты кэлбэрин эо,etɨ kelberin eo
+eve_00100,dev,"KMN,TMN",False,False,0.963,jariš,я рис,ja ris
+eve_00101,dev,"KMN,TMN",False,False,4.36,očimŋəl otəram palanatki oriten,ааран очим ӈал оттарам паланатки оритана,aaran očim ŋal ottaram palanatki oritana
+eve_00102,dev,"KMN,TMN",False,False,3.678,d'ur olləw kamgirin,юла оллав оллав камгирин,jula ollaw ollaw kamgirin
+eve_00103,dev,"KMN,TMN",False,False,6.193,turkidarin turkirin turkid'in,турукирин туруки дэрин труркир прехнна,turukirin turuki derin trurkir prehnna
+eve_00104,dev,"KMN,TMN",False,False,2.343,atikalberin etikelberin,эты кэлбэрин эо,etɨ kelberin eo
 eve_00105,dev,"KMN,TMN",False,False,0.801,orəlban,орахубэнди,orahubendi
-eve_00106,dev,"KMN,TMN",False,True,2.315,d'u orin d'uw orin,еби дю орин юк орин,jebi d'u orin juk orin
-eve_00107,dev,"KMN,TMN",False,True,1.315,turkildarin,туркилдарен эо,turkildaren eo
+eve_00106,dev,"KMN,TMN",False,False,2.315,d'u orin d'uw orin,еби дю орин юк орин,jebi d'u orin juk orin
+eve_00107,dev,"KMN,TMN",False,False,1.315,turkildarin,туркилдарен эо,turkildaren eo
 eve_00108,dev,"KMN,TMN",False,False,2.383,jamšən olləmšən,ямшан  ямшан,jamšan jamšan
-eve_00109,dev,"KMN,TMN",False,True,0.997,munəča,мунича,muniča
+eve_00109,dev,"KMN,TMN",False,False,0.997,munəča,мунича,muniča
 eve_00110,dev,"KMN,TMN",False,False,0.782,munəča,муннича,munniča
-eve_00111,dev,"KMN,TMN",False,True,4.375,munəčamšən n'an taraw diptɨtən,мын очемше нян тарав диптэтын,mɨn očemše n'an taraw diptetɨn
+eve_00111,dev,"KMN,TMN",False,False,4.375,munəčamšən n'an taraw diptɨtən,мын очемше нян тарав диптэтын,mɨn očemše n'an taraw diptetɨn
 eve_00112,dev,SKE,False,False,4.626,akanni geleteddin unad'i okatla,аканни гэлэтэддын унади окатла,akanni geleteddɨn unadi okatla
 eve_00113,dev,SKE,False,True,2.587,kuŋal ewidde tedekedu,куӈали виттэ тэдэкэду,kuŋali witte tedekedu
 eve_00114,dev,SKE,False,True,6.99,tan'a awsaji nodɨkarin nisač,аэто сунка нодыкарин нисач,aeto sunka nodɨkarin nisač
@@ -122,10 +122,10 @@ eve_00119,dev,SKE,False,True,5.734,var'a bakərkinin otərəndu toqərəndu,ва
 eve_00120,dev,SKE,False,False,1.002,awčalaji,арчала,arčala
 eve_00121,dev,SKE,False,False,2.727,atikan naqarin kuŋalbə,каррин наккаррин куӈалба,karrin nakkarrin kuŋalba
 eve_00122,dev,SKE,False,False,1.164,irkarilbə,иркарилбон,irkarilbon
-eve_00123,dev,SKE,False,True,2.409,ok irkačalbə,ирк иркачалба,irk irkačalba
+eve_00123,dev,SKE,False,False,2.409,ok irkačalbə,ирк иркачалба,irk irkačalba
 eve_00124,dev,XNN,False,True,3.63,eniŋe ulittin kuŋalbə qaməč,эниӈэвулидтын уӈалбы камуч,eniŋewulidtɨn uŋalbɨ kamuč
 eve_00125,dev,XNN,False,True,4.09,orol elimnitən neiw oŋkad'aku,орор элэмнитэн нэив оӈкадякун,oror elemniten neiw oŋkad'akun
-eve_00126,dev,XNN,False,True,1.862,ok girkarin išu ile,эчин гиркэрин ишу иле,ečin girkerin išu il'e
+eve_00126,dev,XNN,False,False,1.862,ok girkarin išu ile,эчин гиркэрин ишу иле,ečin girkerin išu il'e
 eve_00127,dev,XNN,False,False,2.464,gojunčaŋčin,гоюнчэнчи,gojunčenči
 eve_00128,dev,XNN,False,False,3.144,tɵɣunčili qobalanəč,догуӈчили уэчин,doguŋčili uečin
 eve_00129,dev,XNN,False,False,2.187,iččačewu otarandula,иччэчиву отрэндулан,iččečiwu otrendulan
@@ -140,7 +140,7 @@ eve_00137,dev,XNN,False,False,2.784,erek oron dabdukand'in,эрек орон д�
 eve_00138,dev,XNN,False,False,1.264,dabdukannnan,даккуканна,dakkukanna
 eve_00139,test,"BTE,PJI",False,False,1.545,tartaki urǯim,тартикэврэпчэ,tartikewrepče
 eve_00140,test,"BTE,PJI",False,False,1.942,bi ajawrəm ereddeji,аяврам эрэдэй,ajawram eredej
-eve_00141,test,"BTE,PJI",False,True,2.154,in oronši inmašukan,дина примери ашукаи,dina primeri ašukai
+eve_00141,test,"BTE,PJI",False,False,2.154,in oronši inmašukan,дина примери ашукаи,dina primeri ašukai
 eve_00142,test,"BTE,PJI",False,False,1.544,dəɣəngidaštule,дигиндидэсулэ,digindidesule
 eve_00143,test,"BTE,PJI",False,False,1.304,dəɣəngidele,дэхиндидас,dehindidas
 eve_00144,test,"BTE,PJI",False,False,1.148,etikenmakan,етили покужи,jetili pokuži
@@ -191,13 +191,13 @@ eve_00188,test,CNG,False,False,1.706,manarin munnukam,манарин мунну�
 eve_00189,test,CNG,False,False,1.405,munnukamanarin,муннукаманарин,munnukamanarin
 eve_00190,test,CNG,False,False,2.865,noŋan telinarin,ноӈэн тылинэрин,noŋen tɨlinerin
 eve_00191,test,CNG,False,False,2.766,noŋan manarin munnukam magazinteki,а ноӈан ман арин моннукан мэгэинтэки,a noŋan man arin monnukan megeinteki
-eve_00192,test,CNG,False,False,0.821,gadɨrin,кадеринт,kad'erint
+eve_00192,test,CNG,False,False,0.821,gadɨrin,кадерин,kad'erin
 eve_00193,test,CNG,False,False,1.727,munnukan nijarin,муннукан уни ерин,munnukan uni jerin
 eve_00194,test,CNG,False,False,1.264,čaiv gadirin,дяйибгэдирин,d'ajibgedirin
 eve_00195,test,CNG,False,False,1.666,čaiŋgai gadirin,чаиӈдайи гэдири,čaiŋdaji gediri
 eve_00196,test,CNG,False,False,2.263,ajmarin ga čaiŋgai,ай марин га чаингая,aj marin ga čaingaja
 eve_00197,test,CNG,False,False,1.024,anidaj,аннидайи,annidaji
-eve_00198,test,CNG,False,True,1.184,animšanddən,анимшэгдэндэ,animšegdende
+eve_00198,test,CNG,False,True,1.184,animšanddən,анимшэгдэнда,animšegdenda
 eve_00199,test,CNG,False,False,2.604,oleg beririn n'ončaw muram,элек бэририн нёнча мурам,el'ek beririn n'onča muram
 eve_00200,test,CNG,False,False,1.763,bakčawan anton,бакчаван антон,bakčawan anton
 eve_00201,test,CNG,False,False,1.184,etikand'im,этыкэндим,etɨkendim
@@ -215,7 +215,7 @@ eve_00212,test,CNG,False,False,1.121,molidden,молиддэн,molidden
 eve_00213,test,CNG,False,False,1.602,čakačidden mow,тякэти данмова,t'aketi danmowa
 eve_00214,test,CNG,False,False,1.281,bi moliddewu,би молиддыву,bi moliddɨwu
 eve_00215,test,CNG,False,False,1.423,bu ilgečiddu,бу элгэчидду,bu elgečiddu
-eve_00216,test,CNG,False,True,1.477,wɨšniburre,нусни бурэ,nusni bure
+eve_00216,test,CNG,False,False,1.477,wɨšniburre,нусни бурэ,nusni bure
 eve_00217,test,CNG,False,True,1.064,uličaminarin,улючанми нарин,ul'učanmi narin
 eve_00218,test,CNG,False,False,2.144,magazinteki tebekilerin,эӈэдин тэки тэбэкилэрин,eŋedin teki tebekilerin
 eve_00219,test,CNG,True,False,3.128,ašatkan mɵlarin,ашаткан молэрин,ašatkan molerin
@@ -229,10 +229,10 @@ eve_00226,test,CNG,False,False,3.738,i orəč ešni bi čajčiba,иорыч эс
 eve_00227,test,CNG,False,False,1.324,i orəč bišenni,иороч бисэнни,ioroč bisenni
 eve_00228,test,CNG,False,False,2.308,ešni bi čajčiba bišem,ысни бичэйдеба бисэ,ɨsni bičejd'eba bise
 eve_00229,test,CNG,False,False,1.763,ešni i n'uči,эсни нюучи,esni n'uuči
-eve_00230,test,CNG,False,True,1.358,ŋi bišenni,ӈи бисэнни,ŋi bisenni
+eve_00230,test,CNG,False,False,1.358,ŋi bišenni,ӈи бисэнни,ŋi bisenni
 eve_00231,test,CNG,False,False,1.043,ŋi bišenni,ми бэшине,mi bešin'e
-eve_00232,test,CNG,False,True,1.072,erek marat,эрэк брат,erek brat
-eve_00233,test,CNG,False,False,1.144,erek marat,эрек марат,erek marat
+eve_00232,test,CNG,False,False,1.072,erek marat,эрэк брат,erek brat
+eve_00233,test,CNG,False,False,1.144,erek marat,эрэк марат,erek marat
 eve_00234,test,INE,False,False,0.661,ekmu,экму,ekmu
 eve_00235,test,INE,False,True,0.721,ekɨn,эккэн,ekken
 eve_00236,test,INE,False,True,0.741,memme,мэммэ,memme
@@ -340,28 +340,28 @@ eve_00337,test,INE,False,False,2.848,nan debl'u bɵrin ŋindu,нан диблю 
 eve_00338,test,INE,False,True,3.048,ŋin etɨkenɨn bejduk,ним этыкэнин бэйдук,nim etɨkenin bejduk
 eve_00339,test,INE,False,False,3.364,bu ittɨwun anin builagduk,бу иттывун анин бэйлагдук,bu ittɨwun anin bejlagduk
 eve_00340,test,INE,False,False,2.597,girkawatnaǯip nogdak,гирковатна дип могу отвэтит,girkowatna dip mogu otwetit
-eve_00341,test,INE,False,True,3.725,bi ešəm maša biši bi tekčene,биси маша биши би тэкчэни,bisi maša biši bi tekčeni
+eve_00341,test,INE,False,False,3.725,bi ešəm maša biši bi tekčene,биси маша биши би тэкчэни,bisi maša biši bi tekčeni
 eve_00342,test,INE,False,False,3.108,erek iak maša erek tekčene,эрек як маша эрек тэкчини,erek jak maša erek tekčini
 eve_00343,test,INE,False,False,1.845,erek iak maša bišin,эрек як маса бисин,erek jak masa bisin
-eve_00344,test,INE,False,True,3.25,erek iak maša bišin erek tekčene,эрек як маша бисин эрек тэкчин,erek jak maša bisin erek tekčin
-eve_00345,test,INE,False,True,1.615,erek saša bišin,эрек таса бис,erek tasa bis
+eve_00344,test,INE,False,False,3.25,erek iak maša bišin erek tekčene,эрек як маша бисин эрек тэкчин,erek jak maša bisin erek tekčin
+eve_00345,test,INE,False,False,1.615,erek saša bišin,эрек таса бис,erek tasa bis
 eve_00346,test,INE,False,False,1.663,minŋi ačča murən,минӈи ачча муран,minŋi ačča muran
 eve_00347,test,INE,False,False,2.467,minŋi binni murən,минӈи бинни ӈуран,minŋi binni ŋuran
-eve_00348,test,INE,False,True,1.596,minŋi binni murəl,минӈин бинни мурал,minŋin binni mural
+eve_00348,test,INE,False,False,1.596,minŋi binni murəl,минӈин бинни мурал,minŋin binni mural
 eve_00349,test,INE,False,True,1.606,minŋi murəl binni,минӈи мурал бинни,minŋi mural binni
-eve_00350,test,INE,False,True,1.44,minŋi murəl bišni,минӈимурал бисни,minŋimural bisni
-eve_00351,test,INE,False,True,2.657,min ǯur murəl biš,мин дёр мурал бис,min d'or mural bis
-eve_00352,test,INE,False,True,3.1,erek ešni min uǯin bišni,эре кисни мин удин бишни,ere kisni min udin bišni
-eve_00353,test,INE,False,True,1.799,erek ešni min uǯin,эреккич эмин удин,erekkič emin udin
+eve_00350,test,INE,False,False,1.44,minŋi murəl bišni,минӈимурал бисни,minŋimural bisni
+eve_00351,test,INE,False,False,2.657,min ǯur murəl biš,мин дёр мурал бис,min d'or mural bis
+eve_00352,test,INE,False,False,3.1,erek ešni min uǯin bišni,эре кисни мин удин бишни,ere kisni min udin bišni
+eve_00353,test,INE,False,False,1.799,erek ešni min uǯin,эреккич эмин удин,erekkič emin udin
 eve_00354,test,INE,False,False,2.886,ešni bi ečiwu tala bišə,эсни бичиву тала биси,esni bičiwu tala bisi
 eve_00355,test,INE,False,False,3.572,mindu ešni tunŋan anŋan bišə,ӈа исни тунӈэнанӈан биси,ŋa isni tunŋenanŋan bisi
 eve_00356,test,INE,False,False,3.248,mindu ǯor m'ar anŋanən,минду дёрмер ханӈан минди,mindu d'ormer hanŋan mindi
-eve_00357,test,INE,False,True,2.629,tarak iakutskaduk emnin,тарак якускаду эмнин,tarak jakuskadu emnin
+eve_00357,test,INE,False,False,2.629,tarak iakutskaduk emnin,тарак якускаду эмнин,tarak jakuskadu emnin
 eve_00358,test,INE,False,False,4.111,ečə noŋan emnin moskvaduk,иче ноӈан эмнэн эпкудал маскваду,iče noŋan emnen epkudal maskwadu
-eve_00359,test,INE,False,True,0.66,čai,чай,čaj
+eve_00359,test,INE,False,False,0.66,čai,чай,čaj
 eve_00360,test,INE,False,False,2.147,ittiwu oja irkarbəw,иттэву оя иркарбэв,ittewu oja irkarbew
 eve_00361,test,INE,False,False,1.103,barəm ǯiptə,барам димты,baram dimtɨ
-eve_00362,test,INE,False,True,1.728,menei uwuški,де мэни увэшки,d'e meni uweški
+eve_00362,test,INE,False,False,1.728,menei uwuški,де мэни увэшки,d'e meni uweški
 eve_00363,test,KEP,False,False,3.37,anton magazintək urrin n'an elgele imannaləwrin,хантон магэдин тыкурин ан иманалавуррэн,hanton magedin tɨkurin an imanalawurren
 eve_00364,test,KEP,False,False,1.702,elgele imannaləwrin,хэлгулу кимуналарну,helgulu kimunalarnu
 eve_00365,test,KEP,False,False,1.102,aikaɣdə,айикаврда,ajikawrda
@@ -379,32 +379,32 @@ eve_00376,test,KEP,False,False,1.423,baikəčəddən,байикичэддун,ba
 eve_00377,test,KEP,False,False,1.222,bailəwriwu,байла обрраву,bajla obrrawu
 eve_00378,test,KEP,False,False,2.516,babuška ulgimirin ǯebǯinni,бабус кулгимирин дибдинни,babus kulgimirin dibdinni
 eve_00379,test,KEP,False,False,3.165,maksim gerbuten men mergəč bišni,максим гэрбуттэн  мэргэт бисни,maksim gerbutten merget bisni
-eve_00380,test,KEP,False,True,2.517,maksim mərgətən men merget bišije,максим эрэггэттэн мэни мэрггэт биси,maksim ereggetten meni mergget bisi
+eve_00380,test,KEP,False,False,2.517,maksim mərgətən men merget bišije,максим эрэггэттэн мэни мэрггэт биси,maksim ereggetten meni mergget bisi
 eve_00381,test,KEP,False,False,2.446,tarədit ǯawriwu orom,тарудют  дявуриву ором,tarud'ut d'awuriwu orom
 eve_00382,test,KEP,False,False,2.048,bi awajəčanǯi epkaniwu,би авайчан дыпкэниву,bi awajčan dɨpkeniwu
-eve_00383,test,KEP,False,True,1.166,umən'iluk,умэйни лук,umejni luk
-eve_00384,test,KEP,False,True,3.376,bu guldariwun bujuški ɵrdawər,бу гулдэривун бускиордэвур,bu gulderiwun buskiordewur
-eve_00385,test,KEP,False,True,1.136,nišariwu,нисариву,nisariwu
+eve_00383,test,KEP,False,False,1.166,umən'iluk,умэйни лук,umejni luk
+eve_00384,test,KEP,False,False,3.376,bu guldariwun bujuški ɵrdawər,бу гулдэривун бускиордэвур,bu gulderiwun buskiordewur
+eve_00385,test,KEP,False,False,1.136,nišariwu,нисариву,nisariwu
 eve_00386,test,KEP,False,False,1.163,erek jak bi,эрек як би,erek jak bi
-eve_00387,test,KEP,False,True,1.537,ǯuɣenon,дюннон,d'unnon
+eve_00387,test,KEP,False,False,1.537,ǯuɣenon,дюннон,d'unnon
 eve_00388,test,KEP,False,False,3.465,sodaki ednotten,словадаки да эрноттэн,slowadaki da ernotten
-eve_00389,test,KEP,False,True,1.734,əšu bu gowattə,тар эсу бугаватта,tar esu bugawatta
-eve_00390,test,KEP,False,True,7.175,i erek ŋulan'ač awəlačinni ešni minŋi čulban'a awən,иерэк ӈулэнэч авал авлачинны эсни минӈичулбаня аван,ijerek ŋuleneč awal awlačinnɨ esni minŋičulban'a awan
+eve_00389,test,KEP,False,False,1.734,əšu bu gowattə,тар эсу бугаватта,tar esu bugawatta
+eve_00390,test,KEP,False,False,7.175,i erek ŋulan'ač awəlačinni ešni minŋi čulban'a awən,иерэк ӈулэнэч авал авлачинны эсни минӈичулбаня аван,ijerek ŋuleneč awal awlačinnɨ esni minŋičulban'a awan
 eve_00391,test,KEP,False,False,2.313,ešni min awəmu ŋulan'a bišə,эсни мин авмуӈулэня бисэ,esni min awmuŋulen'a bise
 eve_00392,test,KEP,False,False,4.144,ešni ŋulan'a biš awəmu čulban'a,эсни ӈулэня бисавуму чулбаня,esni ŋulen'a bisawumu čulban'a
-eve_00393,test,KEP,False,True,2.093,jak ŋulan'a awəmu čulban'a,якӈулунявуму сулбаня,jakŋulun'awumu sulban'a
+eve_00393,test,KEP,False,False,2.093,jak ŋulan'a awəmu čulban'a,якӈулунявуму сулбаня,jakŋulun'awumu sulban'a
 eve_00394,test,KEP,False,False,3.451,noŋan jak eŋi tarbə mərgəč,ноӈан яккаӈни тараба мэргэч,noŋan jakkaŋni taraba mergeč
-eve_00395,test,KEP,False,True,3.271,tiniwnun eməmčiš bi olamču,тинивну нумэмчис биолэмчу,tiniwnu numemčis biolemču
-eve_00396,test,KEP,False,True,2.881,eməmčiš bi olamču,эмумчэст би олэмчу,emumčest bi olemču
-eve_00397,test,KEP,False,True,3.684,timina udanǯinnun etep awuškida urre,тымина удундиннун этэпавускидэ уррэ,tɨmina udundinnun etepawuskide urre
+eve_00395,test,KEP,False,False,3.271,tiniwnun eməmčiš bi olamču,тинивну нумэмчис биолэмчу,tiniwnu numemčis biolemču
+eve_00396,test,KEP,False,False,2.881,eməmčiš bi olamču,эмумчэст би олэмчу,emumčest bi olemču
+eve_00397,test,KEP,False,False,3.684,timina udanǯinnun etep awuškida urre,тымина удундиннун этэпавускидэ уррэ,tɨmina udundinnun etepawuskide urre
 eve_00398,test,KEP,False,False,3.189,udalǯinnun timina etep awuškida urre,или удал диннунтэмина этэп овускидэ уррэ,ili udal dinnuntemina etep owuskide urre
 eve_00399,test,KEP,False,False,2.124,tiniwnun aj pogoda bimči,тринивну най пагора бимчи,triniwnu naj pagora bimči
-eve_00400,test,KEP,False,True,2.069,tiniw n'ulten ačča bišin,нутину ваччан улдэн бисин,nutinu waččan ulden bisin
+eve_00400,test,KEP,False,False,2.069,tiniw n'ulten ačča bišin,нутину ваччан улдэн бисин,nutinu waččan ulden bisin
 eve_00401,test,KEP,False,False,0.903,gawgaw,гавгавда,gawgawda
-eve_00402,test,KEP,False,True,0.54,kabew,кабев,kabew
+eve_00402,test,KEP,False,False,0.54,kabew,кабев,kabew
 eve_00403,test,KEP,False,False,0.962,tekčaka,рэкчакат,rekčakat
 eve_00404,test,KEP,False,False,0.922,karkar,каркарда,karkarda
-eve_00405,test,KEP,False,True,1.098,gowrən,горран,gorran
+eve_00405,test,KEP,False,False,1.098,gowrən,горран,gorran
 eve_00406,test,KEP,False,False,0.942,qobalnen,коболнану,kobolnanu
 eve_00407,test,KEP,False,False,0.842,tawgič,тавудич,tawudič
 eve_00408,test,KEP,False,False,1.162,ewənkič,т вэнэкичэ,t wenekiče
@@ -417,8 +417,8 @@ eve_00414,test,KEP,False,False,1.947,bi oleriwu iak dalləw n'iməm,би олэ�
 eve_00415,test,KEP,False,False,2.643,bi oleriwu iak dalləč n'iməm,биолэр якдаллача нимум,bioler jakdallača nimum
 eve_00416,test,KEP,False,False,3.845,noŋan ajawəllin ač nodla ašiw,ноӈан аяволлан аснаодла асыв,noŋan ajawollan asnaodla asɨw
 eve_00417,test,KEP,False,False,1.202,iak nod aši,якнодаси,jaknodasi
-eve_00418,test,KEP,False,True,2.926,noŋan ajawəllin iak nodla ašiw,нонгон аявыли як нодла аши,nongon ajawɨli jak nodla aši
-eve_00419,test,KEP,False,True,2.471,inŋi irkanši bišnni,ин иркан ирканса бисни,in irkan irkansa bisni
+eve_00418,test,KEP,False,False,2.926,noŋan ajawəllin iak nodla ašiw,нонгон аявыли як нодла аши,nongon ajawɨli jak nodla aši
+eve_00419,test,KEP,False,False,2.471,inŋi irkanši bišnni,ин иркан ирканса бисни,in irkan irkansa bisni
 eve_00420,test,KEP,False,True,1.586,in irkanši bišni,ин ирканаси бисни вол,in irkanasi bisni wol
 eve_00421,test,KEP,False,False,0.883,bišni,биснида,bisnida
 eve_00422,test,KEP,False,True,1.301,minŋi bišni irkamu,бинӈи биснркаму,binŋi bisnrkamu
@@ -428,18 +428,18 @@ eve_00425,test,KEP,False,False,1.284,i ač nodla,и атснодла,i atsnodla
 eve_00426,test,KEP,False,False,1.623,i jak nod bišenni,хи якнот бисэннида,hi jaknot bisennida
 eve_00427,test,KEP,False,False,2.604,i jak nodla bišenni,и як ан орда укла бисэн ора,i jak an orda ukla bisen ora
 eve_00428,test,KEP,False,False,1.382,i ešni nod bišə,и эснэнор бисэ,i esnenor bise
-eve_00429,test,KEP,False,True,1.7,ač nodla kuruška,ат тодла курушкэ,at todla kuruške
+eve_00429,test,KEP,False,False,1.7,ač nodla kuruška,ат тодла курушкэ,at todla kuruške
 eve_00430,test,KEP,False,False,1.583,ešni dallə kileb bišə,эснэ долла киле бижэ,esne dolla kil'e biže
-eve_00431,test,KEP,False,True,2.067,abəl unkan abəl unkar,абулункан абулункар,abulunkan abulunkar
+eve_00431,test,KEP,False,False,2.067,abəl unkan abəl unkar,абулункан абулункар,abulunkan abulunkar
 eve_00432,test,KEP,False,False,1.442,unkan abəlčin,унканна боличин,unkanna boličin
 eve_00433,test,KEP,False,False,1.142,iakawu tolle,к якавтэллэ,k jakawtelle
-eve_00434,test,KEP,False,True,1.226,išeleddən,исэл эддэн,isel edden
+eve_00434,test,KEP,False,False,1.226,išeleddən,исэл эддэн,isel edden
 eve_00435,test,KEP,False,False,1.002,išeleddən,сэлэддэн,seledden
 eve_00436,test,KEP,False,False,1.422,imanna manuddən,иманна мануддану,imanna manuddanu
 eve_00437,test,KEP,False,False,0.943,nenǯiddən,нендиддэн,n'endidden
 eve_00438,test,KEP,False,False,1.043,ilkarin,ивкарин,iwkarin
-eve_00439,test,KEP,False,True,1.037,ektiwun,эктивум,ektiwum
-eve_00440,test,KEP,False,True,1.247,əšəšniš,усиснэш,usisneš
+eve_00439,test,KEP,False,False,1.037,ektiwun,эктивум,ektiwum
+eve_00440,test,KEP,False,False,1.247,əšəšniš,усиснэш,usisneš
 eve_00441,test,KEP,False,False,1.402,kuču giwriwu,кочу ливурив,koču liwuriw
 eve_00442,test,KEP,False,False,5.327,ešem ar ŋida n'amaw kobalam mar,эси мара ӈида мачав нямавко балам,esi mara ŋida mačaw n'amawko balam
 eve_00443,test,LMP,True,False,3.065,anton meni awaddan,антон мэни аваддан,anton meni awaddan
@@ -479,7 +479,7 @@ eve_00476,test,SAN,False,False,3.376,bi urriwu n'ewtetki tuɣənidu,би урр�
 eve_00477,test,SAN,False,False,1.956,n'urit ilečatten,нюритас илчаттан,n'uritas ilčattan
 eve_00478,test,SAN,False,False,2.888,kuŋaŋalkar emniten min entilbu,куӈаӈалкар эмнитэн мин энтылбу,kuŋaŋalkar emniten min entɨlbu
 eve_00479,test,SAN,False,False,0.997,ətuddən,удэддин,udeddin
-eve_00480,test,SAN,False,True,3.003,innun poligija ətuddən,иннун пулигия утуддын,innun puligija utuddɨn
+eve_00480,test,SAN,False,False,3.003,innun poligija ətuddən,иннун пулигия утуддын,innun puligija utuddɨn
 eve_00481,test,SAN,False,False,0.886,minnun,миннун,minnun
 eve_00482,test,SAN,False,False,0.742,minnun,миннун,minnun
 eve_00483,test,SAN,False,False,2.3,bi n'ončiriw ǯutki ǯebəšəndaje,биноӈкирив юткий дибэсэндэйи,binoŋkiriw jutkij dibesendeji
@@ -487,7 +487,7 @@ eve_00484,test,SAN,False,False,1.082,ǯebnaǯiru,адибнэдиру,adibnediru
 eve_00485,test,SAN,False,False,2.728,awkaldən eniwəllie,авкалдан энивэллэе,awkaldan eniwelleje
 eve_00486,test,SAN,False,False,1.899,olekčin eniwəllie,элэктын энивэллии,elektɨn eniwellii
 eve_00487,test,SAN,False,False,3.182,čander gunin kojetteku momi erdelen,чандар гонин коеттэку момирдэрэн,čandar gonin kojetteku momirderen
-eve_00488,test,SAN,False,True,4.902,i gundi mindu iwli tik gadali tiwtiw,и гунди минду эвли тыкэ кадели тывтэву,i gundi mindu ewli tɨke kad'eli tɨwtewu
+eve_00488,test,SAN,False,False,4.902,i gundi mindu iwli tik gadali tiwtiw,и гунди минду эвли тыкэ кадели тывтэву,i gundi mindu ewli tɨke kad'eli tɨwtewu
 eve_00489,test,SAN,False,False,5.166,əlekke timina omŋarin ɵrdaje anawgajteki,элэккэттэми на омӈарин ордая онолгавтаки,elekkettemi na omŋarin ordaja onolgawtaki
 eve_00490,test,SAN,False,False,3.212,bi tik arəm anton emǯin,бииттык арам антон эмдин антон эмдин,biittɨk aram anton emdin anton emdin
 eve_00491,test,SAN,False,False,1.284,noŋan beriptən,ноӈан бэриптын,noŋan beriptɨn
@@ -502,15 +502,15 @@ eve_00499,test,SAN,False,False,3.141,bi kojettiwu n'an'inteki,неба смот�
 eve_00500,test,SAN,False,False,5.302,i iwli ǯutki gadajə olačaw tiwtiw,и эвли дётки гадаи тывтэв олэччала,i ewli d'otki gadai tɨwtew oleččala
 eve_00501,test,TJE,False,False,5.119,polina barin išačiklan gurgewčidaji,палина барин исэчиклэн гургэвчидэйи,palina barin isečiklen gurgewčideji
 eve_00502,test,TJE,False,False,1.175,orəlkar,оролкар,orolkar
-eve_00503,test,TJE,False,True,3.309,polina menken oletedden,палина мэнкэн олэтэддэн,palina menken oletedden
+eve_00503,test,TJE,False,False,3.309,polina menken oletedden,палина мэнкэн олэтэддэн,palina menken oletedden
 eve_00504,test,TJE,False,False,4.447,polina minnun oletten supu,палина миннун олэттэн чубу,palina minnun oletten čubu
 eve_00505,test,TJE,False,False,0.761,innun,иннум,innum
 eve_00506,test,TJE,False,False,1.933,ilan ijul'la,иллан ииллэн,illan iillen
 eve_00507,test,TJE,False,False,1.681,arčildəmattit,ялчилди маттытэ,jalčildi mattɨte
-eve_00508,test,TJE,False,True,3.944,bi arəm anton ajawren nui,би арам амтон аявуран нуив,bi aram amton ajawuran nuiw
+eve_00508,test,TJE,False,False,3.944,bi arəm anton ajawren nui,би арам амтон аявуран нуив,bi aram amton ajawuran nuiw
 eve_00509,test,TJE,False,False,4.022,bi ŋellem ǯalbu butenelǯir,би ӈэллэм дялбу бутэнэлдир,bi ŋellem d'albu buteneldir
 eve_00510,test,TJE,False,False,6.183,l'oša omŋarin timina urdei anawgajteki,лёша омӈарин тымина ордэхи онавгайду,l'oša omŋarin tɨmina ordehi onawgajdu
-eve_00511,test,TJE,False,True,3.997,bi arəm anton emǯin tarakam bi gunǯim,таракам би гондим,tarakam bi gondim
+eve_00511,test,TJE,False,False,3.997,bi arəm anton emǯin tarakam bi gunǯim,таракам би гондим,tarakam bi gondim
 eve_00512,test,TJE,False,False,2.487,bi undu etem gunne,би унду этэм гонэ,bi undu etem gone
 eve_00513,test,TJE,False,False,5.16,gerbutin što noŋan butenəllin,гэрбуттэн што ноӈастэ ноӈан бутэнэли,gerbutten što noŋaste noŋan buteneli
 eve_00514,test,TJE,False,False,3.663,bi nunnem badudaj orondu,би нуннам бадудай оронду,bi nunnam badudaj orondu
@@ -527,9 +527,7 @@ eve_00524,test,TJE,False,False,4.703,bi kojettiwu ašatkan koplečidden,би к�
 eve_00525,test,TJE,False,False,4.339,bi ajawrem ol'ottai supu memmeɣčimi,олэеттэй супу мэхмэкчими,olejettej supu mehmekčimi
 eve_00526,test,TJE,False,False,3.405,bi ajawriwu kilebu čakərlkan,би явриву килэбучакананкан,bi jawriwu kilebučakanankan
 eve_00527,train,AEP,False,False,1.982,radio polkala illatan,радива полкала илаттан,radiwa polkala ilattan
-eve_00528,train,AEP,False,False,3.981,polkala radio,полкала а вас проседди радиву или радиво,polkala a was proseddi radiwu ili radiwo
 eve_00529,train,AEP,False,False,1.342,radio tɵren,радиву торэн,radiwu toren
-eve_00530,train,AEP,False,False,3.303,radio nipkɛriu,радива нипкэриву нипкэриву,radiwa nipkeriwu nipkeriwu
 eve_00531,train,AEP,False,False,1.508,radio nipkɛli,радывав нипкэли,radɨwaw nipkeli
 eve_00532,train,AEP,False,False,1.721,bi ŋinɛ talliw,биен геннэ таруливу,bijen genne taruliwu
 eve_00533,train,AEP,False,False,1.568,u ŋinɛ tallisan,у ӈиннур талилисэн,u ŋinnur talilisen
@@ -549,15 +547,14 @@ eve_00546,train,AEP,False,False,1.806,bi goroddu biddim,городто бидд�
 eve_00547,train,AEP,False,False,1.181,awuški ɵrd'inni,авач курдинни,awač kurdinni
 eve_00548,train,AEP,False,False,1.821,bi gorodtaki hɵrdim,би гораттаки урэддэм,bi gorattaki ureddem
 eve_00549,train,AEP,False,False,2.922,bi ottaranduli hɵrdim,би отарандул урдым,bi otarandul urdɨm
-eve_00550,train,AEP,False,False,3.775,ɛtɨkɛn taburetka la orɨn,а есле делэто для себя а табуреткагай ориву,a jesl'e d'eleto dl'a seba a taburetkagaj oriwu
+eve_00550,train,AEP,False,False,2.352,ɛtɨkɛn taburetka la orɨn,етлэчитбэ табур яткагай ориву,jetlečitbe tabur jatkagaj oriwu
 eve_00551,train,AEP,False,False,2.501,ɛtɨkɛn mɛndɨ taburetka orin,амдето себе товуреткая ориву,amd'eto sebe towuretkaja oriwu
 eve_00552,train,AEP,False,False,1.841,in d'utki mo iverin,или дютки мавииврин,ili d'utki mawiiwrin
-eve_00553,train,AEP,False,False,3.384,kunm d'utki iverin,гунам дётки иврин  дётки иврин,gunam d'otki iwrin d'otki iwrin
 eve_00554,train,AEP,False,False,1.943,bi mɛn kanɨmniw okatki,бимэнкэн эмнэ окаптаки,bimenken emne okaptaki
 eve_00555,train,AEP,False,False,4.123,mo iverin d'u dotkin,мо виврин дютки а дюдоткин,mo wiwrin d'utki a d'udotkin
 eve_00556,train,AEP,False,False,1.581,okatla hoja olla,окатла оя олла,okatla oja olla
 eve_00557,train,AEP,False,False,3.742,i supu d'ebd'inni ili kašaw,есупу дибдинни или или касав,jesupu dibdinni ili ili kasaw
-eve_00558,train,AEP,False,False,2.101,noŋan urlin mɨgdinteki,ноӈан урин урэкчэнтэки,noŋan urin urekčenteki
+eve_00558,train,AEP,False,False,2.354,noŋan urlin urapčantaki,ноӈан уррин урэкчэнтэки,noŋan urrin urekčenteki
 eve_00559,train,AEP,False,False,1.401,mɨgdinduk evrin,мэгдынду кэврин,megdɨndu kewrin
 eve_00560,train,AEP,False,False,1.877,nali tolla durrin,ӈали тугла дурррин,ŋali tugla durrrin
 eve_00561,train,AEP,False,False,1.466,nali turla durrin,ӈала этавунникан,ŋala etawunnikan
@@ -565,7 +562,6 @@ eve_00562,train,AEP,False,False,2.021,asatkan bilgapɨllkan,асаткан би�
 eve_00563,train,AEP,False,False,1.681,bilgapɨn tetutten,билгапэмтытуттэн,bilgapemtɨtutten
 eve_00564,train,AEP,False,False,1.3,jač untalačinni,яч унталатэнни,jač untalatenni
 eve_00565,train,AEP,False,False,1.361,bi mɛn iččiw,би мэн иттыву,bi men ittɨwu
-eve_00566,train,AEP,False,False,2.421,bej desčidden kojkali,ти аили дисчиддэн,ti aili disčidden
 eve_00567,train,AEP,False,False,1.781,desčidden hullardelen,дэсчиддэн арам дула,desčidden aram dula
 eve_00568,train,AEP,False,False,2.461,fotografiala kojatli tar meni,фотографияла коетли тармэни,fotografijala kojetli tarmeni
 eve_00569,train,AEP,False,False,2.188,i mɛn ittiš ɸotograɸijalɛ,и мэн иттыс фотографияла,i men ittɨs fotografijala
@@ -575,28 +571,25 @@ eve_00572,train,AEP,False,False,4.663,karčindula uŋan kušete risuetten,кар
 eve_00573,train,AEP,False,False,1.522,stoldɨ tɨlačidden,сталда тэгэлчиддэн,stalda tegelčidden
 eve_00574,train,AEP,False,False,1.723,stol dalilan tɨlačidden,столанчиндун тэгэчиддэн,stolančindun tegečidden
 eve_00575,train,AEP,False,False,1.14,stol ančindun,столанчиндун,stolančindun
-eve_00576,train,AEP,False,False,2.803,noŋan mɛrdur gadɨn,дэ мэрдур габитэн,de merdur gabiten
 eve_00577,train,AEP,False,False,1.661,ančindulau koška,анчун боллаву коскан,ančun bollawu koskan
 eve_00578,train,AEP,False,False,1.2,jakawu tarak,якаву тарак,jakawu tarak
-eve_00579,train,AEP,False,False,1.18,hollaki urrin,олаки уррин,olaki urrin
+eve_00579,train,AEP,False,False,1.893,okat hollaki urrin,окату олаки уррин,okatu olaki urrin
 eve_00580,train,AEP,False,False,2.122,ŋidɛ mɛn nɛiwɛtɛn,ӈитэс нимэнинэивэттэ,ŋites nimenineiwette
 eve_00581,train,AEP,False,False,2.165,hotaran ulilin bi oletdem,отаран улилин би ӈэнэддэм,otaran ulilin bi ŋeneddem
-eve_00582,train,AEP,False,False,1.724,hotaran bardalin,оторан бардалин,otoran bardalin
+eve_00582,train,AEP,False,False,2.856,hotaran bardalin,тар оторан бардалин,tar otoran bardalin
 eve_00583,train,AEP,False,False,1.708,hotaran bassaki,араа отарам басшаки,araa otaram basšaki
 eve_00584,train,AEP,False,False,1.2,okat bassaki,окато басшаки,okato basšaki
 eve_00585,train,AEP,False,False,1.301,bardala bišni,бардала бисни,bardala bisni
-eve_00586,train,AEP,False,False,0.8,ašap ar,яше парал,jaše paral
 eve_00587,train,AEP,False,False,1.08,urli ertaki,урлиртэкэ,urlirteke
 eve_00588,train,AEP,False,False,1.821,minu d'epki tɨlɨčidden,мину дэпки тэгэчиддэн,minu depki tegečidden
 eve_00589,train,AEP,False,False,1.981,škola d'u ančindulan,скола дюванчин дулан,skola d'uwančin dulan
 eve_00590,train,AEP,False,False,1.1,ile škola,илэ школа,ile škola
 eve_00591,train,AEP,False,False,0.84,ununni,унунни,ununni
 eve_00592,train,AEP,False,False,2.181,čukačan mola tɨlɨčidden,дёкачан мола тэгэчиддэн,d'okačan mola tegečidden
-eve_00593,train,AEP,False,False,1.741,momi tɵŋerli,аӈчан тоӈэрли,aŋčan toŋerli
 eve_00594,train,AEP,False,False,1.061,toll'a udnan,толлэ уднан,tolle udnan
 eve_00595,train,AEP,False,False,2.641,okaška čidalan udančɨddɨn,укаска чидалан удандидутан,ukaska čidalan udandidutan
 eve_00596,train,AEP,False,False,2.401,bej tɵŋ'aru erelin,бей тоӈару эрэллин,bej toŋaru erellin
-eve_00597,train,AEP,False,False,3.582,bej ilačidden ulitsa mudandulan,бейилачэддэн улиса мудандулан,bejilačedden ulisa mudandulan
+eve_00597,train,AEP,False,False,3.816,bej ilačidden ulitsa mudandulan,бэйилачэддэн улиса мудандулан,bejilačedden ulisa mudandulan
 eve_00598,train,AEP,False,False,1.28,jaw unirišan,рявунирисэн,rawunirisen
 eve_00599,train,AEP,False,False,1.341,ŋi erew unirin,ӈиэрэ гунирин,ŋiere gunirin
 eve_00600,train,AEP,False,False,1.461,bi urdim tartaki,би урдим тарктаки,bi urdim tarktaki
@@ -610,18 +603,17 @@ eve_00607,train,AEP,False,False,1.241,amnak ŋɨnɨddim,амнак ӈэниди�
 eve_00608,train,AEP,False,False,1.121,ojle n'ama,холилэ няма,holile n'ama
 eve_00609,train,AEP,False,False,2.281,ergile n'amšan,эргилэвунизу нямшан,ergilewunizu n'amšan
 eve_00610,train,AEP,False,False,4.402,koška ogorodli girkavačidden,коска огородла огородла гиркавачиддан,koska ogorodla ogorodla girkawačiddan
-eve_00611,train,AEP,False,False,2.282,d'udul dali n'oča išun,дётэлдэлин нёча исун,d'oteldelin n'oča isun
+eve_00611,train,AEP,False,False,2.534,d'udul dali n'oča išun,дётэлдэлин нёча исун,d'oteldelin n'oča isun
 eve_00612,train,AEP,False,False,1.602,mɛndɨ ɛtɨkɛn gadɨn,ари мэндытыкэн гэдын,ari mendɨtɨken gedɨn
 eve_00613,train,AEP,False,False,1.422,ɛtɨkɛn mɛndɨ gadɨn,этыкэн мэндэ гадии,etɨken mende gadii
 eve_00614,train,AEP,False,False,1.381,noŋan nimgaŋɨn,ноӈан нимӈанин,noŋan nimŋanin
-eve_00615,train,AEP,False,False,4.602,undule oron bišni,унду унду бисни н бисни,undu undu bisni n bisni
 eve_00616,train,AEP,False,False,1.201,in orše biše,видсна что бук ваше,widsna čto buk waše
 eve_00617,train,AEP,False,False,2.666,polina orbi bɛririn,рял орби бэририн,ral orbi beririn
 eve_00618,train,AEP,False,False,1.282,pečkala tɵlle,печкала тога,pečkala toga
 eve_00619,train,AEP,False,False,1.081,tɵll durren,тав дуррэн,taw durren
 eve_00620,train,AEP,False,False,3.462,mo tɨkrin pečka ejelen,мо тыкрин пэчкал,mo tɨkrin pečkal
 eve_00621,train,AEP,False,False,1.881,bi urdim prazdniktaki,би урдим празниктаки,bi urdim prazniktaki
-eve_00622,train,AEP,False,False,1.563,ɛrɛk ačča d'una,эрэ качча дёна,ere kačča d'ona
+eve_00622,train,AEP,False,False,1.563,ɛrɛk ačča d'una,эре качча дёна,ere kačča d'ona
 eve_00623,train,AEP,False,False,2.425,ɛrɛk ačča d'ula,дюла ачча дюна,d'ula ačča d'una
 eve_00624,train,AEP,False,False,1.262,d'ugai orin,дюгаорин,d'ugaorin
 eve_00625,train,AEP,False,False,1.142,d'ugai odin,дюга ӫдин,d'uga ɵdin
@@ -639,7 +631,7 @@ eve_00636,train,AEP,False,False,1.442,bi ɛmurɛm turkikan,илле эмурэм
 eve_00637,train,AEP,False,False,1.703,bi ɛmurɛm turkigaš,би эмурэм туркигач,bi emurem turkigač
 eve_00638,train,AEP,False,False,1.673,bi ollaŋgaɛ gaddiwu,би оллангаикадыву,bi ollangaikadɨwu
 eve_00639,train,AEP,False,False,1.783,noŋan ollaŋgaɛ gaddin,ноӈан оллоӈгайикадин,noŋan olloŋgajikadin
-eve_00640,train,AEP,False,False,2.865,okatla olla bisɵni,окатла олла олла бисни,okatla olla olla bisni
+eve_00640,train,AEP,False,False,3.116,okatla olla bisɵni,окатла олла олла бисни,okatla olla olla bisni
 eve_00641,train,AEP,False,False,1.503,atakaŋai bakli,хачакаӈаи бакка,hačakaŋai bakka
 eve_00642,train,AEP,False,False,1.763,at'akargawur bakŋasen,атыкаргавур бакмасан,atɨkargawur bakmasan
 eve_00643,train,AEP,False,False,4.366,alikal stolla ɛrɛkši tarak kuŋadu,аликал стола эрэкэси тарак куӈаду,alikal stola erekesi tarak kuŋadu
@@ -650,7 +642,7 @@ eve_00647,train,AEP,False,False,2.144,ɛrɛk ollaw debeldiwun gaɵwur,эрэк �
 eve_00648,train,AEP,False,False,1.521,erek olla debeldim,тэрэк олла дибэлдывэн,terek olla dibeldɨwen
 eve_00649,train,AEP,False,False,1.603,ekmu borin uken'u,экму бурин укэню,ekmu burin uken'u
 eve_00650,train,AEP,False,False,2.083,ekmu borin ukɛniŋgaku,уму бури уканиӈгэку,umu buri ukaniŋgeku
-eve_00651,train,AEP,False,False,0.793,uken'u,укэн,uken
+eve_00651,train,AEP,False,False,3.414,ukenimu stolduk tikrin,укэн столдук тыкрин тыкрин уа,uken stolduk tɨkrin tɨkrin ua
 eve_00652,train,AEP,False,False,1.602,nimektida borili,нимэктыдэ борили,nimektɨde borili
 eve_00653,train,AEP,False,False,3.265,nimektida d'upliŋgan borikašnan,нимэктыдэ диплэӈгэн бурэкэснэн,nimektɨde dipleŋgen burekesnen
 eve_00654,train,AEP,False,False,3.165,nimerdu orangatan bodakaš,нимэр д оллам ороӈгатан борэкэс,nimer d ollam oroŋgatan borekes
@@ -659,7 +651,6 @@ eve_00656,train,AEP,False,False,1.482,ollaŋgaš onal'ariwu,уллаӈгаси �
 eve_00657,train,AEP,False,False,1.542,munnukangai ɛpkinin,муннуканга юпкэнин,munnukanga jupkenin
 eve_00658,train,AEP,False,False,2.204,munnukam ɛpkinin,н муннукан мусни,n munnukan musni
 eve_00659,train,AEP,False,False,1.763,men turkigan burin,мэн туркиками бурин,men turkikami burin
-eve_00660,train,AEP,False,False,4.638,noŋan turkiganutan burin,ада уани туркикамутан бурин,ada uani turkikamutan burin
 eve_00661,train,AEP,False,False,1.262,erek mun orbun,эрек мун ороббун,erek mun orobbun
 eve_00662,train,AEP,False,False,1.663,d'urbe kuŋaŋalbarin,дюрбакуӈаӈалбарин,d'urbakuŋaŋalbarin
 eve_00663,train,AEP,False,False,1.682,mun d'ugakun ačča,мундюгакуначчи,mund'ugakunačči
@@ -673,10 +664,10 @@ eve_00670,train,AEP,False,False,1.451,anton awaddan,антонаваддан,ant
 eve_00671,train,AEP,False,False,1.282,nali minerin,ӈали минэрин,ŋali minerin
 eve_00672,train,AEP,False,False,1.402,budeli minerin,будэли минэрин,budeli minerin
 eve_00673,train,AEP,False,False,1.614,anton meni minerin,кэн тон мэни минэр,ken ton meni miner
-eve_00674,train,AEP,False,False,1.86,anton ešken,антонмэни эскэн,antonmeni esken
+eve_00674,train,AEP,False,False,2.193,anton meni ešken,антон мэни эскэн,anton meni esken
 eve_00675,train,AEP,False,False,1.08,anton ešken,антон эшкэн,anton ešken
 eve_00676,train,AEP,False,False,2.081,etɨken meni torren,этыкэн мэни торэн,etɨken meni toren
-eve_00677,train,AEP,False,False,1.67,anton mendi ŋellin,антон мэнди ӈэрлэн,anton mendi ŋerlen
+eve_00677,train,AEP,False,False,1.931,anton mendi ŋellin,антон мэнди ӈэллэн,anton mendi ŋellen
 eve_00678,train,AEP,False,False,1.98,anton mendi ŋellin,мэнди мэнди ӈэллэн,mendi mendi ŋellen
 eve_00679,train,AEP,False,False,2.229,atikan mendi ollaw unirin,атакан олла мэнды унирин,atakan olla mendɨ unirin
 eve_00680,train,AEP,False,False,1.695,ollaŋaj unirin,ала оллаӈгай вунидин,ala ollaŋgaj wunidin
@@ -685,7 +676,7 @@ eve_00682,train,AEP,False,False,1.892,mendoli d'uredden,эмэн доли тор
 eve_00683,train,AEP,False,False,1.173,bej urrin,бэй уррин,bej urrin
 eve_00684,train,AEP,False,False,1.001,bej ɵrča,беӫрча,beɵrča
 eve_00685,train,AEP,False,False,1.722,bej marin boŋgačam,марин буӈгача,marin buŋgača
-eve_00686,train,AEP,False,False,3.003,buŋačan bej marin,боӈгачам эрек бей марин,boŋgačam erek bej marin
+eve_00686,train,AEP,False,False,2.995,buŋačan erek bej marin,боӈгачам эрек бей марин,boŋgačam erek bej marin
 eve_00687,train,AEP,False,False,3.129,ittem beju inu iranuddiw,иттэм бэё ину иран уддыв,ittem bejo inu iran uddɨw
 eve_00688,train,AEP,False,False,7.453,bej tinew iranurin nimegned tik unet iranudden,госте нимэ гости это нимэгнатэн а сегодня тык унэт ирануддан,gost'e nime gosti eto nimegnaten a segodn'a tɨk unet iranuddan
 eve_00689,train,AEP,False,False,3.265,tinəpəl'bə nimeɣnəčerbə iranuddən,тинэ пэлбэ нимэгнэ чэлбэ ирануддан,tine pelbe nimegne čelbe iranuddan
@@ -695,11 +686,10 @@ eve_00692,train,AEP,False,False,2.462,anton nedin konfeta karmandulaj,антон
 eve_00693,train,AEP,False,False,1.641,bej meni ajawran,бей мэни аявран,bej meni ajawran
 eve_00694,train,AEP,False,False,4.601,kuŋan akɨnten men kunalbɨ iččukačidden fotografijala,куӈалакантан куӈал болчукачиддэн фотографияла,kuŋalakantan kuŋal bolčukačidden fotografijala
 eve_00695,train,AEP,False,False,3.561,bej itten knižka men ančindulaj,бэиттын кн кэнискэ мэн анчиндулаи,beittɨn kn keniske men ančindulai
-eve_00696,train,AEP,False,False,1.156,tog men durellin,эмэнкэн дурэнни,emenken durenni
-eve_00697,train,AEP,False,False,1.761,tog men durellin,тог мэнкэн дурэллэн,tog menken durellen
-eve_00698,train,AEP,False,False,1.321,okat tilkannin,окартилканин,okartilkanin
+eve_00696,train,AEP,False,False,2.313,tog men ken durellin,тол мэнкэн дурэллэн,tol menken durellen
+eve_00697,train,AEP,False,False,2.013,tog men durellin,тог мэнкэн дурэллэн,tog menken durellen
+eve_00698,train,AEP,False,False,1.552,okat tilkannin,окактылканин,okaktɨlkanin
 eve_00699,train,AEP,False,False,3.315,bi bakrin ollaw kuŋan ulečewɨtten,би бакари боллав куӈал улэчэвэтэн,bi bakari bollaw kuŋal ulečeweten
-eve_00700,train,AEP,False,False,0.911,kuŋan,куӈал улэч,kuŋal uleč
 eve_00701,train,AEP,False,False,2.488,bi nimqanič orom baɣənuqaniwu,би нимканничорам баганукан иву,bi nimkanničoram baganukan iwu
 eve_00702,train,AEP,False,False,2.646,ninkami balinkaniwu orom,ударит бэгэнуканиву ором,udarit begenukaniwu orom
 eve_00703,train,AEP,False,False,3.617,er nimkami orom balankančawu,эрним каӈи ором багануканчаву,ernim kaŋi orom baganukančawu
@@ -733,47 +723,44 @@ eve_00730,train,AEP,False,False,1.901,bi aram noŋan ike iwetten,пиярам н
 eve_00731,train,AEP,False,False,5.781,noŋan iken ikedəlleken čeled'ur umettu ikenid'otte noŋnunni,ноӈан икэн икадиллэкэн челэдюр умэтту иканэддётта ноӈнунни,noŋan iken ikadilleken čeled'ur umettu ikanedd'otta noŋnunni
 eve_00732,train,AEP,False,False,3.335,noŋan ikenneken bi turkuwettem uklešne,ноӈан икэннэкэн би туркувэттэ муклэчнэ,noŋan ikenneken bi turkuwette muklečne
 eve_00733,train,AEP,False,False,2.942,kuŋan beripteken akadmar gelnadin,куӈа бэриптэкэн акадмар гэлнэдин,kuŋa beripteken akadmar gelnedin
-eve_00734,train,AEP,False,False,4.52,kuŋan ɨmniketen eniŋe olkin,куӈал эмнэкэтан бабашка ен,kuŋal emneketan babaška jen
-eve_00735,train,AEP,False,False,2.241,er mo akmu gonča,эр моо акму гончан,er moo akmu gončan
+eve_00735,train,AEP,False,False,2.241,er mo akmu gonča,эр мо акму гончан,er mo akmu gončan
 eve_00736,train,AEP,False,False,4.311,p'is'mo p'is'mow gaščiriwu l'oša on'adan,бисмо бисмов гастиривулёса онядан,bismo bismow gastiriwul'osa on'adan
 eve_00737,train,AEP,False,False,4.099,toŋar agd'an ešni uli n ičur,тоӈар ээгден эсни улин ичур,toŋar eegd'en esni ulin ičur
 eve_00738,train,AEP,False,False,3.502,toŋer mudanni ešni ičur,тоӈэр муданни эсниичур,toŋer mudanni esniičur
 eve_00739,train,AEP,False,False,5.084,toŋer qalbin ešni ulindatitta,тоӈар  калбинэсни улиндэтыттэ,toŋar kalbinesni ulindetɨtte
 eve_00740,train,AEP,False,False,3.055,oron išen dukturuča,орон исэн дуктуруча,oron isen dukturuča
 eve_00741,train,AEP,False,False,3.685,turaki mo ojdelen tɨɣɨčiddin,тураки му муа ойдэлэн тэгэчиддэн,turaki mu mua ojdelen tegečidden
-eve_00742,train,AEP,False,False,2.594,indu morozheningaš emeniwun,инду маросиннингас эмэнивун,indu marosinningas emeniwun
+eve_00742,train,AEP,False,False,2.593,indu morozheningaš emeniwun,инду маросиннэӈгэс эмэнивун,indu marosinneŋges emeniwun
 eve_00743,train,AEP,False,False,1.342,indu emenčawun,инду эмэнчэвун,indu emenčewun
-eve_00744,train,AEP,False,False,5.341,čukačan tɨgɨd čiddɨken hulɨchan nurmarin,чукачан тэгэдчиддэкэн уличане,čukačan tegedčiddeken uličan'e
+eve_00744,train,AEP,False,False,5.338,čukačan tɨgɨd čiddɨken hulɨchan nurmarin,чукачан тэгэтчиддэкэн уличан,čukačan tegetčiddeken uličan
 eve_00745,train,AEP,False,False,4.948,čukačan dočaddakan ulichan nurmarin,аачан до дочиддакан уличан нюрмарин,aačan do dočiddakan uličan n'urmarin
 eve_00746,train,AEP,False,False,1.895,čukačan dočetdeken,чуркачан дочиддакан,čurkačan dočiddakan
 eve_00747,train,AEP,False,False,3.037,kuŋaw emenčuwuten mendi gadewu,куӈав эмэнчэвутэн мэнды гардывуэч,kuŋaw emenčewuten mendɨ gardɨwueč
 eve_00748,train,AEP,False,False,4.136,kuŋaw emenčuweten bi mendulaji emen iwu,которово оставили би мэндулэй эмэниву,kotorowo ostawili bi mendulej emeniwu
-eve_00749,train,AEP,False,False,0.68,ollaw,оллав ди,ollaw di
-eve_00750,train,AEP,False,False,1.421,atikan ukčenen,ачакан укчэннин,ačakan ukčennin
+eve_00750,train,AEP,False,False,1.512,atikan ukčenen,ачакан укчэннин,ačakan ukčennin
 eve_00751,train,AEP,False,False,1.681,anton ešken noŋman,антон эшкин нонман,anton eškin nonman
 eve_00752,train,AEP,False,False,3.244,oleg tannin knižkaw noŋandun,али як таӈмин кэнискэв ноӈандунта,ali jak taŋmin keniskew noŋandunta
-eve_00753,train,AEP,False,False,3.301,beil beririten untɨwar,бэйл бэририн мэн унтыичт,bejl beririn men untɨičt
+eve_00753,train,AEP,False,False,3.536,beil beririten mer untɨwar,бэйл бэрерин мэн унтыйичтоэ,bejl bererin men untɨjičtoe
 eve_00754,train,AEP,False,False,3.562,etɨken men okattki ŋinnin,этыкэн мэнкэн окаттаки ӈэннин,etɨken menken okattaki ŋennin
-eve_00755,train,AEP,False,False,6.093,bujuritən d'el'genkew ukl'addiw bukašle,буюритэн дылгэнкэв уклэддыв букэслэ букэстэ уклэддэ,bujuriten dɨlgenkew ukleddɨw bukesle bukeste ukledde
+eve_00755,train,AEP,False,False,1.771,bukaštu ukl'addiw,букастуклэддыв,bukastukleddɨw
 eve_00756,train,AEP,False,False,4.85,gɨnnitən bəjteki urekčendule ičuritki,ӈэннитэн бэитэки урэкчэндулэ ичуритки,ŋenniten beiteki urekčendule ičuritki
 eve_00757,train,AEP,False,False,1.767,bi ŋarilleken urd'im,би ӈэриллэкэн урдим,bi ŋerilleken urdim
 eve_00758,train,AEP,False,False,1.724,emnin ŋarilčelen,эӈнин ӈарилчэлэн,eŋnin ŋarilčelen
 eve_00759,train,AEP,False,False,1.725,gali anton bakčawan,галян тон бакчаван,gal'an ton bakčawan
-eve_00760,train,AEP,False,False,1.685,neli emučaji,нэли эмучэйи,neli emučeji
+eve_00760,train,AEP,False,False,1.891,neli emučaji,нэли эмучэйи о,neli emučeji o
 eve_00761,train,AEP,False,False,1.867,emučaji čelewen neli,эмучайичелэвэрнэли,emučajičelewerneli
 eve_00762,train,AEP,False,False,3.32,emučaji čellewen neli,ринёс нэли чэлэвэн нэли,rin'os neli čelewen neli
 eve_00763,train,AEP,False,False,2.141,bi ittem in emčewuš,би иттэм инэмчэвус,bi ittem inemčewus
 eve_00764,train,AEP,False,False,2.708,bi ittem beju emčew,бииттэн бэю э эмчэв,biitten beju e emčew
 eve_00765,train,AEP,False,False,2.003,bi ešem ar ŋiw tala ittiš,бисамармив тала юттыс,bisamarmiw tala juttɨs
 eve_00766,train,AEP,False,False,2.682,bi ešem ar ŋiwda ittiwu,би есэмара ӈивда иттыву,bi jesemara ŋiwda ittɨwu
-eve_00767,train,AEP,False,False,2.181,noŋan ešni ar niwda ittin,ноӈан эс нара нив иттын,noŋan es nara niw ittɨn
+eve_00767,train,AEP,False,False,2.254,noŋan ešni ar niwda ittin,ноӈан эс нара нив иттын,noŋan es nara niw ittɨn
 eve_00768,train,AEP,False,False,3.336,aŋatattan emuči bodučalbu,анӈачтатаннан эмуч бодучалбу,anŋačtatannan emuč bodučalbu
 eve_00769,train,AEP,False,False,3.282,anŋattitən emuče bodučalbu,анӈаттатана эмучэ бодучал болла,anŋattatana emuče bodučal bolla
 eve_00770,train,AEP,False,False,2.673,antona ulgimniw jawu emurin,онтонна улгэмниву яв эмуринэ,ontonna ulgemniwu jaw emurine
 eve_00771,train,AEP,False,False,1.634,bi gadɨn anton emučawan,ардывантон эмучэвэни,ardɨwanton emučeweni
 eve_00772,train,AEP,False,False,3.254,noŋan un erek ešni nodbiši,ноӈан унерэк эснинот биси,noŋan un'erek esninot bisi
 eve_00773,train,AEP,False,False,2.604,noŋan ittin okat bardalan,тын окат бардалан,tɨn okat bardalan
-eve_00774,train,AEP,False,False,1.704,oǯiŋənni turkiw,ноӈандун гуниву турки,noŋandun guniwu turki
 eve_00775,train,AEP,False,False,1.381,urkew aŋannə,уркэвна наӈа э,urkewna naŋa e
 eve_00776,train,AEP,False,False,2.128,urkew nan eten aŋar,уркэвнэн этэн наӈар,urkewnen eten naŋar
 eve_00777,train,AEP,False,False,2.138,i eten urkew aŋar,и атэнни уркаваӈар,i atenni urkawaŋar
@@ -787,13 +774,12 @@ eve_00784,train,AEP,False,False,1.043,utalašnin,уталасмин,utalasmin
 eve_00785,train,AEP,False,False,2.063,ešten turakiw neiwettə,эстэн туракив нэивэтты,esten turakiw neiwettɨ
 eve_00786,train,AEP,False,False,3.637,eǯille ašukaŋakille turakilbə,эдиллэ асукаӈнакилла туракилба,edille asukaŋnakilla turakilba
 eve_00787,train,AEP,False,False,0.822,tinnin,тинин,tinin
-eve_00788,train,AEP,False,False,0.98,tinin,арки гунин,arki gunin
 eve_00789,train,AEP,False,False,1.873,bi guniwu arčandan,мугунин арчандаку,mugunin arčandaku
 eve_00790,train,AEP,False,False,2.361,akmu arčamkanin,акму арчанканин,akmu arčankanin
 eve_00791,train,AEP,False,False,2.626,ile alik ačča ilede,иле алик ачча иледэ,il'e alik ačča il'ede
 eve_00792,train,AEP,False,False,1.763,sumkaleš iakəwu,сумкэлэс якаву,sumkeles jakawu
 eve_00793,train,AEP,False,False,1.565,iakəwu sumkaleš,те якаву сумкэлэс,t'e jakawu sumkeles
-eve_00794,train,AEP,False,False,1.902,ulgəmni en'mur,улгэмни эньмурили,ulgemni en'murili
+eve_00794,train,AEP,False,False,2.795,ulgəmni en'mur ekmur,улгэмни эньмур илиэкмур,ulgemni en'mur iliekmur
 eve_00795,train,AEP,False,False,1.273,ekmi ulgəmni,экми улгэмни,ekmi ulgemni
 eve_00796,train,AEP,False,False,0.982,ulgimili,улгимили,ulgimili
 eve_00797,train,AEP,False,False,1.248,ulgimiddu,улгимидду,ulgimiddu
@@ -816,17 +802,15 @@ eve_00813,train,"BML,KLE",False,False,11.306,min aknu avganač immeddɨn esatki 
 eve_00814,train,"BML,KLE",False,False,5.423,min aknu ukutten leningradla,тач аку упуттэн линин гатла,tač aku uputten linin gatla
 eve_00815,train,"BML,KLE",False,False,1.215,awuški ɵrrin,авоски уррит,awoski urrit
 eve_00816,train,"BML,KLE",False,False,1.561,d'utki ŋindɨm,дюткийи ӈэнуттэм,d'utkiji ŋenuttem
-eve_00817,train,"BML,KLE",False,False,1.401,morundašnottu,мурандаснаоту,murandasnaotu
+eve_00817,train,"BML,KLE",False,False,1.401,morundašnottu,мурандаснаопту,murandasnaoptu
 eve_00818,train,"BML,KLE",False,False,1.587,awuški ɵrrin ton'a,аушки уррен говорит,auški urren goworit
-eve_00819,train,"BML,KLE",False,False,9.647,teleŋŋotten jak bišne telleŋ mirla,дэлэӈӈоттэн як бисни тэлэӈ мирла,deleŋŋotten jak bisni teleŋ mirla
+eve_00819,train,"BML,KLE",False,False,9.874,teleŋŋotten jak bišne telleŋ mirla,тэлэӈӈоттэн як бисни тэлэӈ мирла,teleŋŋotten jak bisni teleŋ mirla
 eve_00820,train,"BML,KLE",False,False,4.642,noŋan teleŋnen awuškekan ɵllotten,ноӈан тэлэӈнин аваскикан оллёттин,noŋan teleŋnin awaskikan oll'ottin
 eve_00821,train,"BML,KLE",False,False,6.563,noŋartan ɵll'ɵčota ortaki murundavatta irredu,ноӈартан оллэчот ортаки мурандаваттада муррандава,noŋartan ollečot ortaki murandawattada murrandawa
 eve_00822,train,"BML,KLE",False,False,1.401,olla takrareš,оӈлав таккаларис,oŋlaw takkalaris
-eve_00823,train,"BML,KLE",False,False,3.562,ašaparɨlla ašaparɨlle,асо паралла тарочигэ аса паралла,aso paralla taročige asa paralla
 eve_00824,train,"BML,KLE",False,False,1.321,ollu takraŋašan,ола такраӈачан,ola takraŋačan
 eve_00825,train,"BML,KLE",False,False,2.504,čandɨr takraŋanni olla,дандэр такраӈанни оллап,dander takraŋanni ollap
 eve_00826,train,"BML,KLE",False,False,2.842,bi debemšim takrača,та дибэмшэм таккарачар,ta dibemšem takkaračar
-eve_00827,train,"BML,KLE",False,False,5.165,bi takrača debemšim,бие такарачав дибэмшэм якачиу дибэмэ,bije takaračaw dibemšem jakačiu dibeme
 eve_00828,train,"BML,KLE",False,False,4.501,budinne ollɨŋaku bišikende,торибу оаӈ оллаӈгаку бисэкэндэр,toribu oaŋ ollaŋgaku bisekender
 eve_00829,train,"BML,KLE",False,False,3.346,budinne bi ollaw debemšim,будинни би оллов дибэмшэм,budinni bi ollow dibemšem
 eve_00830,train,"BML,KLE",False,False,4.522,ollaŋašan bišni bišikende boŋe boriŋašan,оллаӈасан бисни бисэкэн дэ боӈай бориӈасан,ollaŋasan bisni biseken de boŋaj boriŋasan
@@ -839,24 +823,24 @@ eve_00836,train,"BML,KLE",False,False,3.105,noŋan n'ončidan magazintaki,ноӈ
 eve_00837,train,"BML,KLE",False,False,1.321,miekattɨwor,микэттэвэро,mikettewero
 eve_00838,train,"BML,KLE",False,False,1.641,miekattɨwor tare,эмикэттавэр тара,emikettawer tara
 eve_00839,train,"BML,KLE",False,False,2.261,mutte miekačitdɨwun,нимер микэчиддывун,nimer mikečiddɨwun
-eve_00840,train,"BML,KLE",False,False,2.291,bu bujla miekačidɨwun,бу буила микэчиддывун,bu buila mikečiddɨwun
+eve_00840,train,"BML,KLE",False,False,2.291,bu bujla miekačidɨwun,бу була микэчиддывун,bu bula mikečiddɨwun
 eve_00841,train,"BML,KLE",False,False,1.933,eleken bitlille,элэкэн бидлиллэ,eleken bidlille
 eve_00842,train,"BML,KLE",False,False,2.342,bitlille ken ed'ille hurkil,бидлиллэкэн эйдиллэ уркир,bidlilleken ejdille urkir
 eve_00843,train,"BML,KLE",False,False,3.382,ok emd'in nelke,ок эмдин э нэлкэ,ok emdin e nelke
 eve_00844,train,"BML,KLE",False,False,3.334,ojan alladin tɨtutten,алладин алладин тэтуддэ,alladin alladin tetudde
-eve_00845,train,"BML,KLE",False,False,2.643,dokal dewatan buila,докал дэгэттэн буйла,dokal degetten bujla
+eve_00845,train,"BML,KLE",False,False,6.784,dokal dewatan buila mo bujla dejla tan doka,докал дэгэтэн буйла мо буйла дэгэттэн докал,dokal degeten bujla mo bujla degetten dokal
 eve_00846,train,"BML,KLE",False,False,2.865,melumettej n'arukagli,мэлэмэттэн нярукагли,melemetten n'arukagli
 eve_00847,train,"BML,KLE",False,False,3.365,okat ulilen girkačadan,окатэвэлилин гиркавачэддэм,okatewelilin girkawačeddem
 eve_00848,train,"BML,KLE",False,False,2.143,jaw neked'inni gorodla,ян нэкэддинни горадла,jan nekeddinni goradla
-eve_00849,train,"BML,KLE",False,False,2.964,koška dɨščiden tɨrule,коскэ дэсчиддэн тэрулэ,koske desčidden terule
-eve_00850,train,"BML,KLE",False,False,3.445,du ilattan mɨkdɨn ejelen,дю илаттан мэгдэн эелэн,d'u ilattan megden ejelen
+eve_00849,train,"BML,KLE",False,False,3.216,koška dɨščiden tɨrule,коскэ дэсчиддэн тэрулэ,koske desčidden terule
+eve_00850,train,"BML,KLE",False,False,3.691,du ilattan mɨkdɨn ejelen,дю илаттан мэгдэн эелэн,d'u ilattan megden ejelen
 eve_00851,train,"BML,KLE",False,False,6.427,bi meni ittiwu ičimkendula,би мэни иттыву  это ункэчиндулэ,bi meni ittɨwu eto unkečindule
 eve_00852,train,"BML,KLE",False,False,1.823,mo dɨščin otaran,мод эстин отаран,mod estin otaran
 eve_00853,train,"BML,KLE",False,False,2.744,okatla temattan olla,окатла тэматтаналла,okatla temattanalla
 eve_00854,train,"BML,KLE",False,False,2.724,mo temčin okatla,мот эӈчэн окатли,mot eŋčen okatli
 eve_00855,train,"BML,KLE",False,False,3.225,mo okatla eŋekle,му окатла энӈэклэ,mu okatla enŋekle
 eve_00856,train,"BML,KLE",False,False,2.984,budim kinigaw araknumi,будим киникав ар актуми,budim kinikaw ar aktumi
-eve_00857,train,"BML,KLE",False,False,2.344,unurin jasalim ŋitarak,унурин ясалин ӈи тараку,unurin jasalin ŋi taraku
+eve_00857,train,"BML,KLE",False,False,2.595,unurin jasalim ŋitarak,унорин ясалин ӈи таракто,unorin jasalin ŋi tarakto
 eve_00858,train,"BML,KLE",False,False,3.386,oleg tɨkren tegenmejduk,олек тыкрин тэгэнмэйдук,ol'ek tɨkrin tegenmejduk
 eve_00859,train,"BML,KLE",False,False,3.486,gajmačip ručka karandaš,гэймаччип эручкэв карандас,gejmaččip eručkew karandas
 eve_00860,train,"BML,KLE",False,False,1.482,kuŋani gelen,куӈаӈи гэлэн,kuŋaŋi gelen
@@ -886,7 +870,7 @@ eve_00883,train,"BML,KM",False,False,3.988,rita geleddin varja určewen,эрит
 eve_00884,train,"BML,KM",False,False,3.392,bi ŋelliwu kuŋa tikčiŋadun,би ӈэлиддыву куӈэтиктиӈэдун,bi ŋeliddɨwu kuŋetiktiŋedun
 eve_00885,train,"BML,KM",False,False,2.672,bi ŋeliddiwu tikčiŋadi,би ӈэлиддыву тыкчиӈэды,bi ŋeliddɨwu tɨkčiŋedɨ
 eve_00886,train,"BML,KM",False,False,8.319,n'ari badden taŋnaŋe taŋed'akteki,няри баддан таӈнаӈа таӈидяктаки,n'ari baddan taŋnaŋa taŋid'aktaki
-eve_00887,train,"BML,KM",False,False,5.0,n'ari badden girkawattaj taŋed'akteki,няри баддын гиркаваддай гиркаваттай тэӈэдяр,n'ari baddɨn girkawaddaj girkawattaj teŋed'ar
+eve_00887,train,"BML,KM",False,False,4.156,n'ari badden girkawattaj taŋed'akteki,няри баддын гиркаваддай гиркавадтай,n'ari baddɨn girkawaddaj girkawadtaj
 eve_00888,train,"BML,KM",False,False,6.739,kuŋal omŋariten ekmur amnak emdiŋadun,куӈал омӈаритэн экмур амнак эмдыӈэдун,kuŋal omŋariten ekmur amnak emdɨŋedun
 eve_00889,train,"BML,KM",False,False,8.965,enimu d'oŋčin čajŋet mannurin,эниму дёмчэн чаимгут манурин,enimu d'omčen čaimgut manurin
 eve_00890,train,"BML,KM",False,False,1.37,badden ureŋe,баддын ураӈга,baddɨn uraŋga
@@ -905,11 +889,11 @@ eve_00902,train,"BML,KVL",False,False,1.445,ušindarin d'olu,а усиӈдэри
 eve_00903,train,"BML,KVL",False,False,6.272,noŋan girkadden nimkanie d'awatnakan,ноӈан гирка гиркаддан нимканӈилайи дяватнакан,noŋan girka girkaddan nimkanŋilaji d'awatnakan
 eve_00904,train,"BML,KVL",False,False,3.669,ašatkan čakačiddən dəwənŋitu,асаткан чакачилдэн дэвэнӈи ту,asatkan čakačilden dewenŋi tu
 eve_00905,train,"BML,KVL",False,False,1.545,dəwənŋitnarin,дэвунӈитнэврин,dewunŋitnewrin
-eve_00906,train,"BML,KVL",False,False,1.403,bonŋačamitan,боӈга чанни та,boŋga čanni ta
+eve_00906,train,"BML,KVL",False,False,3.978,bonŋamiranarin bonŋačamitan,боӈгэмирэ нарин бонгачанит,boŋgemire narin bongačanit
 eve_00907,train,"BML,KVL",False,False,4.587,noŋan gələčidden dəwənŋitu turkurin bakŋe,ноӈан гэдэтэддэн бивэнниту туркурин бакӈа,noŋan gedetedden biwennitu turkurin bakŋa
 eve_00908,train,"BML,KVL",False,False,1.342,ollamirin,оа мирин,oa mirin
-eve_00909,train,"BML,KVL",False,False,6.59,tɨniw magazinteki unijašən olləw,тинеумэгэ синтэкэ унияссин оллаву,tin'eumege sinteke unijassin ollawu
-eve_00910,train,"BML,KVL",False,False,7.59,unijarin magazinteki olləw omŋarin sumkaw,униярин мэгэзинтэки холлав омӈэрин зункав,unijarin megezinteki hollaw omŋerin zunkaw
+eve_00909,train,"BML,KVL",False,False,6.814,tɨniw magazinteki unijašən olləw,диневмэгэсинтэкэ униессин оллаву,din'ewmegesinteke unijessin ollawu
+eve_00910,train,"BML,KVL",False,False,10.937,unijarin magazinteki olləw omŋarin sumkaw d'ulai n'an mučulin,униярин мэгэзинтэки холлаомӈэрин суӈкав дюлэри нян мучулин,unijarin megezinteki hollaomŋerin suŋkaw d'uleri n'an mučulin
 eve_00911,train,"BML,KVL",False,False,5.296,udallin tuk urriwun ečiwun urge udallakan,тар туккуриву эчивун орӈэ удаллакан,tar tukkuriwu ečiwun orŋe udallakan
 eve_00912,train,"BML,KVL",False,False,2.422,noŋan orin tanŋaduk,ноӈан орин таӈнядук,noŋan orin taŋn'aduk
 eve_00913,train,"BML,KVL",False,False,1.905,taŋn'ameranarin,таӈнямяранарин,taŋn'amaranarin
@@ -917,7 +901,7 @@ eve_00914,train,"BML,KVL",False,False,1.121,unkidarin,ункидэринэ,unkid
 eve_00915,train,"BML,KVL",False,False,1.707,unkanəč il'uddən,ункани чил удды,unkani čil uddɨ
 eve_00916,train,"BML,KVL",False,False,2.618,i takrariš supu,и такарарес ас,i takarares as
 eve_00917,train,"BML,KVL",False,False,2.325,čakrdariš pirogu,чакардарир пирогун,čakardarir pirogun
-eve_00918,train,"BML,KVL",False,False,4.023,noŋan urrin d'uklaji,ноӈан улжин дёкал дёкалайи,noŋan ulžin d'okal d'okalaji
+eve_00918,train,"BML,KVL",False,False,4.257,noŋan urrin d'uklaji,ноӈан ужин дёкал дёкалайи,noŋan užin d'okal d'okalaji
 eve_00919,train,"BML,KVL",False,False,2.427,a timinak ŋi əmd'in,атымина ӈи эбдын,atɨmina ŋi ebdɨn
 eve_00920,train,"BML,KVL",False,False,1.323,on gɵwatte,он говатт,on gowatt
 eve_00921,train,"BML,KVL",False,False,2.602,daša əmd'in tɨmina,дака эмдин тмиа,daka emdin tmia
@@ -934,22 +918,22 @@ eve_00931,train,"BML,KVL",False,False,4.506,eten noŋan eten biše bujumŋe,бу
 eve_00932,train,"BML,KVL",False,False,2.183,nogdak eǯi urkir tartaki,ногда кэдивурчиртэртэки,nogda kediwurčirterteki
 eve_00933,train,"BML,KVL",False,False,1.605,nogdək upkutneli,нокда куккутнэли,nokda kukkutneli
 eve_00934,train,"BML,KVL",False,False,2.619,inŋi binni min nomeru,инӈи бинни мин номирам,inŋi binni min nomiram
-eve_00935,train,"BML,KVL",False,False,1.517,ŋiŋi binni,ӈиӈи бинни як,ŋiŋi binni jak
+eve_00935,train,"BML,KVL",False,False,1.512,ŋiŋi binni,ӈиӈи бинни як,ŋiŋi binni jak
 eve_00936,train,"BML,KVL",False,False,1.905,irkanši binni,ханши винни,hanši winni
 eve_00937,train,"BML,KVL",False,False,3.235,irkanšən binni,иркан син син,irkan sin sin
-eve_00938,train,"BML,KVL",False,False,1.516,minŋi binni,мини бинни,mini binni
+eve_00938,train,"BML,KVL",False,False,1.532,minŋi binni,мини бинни,mini binni
 eve_00939,train,"BML,KVL",False,False,1.505,mindule binni,минду бишник,mindu bišnik
 eve_00940,train,"BML,KVL",False,False,2.215,inŋi binni,инӈи бинни,inŋi binni
 eve_00941,train,"BML,KVL",False,False,2.616,inŋi bišni telefonši,энни биснэй терихоншин,enni bisnej t'erihonšin
 eve_00942,train,"BML,KVL",False,False,1.747,telefomu binni,тинихому биннии,tinihomu binnii
-eve_00943,train,"BML,KVL",False,False,1.713,indule binni,хиндулэ бинни,hindule binni
+eve_00943,train,"BML,KVL",False,False,1.692,indule binni,хиндулэ бинни,hindule binni
 eve_00944,train,"BML,KVL",False,False,2.461,minŋi binni irkamu,бинникаму,binnikamu
 eve_00945,train,"BML,KVL",False,False,3.063,jakawu indule binni,якаву индуле бинни,jakawu indul'e binni
 eve_00946,train,"BML,KVL",False,False,2.881,jak indule bišni,як индулэ бисни,jak indule bisni
 eve_00947,train,"BML,KVL",False,False,10.297,jakawu inŋi tobaru binni irkamu binni tipkirəŋu binni ǯiplewu binni,якаву бинни товару бинни иркаму инни тыткирэму бинни диплэву бинни,jakawu binni towaru binni irkamu inni tɨtkiremu binni diplewu binni
 eve_00948,train,"BML,KVL",False,False,1.617,jaŋəš binni,яӈас бинни,jaŋas binni
 eve_00949,train,"BML,KVL",False,False,2.938,mindule binni irkamu,мингудэ бинни иккама,mingude binni ikkama
-eve_00950,train,"BML,KVL",False,False,4.185,minŋi binni irkamu tarme noŋən,минӈи бинни иркамултарм ноӈан,minŋi binni irkamultarm noŋan
+eve_00950,train,"BML,KVL",False,False,4.392,minŋi binni irkamu tarme noŋən,минни бинни иркамул тр ноӈан,minni binni irkamul tr noŋan
 eve_00951,train,"BML,KVL",False,False,3.646,girkawačidnaɣar,гиркавачин на гар,girkawačin na gar
 eve_00952,train,"BML,KVL",False,False,1.727,girkawačidnaǯip,гиркавэчиднадип,girkawečidnadip
 eve_00953,train,"BML,KVL",False,False,2.447,nogdak ačča mačalɨ,ногдук ачимочилы,nogduk ačimočilɨ
@@ -960,34 +944,32 @@ eve_00957,train,"BML,KVL",False,False,3.415,emnəkəš urǯiŋawər,урдыӈа
 eve_00958,train,"BML,KVL",False,False,3.863,emmčeleš girkawačidnamčur,эмтелэ гиркалачиднамчур,emt'ele girkalačidnamčur
 eve_00959,train,"BML,KVL",False,False,2.698,emnəkəš girkawačidnamčur,эмнэкэр гиркавачидинан чур,emneker girkawačidinan čur
 eve_00960,train,"BML,KVL",False,False,1.62,inəŋ bakuǯaku,иннэӈ бэккудеку,inneŋ bekkud'eku
-eve_00961,train,"BML,KVL",False,False,4.137,min inəŋu bakuǯaku,мин идэму уккучэку,min idemu ukkučeku
+eve_00961,train,"BML,KVL",False,False,4.315,min inəŋu bakuǯaku,мин илэму уккучэку,min ilemu ukkučeku
 eve_00962,train,"BML,KVL",False,False,1.444,minŋi binni,мэнӈир бинни,menŋir binni
 eve_00963,train,"BML,KVL",False,False,4.809,bukke bišu inŋi,ук бису инни,uk bisu inni
 eve_00964,train,"BML,KVL",False,False,1.183,bukke bišu inŋi,буккэ бисуча,bukke bisuča
-eve_00965,train,"BML,KVL",False,False,2.662,bi inŋi bišəm,би ини бисэн,bi ini bisen
-eve_00966,train,"BML,KVL",False,False,2.502,ikke bišenni minŋi,иккудэсэнди иннэ,ikkudesendi inne
+eve_00965,train,"BML,KVL",False,False,2.895,bi inŋi bišəm,би иӈи бисэн,bi iŋi bisen
+eve_00966,train,"BML,KVL",False,False,2.502,ikke bišenni minŋi,иккудэсэндэ иннэ,ikkudesende inne
 eve_00967,train,"BML,XKM",False,False,2.947,munnukan ŋellen uličam,муннакан ӈэллэн уличана,munnakan ŋellen uličana
-eve_00968,train,"BML,XKM",False,False,9.236,bi ŋellem bujli umkan gulajdaj girkawattaj,би ӈэллэм буйли умэккэн гир гуляйдай гиркаватдай,bi ŋellem bujli umekken gir gul'ajdaj girkawatdaj
+eve_00968,train,"BML,XKM",False,False,9.318,bi ŋellem bujli umkan gulajdaj girkawattaj,би ӈэллэм буйли умэккэн гир гуляйдай гиркаватдай,bi ŋellem bujli umekken gir gul'ajdaj girkawatdaj
 eve_00969,train,"BML,XKM",False,False,7.548,bi ŋelliwu timina uptudaj praznikteki,би ӈэлливу тымину уктудайи празник празниктуки,bi ŋelliwu tɨminu uktudaji praznik prazniktuki
-eve_00970,train,"BML,XKM",False,False,4.086,bi ŋelliwu uptuŋed'i,би ӈэлливу тыминэ уптуӈэди,bi ŋelliwu tɨmine uptuŋedi
-eve_00971,train,"BML,XKM",False,False,4.415,bi ŋelliwu uptudiŋedi,удиӈады тусн укту диӈады да укту диӈады,udiŋadɨ tusn uktu diŋadɨ da uktu diŋadɨ
+eve_00971,train,"BML,XKM",False,False,2.032,bi ŋelliwu uptudiŋedi,дэ уптудиӈаддыту,de uptudiŋaddɨtu
 eve_00972,train,"BML,XKM",False,False,1.453,upkutnadaj,упкутнэдэи,upkutnedei
 eve_00973,train,"BML,XKM",False,False,5.775,bu mudakriwun gurgawčidawer,бу мудакаривун гургэвчи риву,bu mudakariwun gurgewči riwu
 eve_00974,train,"BML,XKM",False,False,3.012,bi omŋariwu unidaj kilebu,би омӈариву унидайи килебу,bi omŋariwu unidaji kil'ebu
-eve_00975,train,"BML,XKM",False,False,4.197,unijami bi omŋariwu gadaj kilebu,би омӈариву гадаи килебу,bi omŋariwu gadai kil'ebu
+eve_00975,train,"BML,XKM",False,False,5.136,unijami bi omŋariwu gadaj kilebu,унидями бихи омӈариву гадаи килебумр,unid'ami bihi omŋariwu gadai kil'ebumr
 eve_00976,train,"BML,XKM",False,False,3.284,bu mannučiddewun ollaw epkedewer,бу мэночиддыву норла эвэпкэдэвэр,bu menočiddɨwu norla ewepkedewer
 eve_00977,train,"BML,XKM",False,False,3.285,nan turkuriwun epkendewer,нян туркуривун эпкэндэвэ,n'an turkuriwun epkendewe
 eve_00978,train,"BML,XKM",False,False,3.48,timina uremču petrapavlavskatki,тыминэ урэмчут битрабалускитти,tɨmine uremčut bitrabaluskitti
 eve_00979,train,"BML,XKM",False,False,6.951,bi guniwu petjatki timina marja urdi'n petrapavlavska,бигуниву пэтэтки пыминамарря урдин петрополоскан,biguniwu petetki pɨminamarra urdin petropoloskan
-eve_00980,train,"BML,XKM",False,False,7.646,bi merge mergettem erek oron amnak n'oŋčid'in,би мэргэт мэргэттэн эре коран а амнак нёӈчидин,bi merget mergetten ere koran a amnak n'oŋčidin
-eve_00981,train,"BML,XKM",False,False,1.089,n'omčin,нонкиндан,nonkindan
+eve_00980,train,"BML,XKM",False,False,7.693,bi merge mergettem erek oron amnak n'oŋčid'in,би мэргэт мэргэттэн эре корана амнак нёӈчидин,bi merget mergetten ere korana amnak n'oŋčidin
 eve_00982,train,"BML,XKM",False,False,3.928,timina emd'in marja,энина эмдин мария,enina emdin marija
 eve_00983,train,"BML,XKM",False,False,4.782,bi mergettem timina marja emd'in,пумэргэттывун т тымина эмариде эмдин,pumergettɨwun t tɨmina emarid'e emdin
-eve_00984,train,"BML,XKM",False,False,2.309,bi geleddem tekčenew,би гэл эддэнтэкчин эван,bi gel eddentekčin ewan
+eve_00984,train,"BML,XKM",False,False,2.309,bi geleddem tekčenew,би гэл эддэмтэкчин эван,bi gel eddemtekčin ewan
 eve_00985,train,"BML,XKM",False,False,1.215,ešiken emne,ачаканамнан,ačakanamnan
-eve_00986,train,"BML,XKM",False,False,3.162,bi geleddem tekčene ešiken emne,би гэлэддум тэкчэнэ эчэкэн эмнэ,bi geleddum tekčene ečeken emne
+eve_00986,train,"BML,XKM",False,False,3.162,bi geleddem tekčene ešiken emne,би гэлэддэм тэкчэнэ эчэкэн эмнэ,bi geleddem tekčene ečeken emne
 eve_00987,train,"BML,XKM",False,False,5.37,bu ajawru ikettewuri koplečiddewun,бува явра икэддэвэл и куплэчиддэвэн,buwa jawra ikeddewel i kuplečiddewen
-eve_00988,train,"BML,XKM",False,False,7.557,anton timina bel nikri beldaj nikrin,андон тыминэ бе нэкрин бэлдэйи нэкрин бэлдэйи нэкрин,andon tɨmine be nekrin beldeji nekrin beldeji nekrin
+eve_00988,train,"BML,XKM",False,False,5.796,anton timina bel nikri beldaj nikrin,андон тыминэ бе нукрин бэлдэйи нэкрин,andon tɨmine be nukrin beldeji nekrin
 eve_00989,train,"BML,XKM",False,False,4.529,kuŋa ešin ajawrə debdaj supu,куӈэснаявр дебдэйи субу,kuŋesnajawr d'ebdeji subu
 eve_00990,train,"BML,XKM",False,False,2.09,noŋan debedden,ноӈан дибэддэн,noŋan dibedden
 eve_00991,train,"BML,XKM",False,False,1.163,jaddiš,яддыш,jaddɨš
@@ -1004,12 +986,12 @@ eve_01001,train,"BML,XKM",False,False,3.844,oltɨrɨn oltɨddɨn ollətɨddɨn,�
 eve_01002,train,"BML,XKM",False,False,3.026,ulləw iltɨkrid'i olgirin,уллэ бэлпикриди оргэрин,ulle belpikridi orgerin
 eve_01003,train,"BML,XKM",False,False,1.555,kilebəɣrin,киле бэгхэрин,kil'e begherin
 eve_01004,train,"BML,XKM",False,False,2.005,erew rita kilebəɣrin,эрев элитэкиле бэгэри,erew elitekil'e begeri
-eve_01005,train,"BML,XKM",False,False,1.433,jalattan,би ялаттар,bi jalattar
+eve_01005,train,"BML,XKM",False,False,1.491,jalattan,яматтар,jamattar
 eve_01006,train,"BML,XKM",False,False,2.138,minni ačča jakta,минӈи ачча якта,minŋi ačča jakta
 eve_01007,train,"BML,XKM",False,False,1.816,jaŋəš binni,яӈас бинни,jaŋas binni
 eve_01008,train,"BML,XKM",False,False,2.276,erek min geu,эрек мингеву,erek mingewu
 eve_01009,train,"BML,XKM",False,False,4.028,antonəč araklattəm,онтонач ааараклаттан,ontonač aaaraklattan
-eve_01010,train,"BML,XKM",False,False,3.155,r'ita g'elattəm,эритэт ге гэлаттам,eritet ge gelattam
+eve_01010,train,"BML,XKM",False,False,3.154,r'ita g'elattəm,эритэт ге гелаттам,eritet ge gelattam
 eve_01011,train,"BML,XKM",False,False,2.237,r'ita d'un binni,итэ дён бинни,ite d'on binni
 eve_01012,train,"BML,XKM",False,False,2.244,rita d'ulkan,рита дёл дёлкан,rita d'ol d'olkan
 eve_01013,train,"BML,XKM",False,False,3.684,ol'enčendula turkiw ittiwun,олинчиндула туркив иттыгуни,olinčindula turkiw ittɨguni
@@ -1021,7 +1003,6 @@ eve_01018,train,"BML,XKM",False,False,1.213,ekənŋa,экэӈӈэ,ekeŋŋe
 eve_01019,train,"BML,XKM",False,False,3.673,elekkə atikalberin,элэккэ атакалбарин,elekke atakalbarin
 eve_01020,train,"BML,XKM",False,False,1.213,tewliddən,тэвлитэн,tewliten
 eve_01021,train,"BML,XKM",False,False,1.242,tewliddən,тэбулиддэн,tebulidden
-eve_01022,train,"BML,XKM",False,False,1.314,tewlarin,а тэвуллэрин,a tewullerin
 eve_01023,train,"BML,XKM",False,False,2.482,gitu tewliddən,гиту тэглиддэн,gitu teglidden
 eve_01024,train,"BML,XKM",False,False,7.116,ašatkan čakəčiddən təwtəw rita itčəwan,асаткан чакачид чакачиддэн тэптэв эритэ иччэвэн,asatkan čakačid čakačidden teptew erite iččewen
 eve_01025,train,"BML,XKM",False,False,6.631,ašatkan tewliddən təwtəw rita itčəwan,ашаткан товлиддынтывтыв рита итчаван,ašatkan towliddɨntɨwtɨw rita itčawan
@@ -1033,7 +1014,6 @@ eve_01030,train,"BML,XKM",False,False,1.297,n'amallɨn,нямуллин,n'amulli
 eve_01031,train,"BML,XKM",False,False,0.932,n'amallɨn,няман,n'aman
 eve_01032,train,"BML,XKM",False,False,3.075,atikalberin atikaŋnin,адыкаӈунин и адыкалбэлин,adɨkaŋunin i adɨkalbelin
 eve_01033,train,"BML,XKM",False,False,2.056,min nuw,мин ну,min nu
-eve_01034,train,"BML,XKM",False,False,1.416,utəlberin,та утэл бэлиннови,ta utel belinnowi
 eve_01035,train,"BML,XKM",False,False,6.884,noŋan utelberin l'ošaw,ноӈэн утэлбэрин лёшави,noŋen utelberin l'ošawi
 eve_01036,train,"BML,XKM",False,False,5.809,noŋan utelberin kuŋaw ajawriw koplečidej,ноӈан утэлбэрин куӈӈач аяврив куплэчидеи,noŋan utelberin kuŋŋač ajawriw kuplečid'ei
 eve_01037,train,"BML,XKM",False,False,1.742,noŋən gadin mend'i,ноӈан гэдин мэнды,noŋan gedin mendɨ
@@ -1050,26 +1030,26 @@ eve_01047,train,"BML,XKM",False,False,2.563,buič d'ulattɨn,буич дюгла
 eve_01048,train,BML,False,False,5.59,bi tɨgɨčiddem on'addem pis'mola i,би тэгэчиддэм оняддам пэчимоганя,bi tegečiddem on'addam pečimogan'a
 eve_01049,train,BML,False,False,3.69,bi tɨkukaniwu pis'moi bibliotekala,битыкукэниву писмой библэчекэлэ,bitɨkukeniwu pismoj biblečekele
 eve_01050,train,BML,False,False,2.644,ŋin tɨgɨčidden otarandula,нин тэгэчэддэн отаран дула,nin tegečedden otaran dula
-eve_01051,train,BML,False,False,3.73,čaškaw kawalliten sobraniedu,часка какаваллидан сабранияду,časka kakawallidan sabranijadu
+eve_01051,train,BML,False,False,3.933,čaškaw kawalliten sobraniedu,часка акаваллидан сабранияду,časka akawallidan sabranijadu
 eve_01052,train,BML,False,False,6.386,sobraniedu bišiten ašaltakan,сабраниядун бисидэн асалтакан,sabranijadun bisiden asaltakan
 eve_01053,train,BML,False,False,7.013,bi bišim essola ulitsala jagodnoj,би бисэм эссола улиссэла якэтнэй,bi bisem essola ulissela jaketnej
 eve_01054,train,BML,False,False,2.604,bi bujla čakačiddem dewenniw,би буйла чакачиддэн окэри,bi bujla čakačidden okeri
 eve_01055,train,BML,False,False,3.809,bujla bejil čakadde dewennitu,абуйла бэйил чакачиддэ дэвэн бэвэнниту,abujla bejil čakačidde dewen bewennitu
-eve_01056,train,BML,False,False,2.968,oron dibɨdden nawtaw bujla,орен дибэддэ навтак буйла,oren dibedde nawtak bujla
+eve_01056,train,BML,False,False,3.172,oron dibɨdden nawtaw bujla,орэн дибэрду навтак буилан,oren diberdu nawtak builan
 eve_01057,train,BML,False,False,8.074,bi girkadnikan ittɨwu orom bujla,би гиркадникан иттыву орам буйла,bi girkadnikan ittɨwu oram bujla
-eve_01058,train,BML,False,False,3.089,oron bɨriptɨn tanmaridu,хоран бэриптын танмариду,horan beriptɨn tanmaridu
-eve_01059,train,BML,False,False,5.366,tugenidu bivatten anŋamta anŋan,тукэнидэ бивэттэн анӈамтэ анӈан,tukenide biwetten anŋamte anŋan
+eve_01058,train,BML,False,False,3.312,oron bɨriptɨn tanmaridu,оран бэриптын танмариду,oran beriptɨn tanmaridu
+eve_01059,train,BML,False,False,5.592,tugenidu bivatten anŋamta anŋan,тукэнидэ бивэттэн анӈамтэ анӈан,tukenide biwetten anŋamte anŋan
 eve_01060,train,BML,False,False,2.227,nakattula dɨščin sumka,нэкэттулэ дыстин чуӈ кэли,nekettule dɨstin čuŋ keli
 eve_01061,train,BML,False,False,2.203,ŋinal minteki uddɨten,ӈинэлминтэки уттытэн,ŋinelminteki uttɨten
 eve_01062,train,BML,False,False,6.306,čakabačakdu ikeniddɨten i koplečiddɨten,чакэбэ чякту икэниддытэни икоплэчиддытэн,čakebe čaktu ikeniddɨteni ikoplečiddɨten
-eve_01063,train,BML,False,False,1.365,tɨgli torle,тугли турлэ,tugli turle
-eve_01064,train,BML,False,False,1.844,tobor dɨščin tor le,тобар дысчин турдюлэ,tobar dɨsčin turd'ule
-eve_01065,train,BML,False,False,4.305,kuŋal evidde tor le,куӈал ивидду ур турдулэ,kuŋal iwiddu ur turdule
+eve_01063,train,BML,False,False,1.593,tɨgli torle,тугли турлэ,tugli turle
+eve_01064,train,BML,False,False,2.194,tobor dɨščin tordule,тобар дысчин турдулэ,tobar dɨsčin turdule
+eve_01065,train,BML,False,False,4.538,kuŋal evidde tordule,куӈал ивидду дур дурдулэ,kuŋal iwiddu dur durdule
 eve_01066,train,BML,False,False,4.189,čukačar tɨgɨčidde mola,чукачар быгэчидду мула,čukačar bɨgečiddu mula
 eve_01067,train,BML,False,False,2.787,mola nokutte tɨwtɨl,молан нокуттэ тывтэ,molan nokutte tɨwte
 eve_01068,train,BML,False,False,5.704,anton iwrin mugdɨnduk,ондон эвринмугдындук,ondon ewrinmugdɨnduk
 eve_01069,train,BML,False,False,5.568,kuŋa urrin d'uduk školatki,куӈа урлин дюдук сколэ сколэтки,kuŋa urlin d'uduk skole skoletki
-eve_01070,train,BML,False,False,5.212,noŋan urrin toŋerduk d'utki,ноӈан уррин тоӈэкчэлдук дютики,noŋan urrin toŋekčelduk d'utiki
+eve_01070,train,BML,False,False,5.434,noŋan urrin toŋerduk d'utki,ноӈан ургин тоӈэкчэлдук дютэки,noŋan urgin toŋekčelduk d'uteki
 eve_01071,train,BML,False,False,6.267,noŋan urrin jurtaduk ulittɨn ŋinelbu,ноӈан нюрин юртэдук улидтын ӈиналба,noŋan n'urin jurteduk ulidtɨn ŋinalba
 eve_01072,train,BML,False,False,5.444,noŋan urrin jurtaduk mow ukunarin,нуӈӈан уририн юртэду му уӈнэрин,nuŋŋan uririn jurtedu mu uŋnerin
 eve_01073,train,BML,False,False,7.327,noŋan urrin gorodduk bejnerin,ноӈанурдин гораддук бэхнэрин,noŋanurdin goradduk behnerin
@@ -1086,11 +1066,11 @@ eve_01083,train,BML,False,False,3.363,tiniw bi turkuriwu maŋa uličam,тини�
 eve_01084,train,BML,False,False,2.668,bi timina madim uličam,бит имина мадим улачам,bit imina madim ulačam
 eve_01085,train,BML,False,False,2.949,ɨmmi bi telendim,иӈи би тэрэлэӈдим,iŋi bi tereleŋdim
 eve_01086,train,BML,False,False,2.12,bi girkawačidnami telend'im,би гиркавачиднами,bi girkawačidnami
-eve_01087,train,BML,False,False,4.842,bi tenew girkawačiddɨwu ešime etem,битинивгиркавачиддывуэсэ,bitiniwgirkawačiddɨwuese
+eve_01087,train,BML,False,False,1.752,girkawačidnar,игиркалачид нара,igirkalačid nara
 eve_01088,train,BML,False,False,2.269,d'alukan ulittɨn,дянукан улиттын,d'anukan ulittɨn
 eve_01089,train,BML,False,False,1.541,d'alukan diptiwu,дялакан диптыву,d'alakan diptɨwu
 eve_01090,train,BML,False,False,2.125,etiken ittɨn menken d'uji,аэтэкэн иттэн мэнкэндюя,aeteken itten menkend'uja
-eve_01091,train,BML,False,False,4.023,eleke men ojčirin urekčenteki,аэлэки мэнкэн  ойчэрин урякчэнтаки,aeleki menken ojčerin urakčentaki
+eve_01091,train,BML,False,False,4.237,eleke men ken ojčirin urekčenteki,аэлэк мэнкэн  ойчэрин урекчэнтаки,aelek menken ojčerin urekčentaki
 eve_01092,train,BML,False,False,3.345,etiker merker ɨmnitən prazniktəki,этикэр мэркар имнетан празник,etiker merkar imn'etan praznik
 eve_01093,train,BML,False,False,2.964,bi meni ittɨwu ičimkawundule,би мэни иттыгу эчин кавэндуэ,bi meni ittɨgu ečin kawendue
 eve_01094,train,BML,False,False,1.807,kuŋal merur torer,куналмэрур тораж,kunalmerur toraž
@@ -1103,8 +1083,7 @@ eve_01100,train,BML,False,False,4.788,čandar meni tannattan mergeč,танда�
 eve_01101,train,BML,False,False,4.708,mergeč meni tannattan čandar,мэргэч мэни таӈаттан чандар,mergeč meni taŋattan čandar
 eve_01102,train,BML,False,False,4.051,čandar meni mergeč bideji tannattan,чандар мэйни мэргэч бидэ итэнэттан,čandar mejni mergeč bide itenettan
 eve_01103,train,BML,False,False,3.864,čandar gunin mergečəč bišeji,чандар гунин мэни мэргэчич бишие,čandar gunin meni mergečič bišije
-eve_01104,train,"BNN,PGK",False,False,1.154,čɛlɛdi bɛil,чэетебэе,čejet'ebeje
-eve_01105,train,"BNN,PGK",False,False,2.761,noŋan mɛni awaddan,адам и аваддан и мэни аваддан,adam i awaddan i meni awaddan
+eve_01104,train,"BNN,PGK",False,False,1.471,čɛlɛdi bɛil,эчэрэдибэе,ečeredibeje
 eve_01106,train,"BNN,PGK",False,False,4.223,bi animi gadɨw mɛndi,аи анигаи гадыву мэнды,ai anigai gadɨwu mendɨ
 eve_01107,train,"BNN,PGK",False,False,1.421,bi mɛn kanimniw,би мэнкэн эмниву,bi menken emniwu
 eve_01108,train,"BNN,PGK",False,False,1.021,nali durriw,налидуриву,naliduriwu
@@ -1114,13 +1093,13 @@ eve_01111,train,"BNN,PGK",False,False,1.581,ɛškɛriwun mɛrur,эшкэриву
 eve_01112,train,"BNN,PGK",False,False,3.762,ɛtɨkɛn noŋandun ollaw gadɨn,этэкэн мэнды гада оллавгу,eteken mendɨ gada ollawgu
 eve_01113,train,"BNN,PGK",False,False,1.12,ŋinɨmkɨr,ӈин эмкэр,ŋin emker
 eve_01114,train,"BNN,PGK",False,False,1.701,urd'inni goradtaki,урдинни горэттэки,urdinni goretteki
-eve_01115,train,BNN,False,False,1.164,imannaddən,химэнэддэн,himenedden
+eve_01115,train,BNN,False,False,1.392,imannaddən,химэнэддэн,himenedden
 eve_01116,train,BNN,False,False,0.901,ulamŋə,уламӈэ,ulamŋe
-eve_01117,train,BNN,False,False,1.482,ulamŋə imannən,оламӈа имэннэн,olamŋa imennen
+eve_01117,train,BNN,False,False,1.713,ulamŋə imannən,оламӈай имэннэн,olamŋaj imennen
 eve_01118,train,BNN,False,False,1.405,ɵmanəč imannən,өмэннэч имэннан,ɵmenneč imennan
 eve_01119,train,BNN,False,False,1.221,təwtəmšən,тывтымшан,tɨwtɨmšan
 eve_01120,train,BNN,False,False,5.01,tiniw pol'ina čakčadukən,тинэвпалина чк чак чакчадукун,tinewpalina čk čak čakčadukun
-eve_01121,train,BNN,False,False,0.963,gitəmšən,р гитэмчэн,r gitemčen
+eve_01121,train,BNN,False,False,0.963,gitəmšən,ар гитэмчэн,ar gitemčen
 eve_01122,train,BNN,False,False,1.863,neič təwtəmšən,нэч тувтымшэн,neč tuwtɨmšen
 eve_01123,train,BNN,False,False,1.643,neič beɣdeten,анэйч бэгдэттын,anejč begdettɨn
 eve_01124,train,BNN,False,False,2.824,išačin tanmuttin,гисэчин танмуттын,gisečin tanmuttɨn
@@ -1132,21 +1111,21 @@ eve_01129,train,BNN,False,False,1.363,okat bukurin,окат букурин,okat 
 eve_01130,train,BNN,False,False,1.102,bukuddən,букуддэн,bukudden
 eve_01131,train,BNN,False,False,1.003,bukullin,букурлин,bukurlin
 eve_01132,train,BNN,False,False,1.184,bukud'illin,букудиллин,bukudillin
-eve_01133,train,BNN,False,False,1.544,egdenəč d'oldarin,эгидэнэчи дёлдари,egideneči d'oldari
+eve_01133,train,BNN,False,False,1.954,egdenəč d'oldarin,эггэдыэнэчи дёлдари,eggedɨeneči d'oldari
 eve_01134,train,BNN,False,False,5.925,elekke d'oldarin anton bakčad'in,элеки дёлдарин антон бакакчадин,el'eki d'oldarin anton bakakčadin
-eve_01135,train,BNN,False,False,1.542,n'ulten ičušnen,нюлтэничуснэн,n'ulteničusnen
+eve_01135,train,BNN,False,False,1.773,n'ulten ičušnen,нюлтэничуснэн,n'ulteničusnen
 eve_01136,train,BNN,False,False,1.404,n'ulten ičurin,нюлтэн ичурин,n'ulten ičurin
 eve_01137,train,BNN,False,False,0.962,ebgelen,эбгэлэн,ebgelen
 eve_01138,train,BNN,False,False,1.403,n'ulten tinnin,нюӈтэм тыхинин,n'uŋtem tɨhinin
 eve_01139,train,BNN,False,False,1.122,multurin,мултурим,multurim
 eve_01140,train,BNN,False,False,0.801,utalašnin,толосни,tolosni
-eve_01141,train,BNN,False,False,1.582,min alikalbu biš,мин аликалбу бис,min alikalbu bis
-eve_01142,train,BNN,False,False,5.853,min awšalawu oja abdul biš,мин олок авсолаву оя абдул бис,min olok awsolawu oja abdul bis
+eve_01141,train,BNN,False,False,1.833,min alikalbu biš,мин аликалбу бис,min alikalbu bis
+eve_01142,train,BNN,False,False,6.075,min awšalawu oja abdul biš,мин олок авсолаву оя абдул бисни,min olok awsolawu oja abdul bisni
 eve_01143,train,BNN,False,False,2.678,ešəm maša biš bi tan'a,эсем маша би  битания,esem maša bi bitanija
 eve_01144,train,BNN,False,False,1.868,bi jak maša bišem,би як маса бисэм,bi jak masa bisem
 eve_01145,train,BNN,False,False,2.883,noŋan iak eŋi noŋan mərgəč,ноӈан якэӈи ноӈан мэргэч,noŋan jakeŋi noŋan mergeč
 eve_01146,train,BNN,False,False,2.38,iak min tunŋən anŋanaŋu,як мин тунӈэн анӈаннэӈу,jak min tunŋen anŋanneŋu
-eve_01147,train,BNN,False,False,7.615,girkawatnaǯip etep mačalɨ unət eč emni,чирковатна дип этэп мачалиунэтэчинны,čirkowatna dip etep mačaliunetečinnɨ
+eve_01147,train,BNN,False,False,7.617,girkawatnaǯip etep mačalɨ unət eč emni,чирковатна дип этэп мачали унэтэчинны,čirkowatna dip etep mačali unetečinnɨ
 eve_01148,train,BNN,False,False,2.941,ečiwu tala biš,эчиву тала бис,ečiwu tala bis
 eve_01149,train,BNN,False,False,4.124,erek iak min uǯu,эрек як минудю,erek jak minud'u
 eve_01150,train,BNN,False,False,4.007,bi ešem gorodla biš selola,биесэм гороллэ бис силола,bijesem gorolle bis silola
@@ -1154,7 +1133,7 @@ eve_01151,train,BNN,False,False,2.748,iak bi gorodla bišəm selola,а як би
 eve_01152,train,CNK,False,False,1.803,bi bišiwu upkuček,би бишевупкучэк,bi bišewupkuček
 eve_01153,train,CNK,False,False,3.145,bi anamniwu nisami očid'akla,абяананну вуниса ми очидякла,abaanannu wunisa mi očid'akla
 eve_01154,train,CNK,False,False,1.843,očid'akla imanra,оча дякла имандра,oča d'akla imandra
-eve_01155,train,CNK,False,False,2.043,okatla binni ollaw,олкатла бинни олла,olkatla binni olla
+eve_01155,train,CNK,False,False,2.274,okatla binni ollaw,олкатла бинни оллав,olkatla binni ollaw
 eve_01156,train,ERM,False,False,2.661,bi talliw ŋinɛlbi,би талливу ӈинал би,bi talliwu ŋinal bi
 eve_01157,train,ERM,False,False,2.541,bi iččiw ičimkɛwundulɛ,биттыву мэни ичимкэв эндулэ,bittɨwu meni ičimkew endule
 eve_01158,train,ERM,False,False,1.201,noŋan awaddan,ноӈан аваддан,noŋan awaddan
@@ -1201,29 +1180,28 @@ eve_01198,train,ERM,False,False,1.982,edi gakil min tarelkawu,эдигэкилм
 eve_01199,train,ERM,False,False,2.184,gadakunan hin tarelkawuš,гадукмун он интэрекавыс,gadukmun on interekawɨs
 eve_01200,train,ERM,False,False,1.021,gaŋanni,гэӈанни,geŋanni
 eve_01201,train,ERM,False,False,1.461,bej bišni gorodli,абэй бишни городу,abej bišni gorodu
-eve_01202,train,ERM,False,False,3.002,bejl biš gorodoldula,бэел бис гоггородул була,bejel bis goggorodul bula
-eve_01203,train,ERM,False,False,4.542,d'u illotan mɨgdeldula,дю илатан мэгдын ду бэгд,d'u ilatan megdɨn du begd
-eve_01204,train,ERM,False,False,1.661,kuŋa abdulakli,уман обдулаклии,uman obdulaklii
+eve_01202,train,ERM,False,False,3.235,bejl biš gorodoldula,бэел бис гого городалдула,bejel bis gogo gorodaldula
+eve_01203,train,ERM,False,False,4.036,d'u illotan mɨgdeldu,дю илатан мэгдын ду,d'u ilatan megdɨn du
+eve_01204,train,ERM,False,False,1.873,kuŋa abdulakli,ума обдулаклии,uma obdulaklii
 eve_01205,train,ERM,False,False,2.261,abdulakli girkadim,абдулакли гиркадим,abdulakli girkadim
-eve_01206,train,ERM,False,False,3.922,bej girkaden okat ančindulin,бэй гиркаддан окат анчинрулин,bej girkaddan okat ančinrulin
+eve_01206,train,ERM,False,False,4.157,bej girkaden okat ančindulin,бэйгиркаддан окат анчинрулин,bejgirkaddan okat ančinrulin
 eve_01207,train,ERM,False,False,1.482,ɛpkɛniwu kabiwu,эпкэн ивука биву,epken iwuka biwu
 eve_01208,train,ERM,False,False,2.985,ɛpkiniwu kabiwu olɛgdu,эпкэниву кабиву олекду,epkeniwu kabiwu ol'ekdu
-eve_01209,train,ERM,False,False,4.207,ɛpkɛniwu kabiwu sašadu an'aalidu,эпкэниву кабиву саса ду анялмиду,epkeniwu kabiwu sasa du an'almidu
-eve_01210,train,ERM,False,False,2.825,kuma ɛmnin mindu,гума эмнин минду,guma emnin mindu
+eve_01209,train,ERM,False,False,4.432,ɛpkɛniwu kabiwu sašadu an'aalidu,эпкэниву кабиву сасаду анялиду,epkeniwu kabiwu sasadu an'alidu
+eve_01210,train,ERM,False,False,3.076,kuma ɛmnin mindu,ума эмнин минду,uma emnin mindu
 eve_01211,train,ERM,False,False,3.065,kuŋa ɛmurin turkigan akundi,куӈа эмурин туркикам аканды,kuŋa emurin turkikam akandɨ
 eve_01212,train,ERM,False,False,2.584,bi ɛmurem turkigaš,би эмурэм турки гас,bi emurem turki gas
 eve_01213,train,ERM,False,False,2.524,bi ɛmurem hin turkiwaš,би эмрям хин туркивас,bi emram hin turkiwas
 eve_01214,train,ERM,False,False,1.501,bu m'alderu,бу мялдиру,bu maldiru
 eve_01215,train,ERM,False,False,1.702,bej gurgevčin d'ula,бэйгургэвдин дюла,bejgurgewdin d'ula
-eve_01216,train,ERM,False,False,2.601,bej ŋɨnin urekčenkla,бэй ӈэндин урэкчэклэ,bej ŋendin urekčekle
-eve_01217,train,ERM,False,False,3.364,bi girkariu bujli,би гэркэрэву убуйлэй,bi gerkerewu ubujlej
+eve_01216,train,ERM,False,False,2.814,bej ŋɨnin urekčenkla,бэй ӈэндин урэкчаклэ,bej ŋendin urekčakle
 eve_01218,train,ERM,False,False,2.224,tarelka tikrin stolduk,тар ирка тыкрин устаулдук,tar irka tɨkrin ustaulduk
 eve_01219,train,ERM,False,False,3.265,min tarelkawu tikrinš,минтэри лкэву тыкрин,minteri lkewu tɨkrin
 eve_01220,train,ERM,False,False,1.762,tarelka kavardin,тарелкэ каваррин,tarelke kawarrin
 eve_01221,train,ERM,False,False,2.945,kimnen ollaw tuvenindidu,кимнин олло тугэнимдэду,kimnin ollo tugenimdedu
 eve_01222,train,ERM,False,False,2.966,olla ɛmnin okatla,олла эмни нокатла,olla emni nokatla
 eve_01223,train,ERM,False,False,2.545,kamgiriwu ollaw mendi,тамгири воллав мэнды,tamgiri wollaw mendɨ
-eve_01224,train,ERM,False,False,3.165,min mamau urin okɛningaku,мин мамаву буринукэнингэку,min mamawu burinukeningeku
+eve_01224,train,ERM,False,False,3.391,min mamau urin okɛningaku,мин маммаву буринукэнингэку,min mammawu burinukeningeku
 eve_01225,train,ERM,False,False,3.465,il'a olla ɛpkinǯattɨn mindu,иле олла эккэнчэтэн минду,il'e olla ekkenčeten mindu
 eve_01226,train,ERM,False,False,2.083,munukangaɛ ɛpkinɛn,мунукангая эккэньбу,munukangaja ekken'bu
 eve_01227,train,ERM,False,False,2.545,munukam ɛpkinɛn,муннукав экэниву,munnukaw ekeniwu
@@ -1243,14 +1221,14 @@ eve_01240,train,ERM,False,False,0.88,ollaŋgaku,онлаӈгакэ,onlaŋgake
 eve_01241,train,ERM,False,False,1.221,min ollaŋɵi,мэн оӈнаӈи,men oŋnaŋi
 eve_01242,train,ERM,False,False,1.658,bakriwu ŋingai,бэкрэву ӈимгэйи,bekrewu ŋimgeji
 eve_01243,train,ERM,False,False,1.963,bakli mɛn ŋingai,бакни манӈингайи,bakni manŋingaji
-eve_01244,train,ERM,False,False,1.502,olla dibald'unat,арула дибэлдывӈэтэ,arula dibeldɨwŋete
+eve_01244,train,ERM,False,False,1.913,olla dibald'unat,олла дибэлдивӈэтэ,olla dibeldiwŋete
 eve_01245,train,ERM,False,False,6.791,nɛlla ollaw min nimegnad'du,нэллэ оллаӈ мин нимэӈ нимэӈнэдду,nelle ollaŋ min nimeŋ nimeŋneddu
 eve_01246,train,ERM,False,False,1.462,bulat urbaktu,булатурдакду,bulaturdakdu
 eve_01247,train,ERM,False,False,1.422,in bulatuŋgaš,инбулатаӈгас,inbulataŋgas
 eve_01248,train,ERM,False,False,2.845,tan'a bulatuŋgan,утаня булатаӈгана,utan'a bulataŋgana
 eve_01249,train,ERM,False,False,2.023,marin oran nindu,амарин оронӈинду,amarin oronŋindu
 eve_01250,train,ERM,False,False,1.202,mut oralgat,муторомгата,mutoromgata
-eve_01251,train,ERM,False,False,3.265,noŋan otidildɨn nukilgai,ноӈан очидиллин нукилгэйи,noŋan očidillin nukilgeji
+eve_01251,train,ERM,False,False,3.497,noŋan otidildɨn nukilgai,ноӈан очидиллин нукилгэйи,noŋan očidillin nukilgeji
 eve_01252,train,ERM,False,False,1.381,hurŋenni t'ikat,орӈэнми тыкэт,orŋenmi tɨket
 eve_01253,train,ERM,False,False,1.843,d'ulaški emdinni,дюрэски эмдинни,d'ureski emdinni
 eve_01254,train,ERM,False,False,1.442,timina emŋenni,тымилэмӈэнни,tɨmilemŋenni
@@ -1273,37 +1251,34 @@ eve_01270,train,ERM,False,False,2.282,okat ullilin girkadaj,окат урили�
 eve_01271,train,ERM,False,False,2.796,mo ivren d'u dotkin,мов ивэддэн дюткихэн,mow iwedden d'utkihen
 eve_01272,train,ERM,False,False,2.321,irkadden dɨkaretlan,илкаттын тэкэрэклэн,ilkattɨn tekereklen
 eve_01273,train,ERM,False,False,2.021,bej tetutten udašaxač,бэйтэ туттэн удашакачи,bejte tutten udašakači
-eve_01274,train,ERM,False,False,2.881,bej ilačidden d'u ančindulan,бэелэчиддан дю энчиндулан,bejelečiddan d'u enčindulan
+eve_01274,train,ERM,False,False,3.135,bej ilačidden d'u ančindulan,бэел эчиддан дю анчиндулан,bejel ečiddan d'u ančindulan
 eve_01275,train,ERM,False,False,2.201,bi ɛmurɛm knigaw,бимуриву индукэн игэв,bimuriwu induken igew
-eve_01276,train,ERM,False,False,0.86,uličangajɛ,уичангаида,uičangaida
-eve_01277,train,ERM,False,False,1.107,kumangajɛ,куманкаи,kumankai
+eve_01277,train,ERM,False,False,1.251,kumangajɛ,куманкаи,kumankai
 eve_01278,train,ERM,False,False,4.647,noŋan on'ačan oju urumkun mindu,ноӈан аӈанчан оя уруӈкун минду,noŋan aŋančan oja uruŋkun mindu
 eve_01279,train,ERM,False,False,2.704,noŋartan diplun itan oja oddin,нугартан диплэвэчан ояв одэн,nugartan diplewečan ojaw oden
 eve_01280,train,ERM,False,False,4.868,noŋan mɛnkɛn ɛriŋgagatɛɵn dipludu,ноӈан мэнкэн эримтулмоттан деплэду,noŋan menken erimtulmottan d'epledu
 eve_01281,train,ERM,False,False,0.921,ɛriŋgaku,эрингэку,eringeku
-eve_01282,train,ERM,False,False,5.078,noŋan ɛriŋgagatɛɵn,эриӈ а эри эри эриӈ эриӈ гэвэттэн,eriŋ a eri eri eriŋ eriŋ gewetten
-eve_01283,train,ERM,False,False,4.585,uličanduk mača oddan,уличандук мача мача мачавутан,uličanduk mača mača mačawutan
 eve_01284,train,ERM,False,False,2.124,on'and'im mendi awuŋgai,аӈанди мэнды яву ӈайи,aŋandi mendɨ jawu ŋaji
 eve_01285,train,ERM,False,False,4.802,kartinula tɨlačidden delikan,картинала тэгэчиддэн дылэкэн,kartinala tegečidden dɨleken
 eve_01286,train,ERM,False,False,2.845,mu uidden il'tildu wendu,му уиддэн илтылдывунду,mu uidden iltɨldɨwundu
 eve_01287,train,ERM,False,False,1.683,uiteddem muŋgai,м тэддэм муӈгайи,m teddem muŋgaji
 eve_01288,train,ERM,False,False,1.683,olla teŋčiddan,олла тяӈчиддэн,olla t'aŋčidden
 eve_01289,train,ERM,False,False,2.683,bi hinu bodud'im buluški,би инубадудем болашки,bi inubadud'em bolaški
-eve_01290,train,ERM,False,False,1.761,bi ilačiddem oratla,биилачидда моратла,biilačidda moratla
-eve_01291,train,ERM,False,False,3.288,ulɨ dɨščiddɨn bebela,ули дэсчиддэн бэбэлэ,uli desčidden bebele
-eve_01292,train,ERM,False,False,2.364,muran bɨriptɨn okrela,муран бэриптын окрала,muran beriptɨn okrala
-eve_01293,train,ERM,False,False,3.505,bi bɨriptɨwu okredu,би бэриптыву окраду,bi beriptɨwu okradu
+eve_01290,train,ERM,False,False,3.737,bi ilačiddem oratla oratdu,би илачиддам оратла еле ораттуп,bi ilačiddam oratla jel'e orattup
+eve_01291,train,ERM,False,False,3.512,ulɨ dɨščiddɨn bebela,ули дэсчиддэн бэбэлэ,uli desčidden bebele
+eve_01292,train,ERM,False,False,2.615,muran bɨriptɨn okrela,муран бэриптын окрала,muran beriptɨn okrala
+eve_01293,train,ERM,False,False,3.737,bi bɨriptɨwu okredu,би бэриптыву окраду,bi beriptɨwu okradu
 eve_01294,train,ERM,False,False,2.327,okrela išurin n'oča,окрала исуриннёчан,okrala isurinn'očan
-eve_01295,train,ERM,False,False,1.766,mo duredde togla,модурэддэ тоглан,moduredde toglan
+eve_01295,train,ERM,False,False,1.991,mo duredde togla,мод урэддэ тогран,mod uredde togran
 eve_01296,train,ERM,False,False,4.312,oron mirin tanmarila,орон мирил энмарила,oron miril enmarila
-eve_01297,train,ERM,False,False,3.604,bi ajawram ilačittaj udandu,би аяван ирлачаддайи уданду,bi ajawan irlačaddaji udandu
-eve_01298,train,ERM,False,False,4.832,išla dɨščidden ohotnik eleken,ислэ дэсчиддэн ахотни кэлэкэн,isle desčidden ahotni keleken
+eve_01297,train,ERM,False,False,3.837,bi ajawram ilačittaj udandu,би аяван иачаддай уданду,bi ajawan iačaddaj udandu
+eve_01298,train,ERM,False,False,5.074,išla dɨščidden ohotnik eleken,ишлэ дэстиддэн ахотникэлэкэн,išle destidden ahotnikeleken
 eve_01299,train,ERM,False,False,0.701,išla,ишлэ,išle
-eve_01300,train,ERM,False,False,1.887,edendu biwatten iŋen,эдэнду биваттэ миӈэни,edendu biwatte miŋeni
+eve_01300,train,ERM,False,False,2.091,edendu biwatten iŋen,эдэнду бивэттэ иӈэни,edendu biwette iŋeni
 eve_01301,train,ERM,False,False,2.265,prazdnikdu dibɨddɨwun wdk,праникту дибэддывун,praniktu dibeddɨwun
 eve_01302,train,ERM,False,False,5.305,bu čuptekeddɨwun tipkiru tamu umen tipkir,бучуктакаддывун тыкки тарм умэн,bučuktakaddɨwun tɨkki tarm umen
-eve_01303,train,ERM,False,False,2.67,noŋan tɨkrɨlin stenala,ноӈан тэкрэлинэсчэнэлэ,noŋan tekrelinesčenele
-eve_01304,train,ERM,False,False,2.885,noŋan neden n'učaw knigala,ноӈун нэдин нёчал куни голэм,noŋun nedin n'očal kuni golem
+eve_01303,train,ERM,False,False,2.872,noŋan tɨkrɨlin stenala,ноӈан тэкрэлинэсчинэлэ,noŋan tekrelinesčinele
+eve_01304,train,ERM,False,False,3.111,noŋan neden n'učaw knigala,ноӈан нэдин нёчакуни голэм,noŋan nedin n'očakuni golem
 eve_01305,train,ERM,False,False,1.963,minu uptiten ŋinun,ар мину уттичэн ӈинам,ar minu uttičen ŋinam
 eve_01306,train,ERM,False,False,2.283,čukačar degčittɨn mindule,чукачар дэкситэн миндулэ,čukačar deksiten mindule
 eve_01307,train,ERM,False,False,4.472,noŋan irin minteki komnatatki,ноӈан ирин миндэки коӈна татки,noŋan irin mindeki koŋna tatki
@@ -1311,68 +1286,67 @@ eve_01308,train,ERM,False,False,5.171,noŋan irin dula iwrin mow n'an,ноӈан
 eve_01309,train,ERM,False,False,3.905,irin dula iwrin mow n'an ulaptɨn,ирин дюлата иврин мол нян улаптынд,irin d'ulata iwrin mol n'an ulaptɨnd
 eve_01310,train,ERM,False,False,3.303,wdk min atki irin magazindula,рэтмениӈатки ирин мэкэдин дулэ,retmeniŋatki irin mekedin dule
 eve_01311,train,ERM,False,False,1.562,biddewu magazindu,биддыву мэгэдинду,biddɨwu megedindu
-eve_01312,train,ERM,False,False,1.444,bidd'im magazindu,биддим мэгэдинду,biddim megedindu
+eve_01312,train,ERM,False,False,1.693,bidd'im magazindu,биддим мэгэдинду,biddim megedindu
 eve_01313,train,ERM,False,False,4.051,bi n'ončaram amardadun,би нёӈчарам амардадун,bi n'oŋčaram amardadun
 eve_01314,train,ERM,False,False,3.185,noŋan dɨščidden dɨldi oknotki,ноӈан дэсчиддэн дилди окнатки,noŋan desčidden dildi oknatki
 eve_01315,train,ERM,False,False,1.403,irin tanmarila,ирин танмарила,irin tanmarila
 eve_01316,train,ERM,False,False,2.084,noŋan girkawdk stenakle,ноӈан дыркаридэсчэнакли,noŋan dɨrkaridesčenakli
 eve_01317,train,ERM,False,False,3.748,noŋan gɨnnin poselokekla,ноӈан ӈаннин пасёолакакла,noŋan ŋannin pasoolakakla
 eve_01318,train,ERM,False,False,2.205,noŋan nadɨn zaborla,ноӈэн надин заборла,noŋen nadin zaborla
-eve_01319,train,ERM,False,False,2.784,skatertela ilačidden čaška,ускачирчила ила чидданчашка,uskačirčila ila čiddančaška
+eve_01319,train,ERM,False,False,3.015,skatertela ilačidden čaška,ускачирчила ило чадданчашка,uskačirčila ilo čaddančaška
 eve_01320,train,ERM,False,False,1.803,toŋerle momi,туӈарла ӈоми,tuŋarla ŋomi
 eve_01321,train,ERM,False,False,4.805,i bujušeddenni okrele,ибуюсэдинни окрала,ibujusedinni okrala
 eve_01322,train,ERM,False,False,2.486,oron bɨripten okrele,орон бэриптын окрэлэ,oron beriptɨn okrele
 eve_01323,train,ERM,False,False,1.724,bi bišiwu moskvala,би бисилу наспвати,bi bisilu naspwati
-eve_01324,train,ERM,False,False,2.324,bi gurgawčirɨm moskvadu,би гургэвчэр эммаскаванду,bi gurgewčer emmaskawandu
-eve_01325,train,ERM,False,False,2.528,bi ikaddem mašina dolan,биикэддэм масина долан,biikeddem masina dolan
+eve_01324,train,ERM,False,False,2.555,bi gurgawčirɨm moskvadu,би гургэвчэр эммаскаванду,bi gurgewčer emmaskawandu
+eve_01325,train,ERM,False,False,2.752,bi ikaddem mašina dolan,биикэддэм масина долан,biikeddem masina dolan
 eve_01326,train,ERM,False,False,1.645,bi ikaneddem okrele,биикан эддэ мукэрэлэ,biikan edde mukerele
-eve_01327,train,ERM,False,False,1.843,kuŋa butenedden dula,куӈах бутанэддан дюла,kuŋah butaneddan d'ula
+eve_01327,train,ERM,False,False,2.074,kuŋa butenedden dula,куӈах бутанэддан дюлан,kuŋah butaneddan d'ulan
 eve_01328,train,ERM,False,False,3.008,turaki tɨɣrin mo urel'en,туракки тэгрин моурэлэннэ,turakki tegrin mourelenne
 eve_01329,train,ERM,False,False,4.225,mo uren turaki tɨɣittin,мо урэн тураки тэгэттын,mo uren turaki tegettɨn
 eve_01330,train,ERM,False,False,3.745,bi ittem n'imqan'iw etikan nečewen,би идтэм нимкаӈив этыкэн нэчэвэни,bi idtem nimkaŋiw etɨken nečeweni
 eve_01331,train,ERM,False,False,4.383,bi buriwu karinadu emčedu n'imqan'iw,би бурив каринаду эмчаду нимкаӈибу,bi buriw karinadu emčadu nimkaŋibu
 eve_01332,train,ERM,False,False,11.224,bi girqəddam ulicali minteki ol'nednun minteki emče emčedu,би гиркаддам улиссали минтэки олнэднун минтэки эмчэ эмчэр амчэду,bi girkaddam ulissali minteki olnednun minteki emče emčer amčedu
-eve_01333,train,ERM,False,False,5.811,bi girqəddam oqattaki il'akka bejčiddən,би гэркадда мукаттаки иляккэ бэчэддэн,bi gerkadda mukattaki il'akke bečedden
-eve_01334,train,ERM,False,False,2.344,ŋin tɨgɨčidden otarandula,нин тэгэчэддэ нотарандула,nin tegečedde notarandula
-eve_01335,train,ERM,False,False,4.385,ašatkan on'adden kartinaw masterskojla,асаткан оняддын картинав мастерскойла,asatkan on'addɨn kartinaw mast'erskojla
-eve_01336,train,ERM,False,False,2.844,ŋinal kučikačidde otarandula,ӈинал кутитачиддэ отаран дула,ŋinal kutitačidde otaran dula
-eve_01337,train,ERM,False,False,3.305,bi tɨgɨčiddem taŋaddem bibliotekala,би тэгэчэддэм таӈаддам библэтыекала,bi tegečeddem taŋaddam bibletɨjekala
-eve_01338,train,ERM,False,False,3.325,bi tɨkukaniwu rukzakiw bibliotekala,би тыкуканиву эрукдаки вивлэчекэла,bi tɨkukaniwu erukdaki wiwlečekela
-eve_01339,train,ERM,False,False,4.082,bi nuriwu ullew ekaduk t'iniw,би нурив уллэв экадук тини,bi nuriw ullew ekaduk tini
+eve_01333,train,ERM,False,False,6.615,bi girqəddam oqattaki il'akka bejčiddən etikan,би гиркадда мукаттаки илеккэ бэичэддэн утыкэн,bi girkadda mukattaki il'ekke beičedden utɨken
+eve_01334,train,ERM,False,False,2.575,ŋin tɨgɨčidden otarandula,нин тэгэчэддэ нотарандула,nin tegečedde notarandula
+eve_01335,train,ERM,False,False,4.612,ašatkan on'adden kartinaw masterskojla,асаткан оняддын картинав мастерскойла,asatkan on'addɨn kartinaw mast'erskojla
+eve_01336,train,ERM,False,False,3.076,ŋinal kučikačidde otarandula,ӈинал кутитачиддэ отаран дула,ŋinal kutitačidde otaran dula
+eve_01337,train,ERM,False,False,3.537,bi tɨgɨčiddem taŋaddem bibliotekala,би тэгэчэддэм таӈаддам библэтыекала,bi tegečeddem taŋaddam bibletɨjekala
+eve_01338,train,ERM,False,False,3.557,bi tɨkukaniwu rukzakiw bibliotekala,би тыкуканиву эрукдаки вивлэчекала,bi tɨkukaniwu erukdaki wiwlečekala
+eve_01339,train,ERM,False,False,1.311,uničaduki,уничадуки,uničaduki
 eve_01340,train,ERM,False,False,3.484,noŋan urrin iŋemčaduk toŋerduk,ноӈан уррин иӈэмчадукто ӈардукд,noŋan urrin iŋemčadukto ŋardukd
 eve_01341,train,ERM,False,False,7.349,bi baɣənuqaniwu oram nimqanič d'ormitlad'i etikandul'a,би багнуканиву орам нимкаӈич дёрмитлади этыкэндулэ,bi bagnukaniwu oram nimkaŋič d'ormitladi etɨkendule
 eve_01342,train,ERM,False,False,6.804,illačaddan d'u erekew stenan ešitče,илачаддан дю эрекэсчэнан эситчэ,ilačaddan d'u erekesčenan esitče
 eve_01343,train,ERM,False,False,4.005,anton iwrin mɨgdɨnduk,антон эврин урек мэгдындук,anton ewrin urek megdɨnduk
 eve_01344,train,ERM,False,False,2.107,anton imnin urakčarduk,антон эмнин урэкча ардук,anton emnin urekča arduk
-eve_01345,train,ERM,False,False,2.844,kuŋa teŋčirin bardaduk,куӈа тяӈчирин багдадукан,kuŋa t'aŋčirin bagdadukan
+eve_01345,train,ERM,False,False,3.056,kuŋa teŋčirin bardaduk,куӈа тяӈчирин бардадукан,kuŋa t'aŋčirin bardadukan
 eve_01346,train,ERM,False,False,3.245,kuŋa urrin d'uduki školatki,куӈа уррин дюдуки школатки,kuŋa urrin d'uduki školatki
-eve_01347,train,ERM,False,False,3.745,noŋan urrin toŋerduk d'utkij,ноӈан уррин тоӈардук дюткии,noŋan urrin toŋarduk d'utkii
-eve_01348,train,ERM,False,False,2.949,oron n'ončirin okatkidaduk,орон нёӈчарин окатки дадук,oron n'oŋčarin okatki daduk
-eve_01349,train,ERM,False,False,3.289,bu ittɨwun anim bujinduk,буиттывун аним буин буиндукан,buittɨwun anim buin buindukan
+eve_01347,train,ERM,False,False,3.997,noŋan urrin toŋerduk d'utkij,ноӈан уррин тоӈардук дюткии,noŋan urrin toŋarduk d'utkii
+eve_01348,train,ERM,False,False,2.949,oron n'ončirin okatkidaduk,орон нёӈчарин окатки дадукн,oron n'oŋčarin okatki dadukn
+eve_01349,train,ERM,False,False,3.492,bu ittɨwun anim bujinduk,буиттывун аним буюн буиндукан,buittɨwun anim bujun buindukan
 eve_01350,train,ERM,False,False,3.108,ŋin n'onnin unŋiduki,ӈин нёнин унӈидуки,ŋin n'onin unŋiduki
 eve_01351,train,ERM,False,False,2.904,bi n'onniwu kobalanduk,би нёниву кубаландукн,bi n'oniwu kubalandukn
 eve_01352,train,ERM,False,False,6.953,noŋan urrin gorodduk bejčidaj,ноӈан уррин городдук бэйчидэйи,noŋan urrin gorodduk bejčideji
 eve_01353,train,ERM,False,False,4.992,bi girkavačiddem magazinduk bibliotekakla,би дыркаочиддам магазиндук библэтиекаклэ,bi dɨrkaočiddam magazinduk bibletijekakle
 eve_01354,train,ERM,False,False,3.844,bi orrottem školatki bujli,орротам сколатки буйлы,orrotam skolatki bujlɨ
-eve_01355,train,ERM,False,False,2.327,torla imatten ikeri,торлайи маттан икри,torlaji mattan ikri
+eve_01355,train,ERM,False,False,2.551,torla imatten ikeri,торлайи маттан икэри,torlaji mattan ikeri
 eve_01356,train,ERM,False,False,4.931,daša ittɨn ollaw saša emučewen,даша иттын оллав саша эмучэвэн,daša ittɨn ollaw saša emučewen
-eve_01357,train,ERM,False,False,3.117,daša ittɨn ollaw menken emučeji,даса иттын оллав мэнкэн эмучэйи,dasa ittɨn ollaw menken emučeji
+eve_01357,train,ERM,False,False,3.194,daša ittɨn ollaw menken emučeji,даса иттын оллав мэнкан эмучэйи,dasa ittɨn ollaw menkan emučeji
 eve_01358,train,ERM,False,False,7.309,eka unidaji oram imkannin,экэ унидэйи ором имканин,eke unideji orom imkanin
 eve_01359,train,ERM,False,False,2.142,kuŋal merur gunə,уӈал мэрур гонэ,uŋal merur gone
 eve_01360,train,ERM,False,False,1.28,daša minerin,даше минэрин,daše minerin
 eve_01361,train,ERM,False,False,1.485,daša meni minerin,дашемэнеминрин,dašemen'eminrin
-eve_01362,train,ERM,False,False,3.337,kuŋal ittɨtən mer ekmur,куӈал иттытэн мэр ээкмур,kuŋal ittɨten mer eekmur
+eve_01362,train,ERM,False,False,3.354,kuŋal ittɨtən mer ekmur,куӈал иттытэн мэр э экмур,kuŋal ittɨten mer e ekmur
 eve_01363,train,ERM,False,False,4.811,l'oša men ojčirin urekčendule,лёса мэнкэн ойчэрин урэкчэндулэ,l'osa menken ojčerin urekčendule
-eve_01364,train,ERM,False,False,9.219,baldul ašal oleted'otte tarmɨ bej men oleted'ottɨnte,балдун асал олэтэддёттэ тарм бей мэнкэн олэтэддёттэнтэттэ,baldun asal oletedd'otte tarm bej menken oletedd'ottentette
+eve_01364,train,ERM,False,False,9.22,baldul ašal oleted'otte tarmɨ bej men ken oleted'ottɨnte,балдун асал олэтэддёттэ тарм бей мэнкэн олэтэддёттэнтэттэ,baldun asal oletedd'otte tarm bej menken oletedd'ottentette
 eve_01365,train,ERM,False,False,3.444,bi diptiwu olegda,би дыптыву оли якдадип,bi dɨptɨwu oli jakdadip
 eve_01366,train,ERM,False,False,3.626,bi ittɨwu meni zerkalele olegda,би иттыву мэни зэркалилэ алэгда,bi ittɨwu meni zerkalile alegda
 eve_01367,train,ERM,False,False,3.013,bi ittɨwu minu zerkalele,би иттыву мину зеркалыла,bi ittɨwu minu zerkalɨla
 eve_01368,train,ERM,False,False,3.845,l'oša ittɨn noŋman zerkalele,лёша итын нолман зеркалыла,l'oša itɨn nolman zerkalɨla
-eve_01369,train,ERM,False,False,1.57,anton urbakkan,празник рыблый празник,praznik rɨblɨj praznik
-eve_01370,train,ERM,False,False,4.944,menken awdi menken emnɨn festivaltaki,мэнкэн алды эмнин фистивалтуки,menken aldɨ emnin fistiwaltuki
+eve_01370,train,ERM,False,False,4.958,menken awdi menken emnɨn festivaltaki,мэнкэн алды эмнин фиссивалтуки,menken aldɨ emnin fissiwaltuki
 eve_01371,train,ERM,False,False,1.047,udallin,удаллирн,udallirn
 eve_01372,train,ERM,False,False,0.801,udallin,удылгэнда,udɨlgenda
-eve_01373,train,ERM,False,False,6.071,mindu oittan kuŋal entekeje ikereten,минду оиттан хуӈал энтэкэйикэрэкэтэн,mindu oittan huŋal entekejikereketen
+eve_01373,train,ERM,False,False,6.274,mindu oittan kuŋal entekeje ikereten,минду оиттан хуӈал энтэкэйикэрэкэтэн,mindu oittan huŋal entekejikereketen
 eve_01374,train,ERM,False,False,8.793,l'oša taŋattan meni mergeč bideji,лёша гаку таӈаттан мэни мэргэч бидэйи,l'oša gaku taŋattan meni mergeč bideji
 eve_01375,train,ERM,False,False,4.018,l'oša gunin meni mergeč bišeji,лёса гунин мэни мэргэч биси,l'osa gunin meni mergeč bisi
 eve_01376,train,ERM,False,False,3.877,anton kojačimšən fil'məw,антон коячимшан филмэв,anton kojačimšan filmew
@@ -1384,16 +1358,16 @@ eve_01381,train,ERM,False,False,1.946,kuŋa on'arin merur,куӈа онярин 
 eve_01382,train,ERM,False,False,4.148,aman bəɣən ittɨn merur,аман бэгэнна иттэнна мэрур,aman begenna ittenna merur
 eve_01383,train,ERM,False,False,4.387,kuŋal bišiten okatla momila,куӈал гиситанокатла,kuŋal gisitanokatla
 eve_01384,train,ERM,False,False,1.262,momirritan,момирритан,momirritan
-eve_01385,train,ERM,False,False,4.671,kuŋal baduritan beralnala,куӈал бадуритан биравнала,kuŋal baduritan birawnala
+eve_01385,train,ERM,False,False,4.914,kuŋal baduritan beralnala,куӈал бадуритан биравнала,kuŋal baduritan birawnala
 eve_01386,train,ERM,False,False,1.567,moč momirritan,моч момирритан,moč momirritan
 eve_01387,train,ERM,False,False,1.441,noŋan d'oldarin,ноӈэн дёлдарин,noŋen d'oldarin
 eve_01388,train,ERM,False,False,1.322,moč ulerin,моч улэрин,moč ulerin
 eve_01389,train,ERM,False,False,4.253,noŋan turkidarin orol'd'i selotki,ноӈан турки дарин оролды силотки,noŋan turki darin oroldɨ silotki
 eve_01390,train,ERM,False,False,1.224,murundarin,омуран дарин,omuran darin
 eve_01391,train,ERM,False,False,3.792,kuŋa badudalaken akmi niridun,хуӈа бадуддан акан акми ниридун,huŋa baduddan akan akmi niridun
-eve_01392,train,ERM,False,False,3.814,bej bejčinarin munnukam,иа  бэйчинэрин уннукан,ia bejčinerin unnukan
+eve_01392,train,ERM,False,False,3.674,bej bejčinarin munnukam,е бэйчинэрин муннукан,je bejčinerin munnukan
 eve_01393,train,ERM,False,False,1.124,munnukamarin,муннукамарин,munnukamarin
-eve_01394,train,ERM,False,False,5.528,noŋan munnukamarin tarme pukturewmi omŋarin,ноӈэн муннукамарин тарм куктэрэвми омӈэрин,noŋen munnukamarin tarm kukterewmi omŋerin
+eve_01394,train,ERM,False,False,5.753,noŋan munnukamarin tarme pukturewmi omŋarin,ноӈан муннукамарин тарм куктэрэвми омӈэрин,noŋan munnukamarin tarm kukterewmi omŋerin
 eve_01395,train,ERM,False,False,1.164,uličamarin,уличамарин,uličamarin
 eve_01396,train,ERM,False,False,1.484,ollaw bejčinarin,заллав бэйчин эрин,zallaw bejčin erin
 eve_01397,train,ERM,False,False,1.281,kileblarin,килевлэрин,kil'ewlerin
@@ -1410,10 +1384,9 @@ eve_01407,train,ERM,False,False,1.083,ollalarin,оллалларин,ollallarin
 eve_01408,train,ERM,False,False,1.624,noŋan tewlidden,ноӈан тэвлиддэн,noŋan tewlidden
 eve_01409,train,ERM,False,False,1.622,dildɨw čakacidden,дилдав чакачиддан,dildaw čakačiddan
 eve_01410,train,ERM,False,False,5.907,kuŋal n'onitan uroktuk učit'el'nitsa čakatnarin,куӈал нёнитун уроктук учитэлнитца чакатнари,kuŋal n'onitun uroktuk učitelnittsa čakatnari
-eve_01411,train,ERM,False,False,3.388,čučitnikan tewliddin,чучитникан тэви тэвлиддин,čučitnikan tewi tewliddin
+eve_01411,train,ERM,False,False,3.612,čučitnikan tewliddin,чучитникан тэви тэвлиддин,čučitnikan tewi tewliddin
 eve_01412,train,ERM,False,False,5.347,ašatkan tewl'arin tarme omŋarin korzinkai n'an,насаткан тэвлэрин тарм омӈарин корзинкайи,nasatkan tewlerin tarm omŋarin korzinkaji
 eve_01413,train,ERM,False,False,3.09,jurtala ollɨč ŋošnin,юр тала оллач ӈошнин,jur tala ollač ŋošnin
-eve_01414,train,ERM,False,False,0.962,ollɨmšen,холламшин,hollamšin
 eve_01415,train,ERM,False,False,1.162,budelemšen,будэлэмсэн,budelemsen
 eve_01416,train,ERM,False,False,0.902,mumšen,мумсэм,mumsem
 eve_01417,train,ERM,False,False,4.462,mašina d'umšen,машина дюмшин дюмшан,mašina d'umšin d'umšan
@@ -1426,7 +1399,7 @@ eve_01423,train,ERM,False,False,1.524,tugešedde selodu,тугэсэддэчил
 eve_01424,train,ERM,False,False,2.609,noŋan dolba bišin buila,ноӈан долба бисэн буйла,noŋan dolba bisen bujla
 eve_01425,train,ERM,False,False,1.401,unŋašidd'iwun,унӈасэддывун,unŋaseddɨwun
 eve_01426,train,ERM,False,False,2.185,oral d'abbotte ewtɨw,оролдебботтан автаву,orold'ebbottan awtawu
-eve_01427,train,ERM,False,False,1.344,oŋkawatte,ели оӈкаватта,jeli oŋkawatta
+eve_01427,train,ERM,False,False,1.412,oŋkawatte,оӈкаваттан,oŋkawattan
 eve_01428,train,ERM,False,False,4.168,bu tɨniw debeddiwun nimam,бутинив ди бэддывун,butiniw di beddɨwun
 eve_01429,train,ERM,False,False,2.404,tɨnibu nimtɨddiwun,тини бу нимтыддывун,tini bu nimtɨddɨwun
 eve_01430,train,ERM,False,False,1.322,oltɨddiwun,олтыддывун,oltɨddɨwun
@@ -1438,10 +1411,10 @@ eve_01435,train,ERM,False,False,2.548,kuŋal orkačidde,балиня оркач�
 eve_01436,train,ERM,False,False,1.462,kuŋakačidden,куӈакачиддан,kuŋakačiddan
 eve_01437,train,ERM,False,False,2.007,ŋin gaščidnarin dabdaji,ра гасчиннирин да,ra gasčinnirin da
 eve_01438,train,ERM,False,False,1.965,nimeɣniniriwun,ним агнэ дил эмди,nim agne dil emdi
-eve_01439,train,ERM,False,False,0.861,en'til,эндырл,endɨrl
+eve_01439,train,ERM,False,False,1.091,en'til,эндирл,endirl
 eve_01440,train,ERM,False,False,3.665,en'til awaddɨtən kuŋal okatla,энтыл аваддытан куӈар окатла,entɨl awaddɨtan kuŋar okatla
 eve_01441,train,ERM,False,False,2.106,eniŋa geleteddən kuŋaw,эниӈа гэлэтэддэн куӈав,eniŋa geletedden kuŋaw
-eve_01442,train,ERM,False,False,2.943,entil'ni awaddɨ okatla,энтэлни аваддыв аваддыву тан,entelni awaddɨw awaddɨwu tan
+eve_01442,train,ERM,False,False,3.196,entil'ni awaddɨ okatla,энтэлни аваддыв аваддывутан,entelni awaddɨw awaddɨwutan
 eve_01443,train,ERM,False,False,1.926,bej awačča kuŋaw,бей аваччак куӈал,bej awaččak kuŋal
 eve_01444,train,ERM,False,False,0.921,doklamak,адокламак,adoklamak
 eve_01445,train,ERM,False,False,2.367,kɵščimŋe begderɨn orom,кусчиӈӈэ бэлдэрин ором,kusčiŋŋe belderin orom
@@ -1461,7 +1434,7 @@ eve_01458,train,ERM,False,False,2.465,bi takraddem,би такраддам та�
 eve_01459,train,ERM,False,False,1.064,eteradam,ай тарадим,aj taradim
 eve_01460,train,ERM,False,False,2.143,eniŋa kočajeddən išu,эниӈа кочайиддан ису,eniŋa kočajiddan isu
 eve_01461,train,ERM,False,False,4.711,olek ɵn'erin orom turkitki kalbəč,алек онярин орам туркитки калбачи,al'ek on'arin oram turkitki kalbači
-eve_01462,train,ERM,False,False,5.55,əgdərrin kalbə oleg ɵn'ačawan orom,эгдэррин галба олек онячаван ором,egderrin galba ol'ek on'ačawan orom
+eve_01462,train,ERM,False,False,5.774,əgdərrin kalbə oleg ɵn'ačawan orom,эгдэррин галба олек онячаван ором,egderrin galba ol'ek on'ačawan orom
 eve_01463,train,ERM,False,False,1.224,ɵtel on'ačalan,утан оничалэни,utan oničaleni
 eve_01464,train,ERM,False,False,2.167,l'oša geleddən kuŋami,люшагэлэддэн куӈами,l'ušageledden kuŋami
 eve_01465,train,ERM,False,False,3.029,l'oša eriddən kuŋani,лёша эриддэн куӈаӈи,l'oša eridden kuŋaŋi
@@ -1475,16 +1448,15 @@ eve_01472,train,ERM,False,False,7.914,bi bauriwu ivam močə irička ivan baurin
 eve_01473,train,ERM,False,False,2.883,timina bid'in əščimačak,тымина бидин исчимачак,tɨmina bidin isčimačak
 eve_01474,train,ERM,False,False,1.962,bi kɵjattəm orontəki,би коятта морантаки,bi kojatta morantaki
 eve_01475,train,ERM,False,False,4.508,n'an gɵnəm erek oron timina dabdukand'in,нян гонэн эрек оронтымина дабдукандин,n'an gonen erek orontɨmina dabdukandin
-eve_01476,train,ERM,False,False,5.143,bu alačəddu nime ogned'ilbə,буола чадду нимэ оннэдилбэ,buola čaddu nime onnedilbe
+eve_01476,train,ERM,False,False,2.694,əmənnawutən amnakət,эмэннэвэтэн амнакотэн,emenneweten amnakoten
 eve_01477,train,ERM,False,False,4.97,kuŋal uwritən namtəki ilekka ajawattə,куӈал урритэн намтаки иляпка яватта,kuŋal urriten namtaki il'apka jawatta
 eve_01478,train,ERM,False,False,3.465,tan'a dašaɣli urritən gorodtəki,таня дасарни урритэн гороттаки,tan'a dasarni urriten gorottaki
-eve_01479,train,ERM,False,False,6.112,bi urəmšəm dətta gorodtəki awuškiqa urritən tan'a,биурэмсэндыттэ гороттаки аласкикка урлитэн таня,biuremsendɨtte gorottaki alaskikka urliten tan'a
+eve_01479,train,ERM,False,False,1.191,dašaɣli,давшавли,dawšawli
 eve_01480,train,ERM,False,False,1.753,noŋən timina urd'in,ноӈан тэми навурдын,noŋan temi nawurdɨn
 eve_01481,train,ERM,False,False,0.822,urənnen,орэннэн,orennen
 eve_01482,train,ERM,False,False,1.903,ge epkəŋer orom,гэ эпкэӈар ором,ge epkeŋar orom
 eve_01483,train,ERM,False,False,4.163,ge orgar dəwunŋitu bujəški,ге оргар дэвэнӈиту бухаи,ge orgar dewenŋitu buhai
 eve_01484,train,ERM,False,False,3.964,ge orgar ollow bəjčinaɣer,гэвэр гэр оллов бэйдинэгэр,gewer ger ollow bejdineger
-eve_01485,train,ERM,False,False,2.767,mindu ajišukan,ичингэбар,ičingebar
 eve_01486,train,ERM,False,False,4.307,anton tirin ewikaw kuŋala kuŋa tik,онтон тирин эвикэл куӈала хуӈаты к,onton tirin ewikel kuŋala huŋatɨ k
 eve_01487,train,ERM,False,False,1.962,bu əpkənnaun bišin orom,хэпкэннэвун бичин ором,hepkennewun bičin orom
 eve_01488,train,ERM,False,False,0.661,ekka,экка,ekka
@@ -1493,7 +1465,7 @@ eve_01490,train,ERM,False,False,0.762,koqa,кока,koka
 eve_01491,train,ERM,False,False,0.741,bɨliŋo,бэлэм о,belem o
 eve_01492,train,ERM,False,False,0.721,aliŋo,али ӈо,ali ŋo
 eve_01493,train,ERM,False,False,0.722,amɨŋa,амна,amna
-eve_01494,train,ERM,False,False,0.681,unad,унадь,unad
+eve_01494,train,ERM,False,False,0.681,unad,унать,unat
 eve_01495,train,ERM,False,False,0.762,atikan,адыкална,adɨkalna
 eve_01496,train,ERM,False,False,2.905,bu timina praznikla ikad'iru ikaw,бут именно празникла и кадирулкав,but imenno praznikla i kadirulkaw
 eve_01497,train,ERM,False,False,1.103,ikad'iŋawur,икэдиӈэхур,ikediŋehur
@@ -1515,17 +1487,17 @@ eve_01512,train,ERM,False,False,2.021,bi timina ikemd'im,би тымина ик�
 eve_01513,train,ERM,False,False,2.657,kuŋa ečuna d'əptə kašaw,куӈа эчунэддиптэкасав,kuŋa ečuneddiptekasaw
 eve_01514,train,ERM,False,False,1.374,edlen d'əptə,ч эдлэндибтэ,č edlendibte
 eve_01515,train,ERM,False,False,1.182,edlen urre,эдлэн уррэ,edlen urre
-eve_01516,train,ERM,False,False,3.123,p'et'a tətəddəkən vas'a,пиеча дэтут дэкэн вача,piječa detut deken wača
+eve_01516,train,ERM,False,False,3.356,p'et'a tətəddəkən vas'a,пиеча дэтуддэкэн вача,piječa detuddeken wača
 eve_01517,train,ERM,False,False,1.062,tətədnikən,тэ тэбникэн,te tebniken
 eve_01518,train,ERM,False,False,5.418,vas'a təttəken p'et'a gunin urriwər tuleške,вача тыттэкэн печа гуӈниен урривер толэски,wača tɨtteken peča guŋnijen urriwer toleski
 eve_01519,train,ERM,False,False,4.373,kuŋal d'əbəddəkəten nəkəntən ilkateddin aliku,куӈал дыбэддэкэтэн экэнтэн илкатаддын аликун,kuŋal dɨbeddeketen ekenten ilkataddɨn alikun
 eve_01520,train,ERM,False,False,0.741,taŋnɨ,танна,tanna
-eve_01521,train,ERM,False,False,2.942,bu taŋadnad'iru knigaw,диру таӈаднадирукэнигэв,diru taŋadnadirukenigew
+eve_01521,train,ERM,False,False,4.017,bu urd'iru taŋadnad'iru knigaw,бу урдиру таӈаднадирукэнигэв,bu urdiru taŋadnadirukenigew
 eve_01522,train,ERM,False,False,1.023,taŋnad'iru,таӈунадиру,taŋunadiru
 eve_01523,train,ERM,False,False,1.081,taŋnadd'iru,таӈнаддира,taŋnaddira
 eve_01524,train,ERM,False,False,3.911,noŋartan urd'ir maskwatki bidawər,ноӈэртан урдер маскалатки бидэвр,noŋertan urd'er maskalatki bidewr
 eve_01525,train,ERM,False,False,1.786,gunnɨtən binaddɨwur,гунитэн бинэддывур,guniten bineddɨwur
-eve_01526,train,ERM,False,False,4.987,bu tɨk ureddu bidawur maskwadu,бутик урадду бидэвур мускладу,butik uraddu bidewur muskladu
+eve_01526,train,ERM,False,False,5.233,bu tɨk ureddu bidawur maskwadu,бутик урадду бидэвур мускладу,butik uraddu bidewur muskladu
 eve_01527,train,ERM,False,False,0.963,bidnadawur,биднэдэвра,bidnedewra
 eve_01528,train,ERM,False,False,2.123,tɨk bidnadawur maskwatki nɨkru,тит биднэли р маскаватки нэко,tit bidneli r maskawatki neko
 eve_01529,train,ERM,False,False,2.266,urli belneli ekend'i,урли бэлнэли экэнды,urli belneli ekendɨ
@@ -1545,7 +1517,6 @@ eve_01542,train,ERM,False,False,3.162,bi mannawu uličam,би маннаву у�
 eve_01543,train,ERM,False,False,1.247,madŋawu,эли макӈаву,eli makŋawu
 eve_01544,train,ERM,False,False,5.206,bi timina madŋawu uličam,битымина мадӈаву уличам,bitɨmina madŋawu uličam
 eve_01545,train,ERM,False,False,2.099,mannawu bišin uličam,маннаву бисир уличам,mannawu bisir uličam
-eve_01546,train,ERM,False,False,0.781,madawu,мадаву,madawu
 eve_01547,train,ERM,False,False,6.513,aqqa imqanin olləw bəjčinadaji,ака иимкарнин оллав бэйчинэдэйи,aka iimkarnin ollaw bejčinedeji
 eve_01548,train,ERM,False,False,5.511,aqqən əpkənin ollaw d'əbəldiwəndəw,акан эпкэнин оллав дебэлдывэнду,akan epkenin ollaw d'ebeldɨwendu
 eve_01549,train,ERM,False,False,1.296,kuŋal d'əbdəten,уӈавдэбдэтэн,uŋawdebdeten
@@ -1567,7 +1538,7 @@ eve_01564,train,ERM,False,False,6.393,noŋan ittɨn kuŋaw amnakɨt bakudŋaw,н
 eve_01565,train,ERM,False,False,1.185,ešiku unur,ючэку унур,jučeku unur
 eve_01566,train,ERM,False,False,1.945,toreli entukušukan,тораллэӈтукушукэнд,toralleŋtukušukend
 eve_01567,train,ERM,False,False,1.001,bi d'imšim,бидиӈшэм,bidiŋšem
-eve_01568,train,ERM,False,False,1.222,bi uklemšim,биуклэмсэм,biuklemsem
+eve_01568,train,ERM,False,False,1.222,bi uklemšim,биуклэмшэм,biuklemšem
 eve_01569,train,ERM,False,False,1.224,bi kolumšim,би коламшам,bi kolamšam
 eve_01570,train,ERM,False,False,1.102,mindu iŋen,минду уиӈэнни,mindu uiŋenni
 eve_01571,train,ERM,False,False,1.431,mərgəč bišin,бэргэч бисин,bergeč bisin
@@ -1577,7 +1548,7 @@ eve_01574,train,ERM,False,False,2.564,kuŋa əmnin d'utki ewečič,куӈа эм
 eve_01575,train,ERM,False,False,1.882,kuŋa tələčiddən eweč,куӈа тэлэчэддэ нэвэчи,kuŋa telečedde neweči
 eve_01576,train,ERM,False,False,1.462,kokeken marin,кокакэн марим,kokaken marim
 eve_01577,train,ERM,False,False,1.692,kokeken bawurin,кокакан бавурин,kokakan bawurin
-eve_01578,train,ERM,False,False,3.325,bi nadɨm času gurgawčiddɨwu,би надам дясам гургэвчиддыву,bi nadam d'asam gurgewčiddɨwu
+eve_01578,train,ERM,False,False,3.557,bi nadɨm času gurgawčiddɨwu,би надам дясам гургэвчиддыву,bi nadam d'asam gurgewčiddɨwu
 eve_01579,train,ERM,False,False,2.083,nadɨm času gurgewčinariwu,надам чашу бузэвчинариву,nadam čašu buzewčinariwu
 eve_01580,train,ERM,False,False,6.847,bi gurgewčinariwu n'uŋem nadɨm času gurgewčidaji,би гургэвчи нариву нюӈэм надун часу гургэвчи дайи,bi gurgewči nariwu n'uŋem nadun času gurgewči daji
 eve_01581,train,ERM,False,False,1.862,bi gorru gurgewčinariwu,би горов бургэвчин эриву,bi gorow burgewčin eriwu
@@ -1607,16 +1578,16 @@ eve_01604,train,ERM,False,False,4.405,atiqan eškarin van'aw,атыкан эск
 eve_01605,train,ERM,False,False,13.376,kol'a upturin van'aduk babuška eniŋe eškečedun,колякак уптурин ванядук как ванядук бабуска анина эскэчэдун,kol'akak upturin wan'aduk kak wan'aduk babuska anina eskečedun
 eve_01606,train,ERM,False,False,4.065,anton goru əččə itte ol'egu,антон гору эччит иттэ олебу,anton goru eččit itte ol'ebu
 eve_01607,train,ERM,False,False,3.345,anton anirin irkam ol'egdu,антон ан ирин иркам олекду,anton an irin irkam ol'ekdu
-eve_01608,train,ERM,False,False,6.605,anton anirin irkam ol'egdu goru,антон анирин иркам олегду гору,anton anirin irkam ol'egdu goru
+eve_01608,train,ERM,False,False,1.73,eččad'i itte,эччэди иттэ,eččedi itte
 eve_01609,train,ERM,False,False,3.37,kuŋal eštən ajawra eniŋaw mašaw,куӈаластана явра иниӈэвмасав,kuŋalastana jawra iniŋewmasaw
 eve_01610,train,ERM,False,False,6.807,kuŋal qawallitən okno atiqan mašadu,куӈал каволлитан окнов отыкан машаду,kuŋal kawollitan oknow otɨkan mašadu
 eve_01611,train,ERM,False,False,8.854,kuŋal qawallitən okno atiqandu mašadu eččewər ajawra,куӈал каваллитанокно отыканду масаду этывэр аявра,kuŋal kawallitanokno otɨkandu masadu etɨwer ajawra
 eve_01612,train,ERM,False,False,1.703,kuŋa ŋellen ŋinu,куӈаӈэллэннину,kuŋaŋellenninu
 eve_01613,train,ERM,False,False,3.024,kuŋa aqɨnni taladdən ŋinu,куӈаканни таладданӈину,kuŋakanni taladdanŋinu
 eve_01614,train,ERM,False,False,4.925,kuŋa ŋellen ŋinu irewkə aqadmər,куӈаӈэллэн ӈину ирэвкэ акадмар,kuŋaŋellen ŋinu irewke akadmar
-eve_01615,train,ERM,False,False,2.287,l'oša oqənčen nurgenekur,дёса окаӈчан нурганаку,d'osa okaŋčan nurganaku
+eve_01615,train,ERM,False,False,3.572,l'oša oqənčen nurgenekur,лёса охолчан нурганаку нурганэки,l'osa oholčan nurganaku nurganeki
 eve_01616,train,ERM,False,False,3.525,l'oša ittin nurgeneku praz'n'ikla,лёша иттын нурганаку празникла,l'oša ittɨn nurganaku praznikla
-eve_01617,train,ERM,False,False,3.85,bej baunqanin orom nimkanəč,бей балануканин ором нимуканичи,bej balanukanin orom nimukaniči
+eve_01617,train,ERM,False,False,4.073,bej baɣunqanin orom nimkanəč,бей баламукани ором нимуканичи,bej balamukani orom nimukaniči
 eve_01618,train,ERM,False,False,4.426,bej bad'iqər orin nimqaniw,бей бадикар орин нимкан ил,bej badikar orin nimkan il
 eve_01619,train,ERM,False,False,5.751,bej baunqanin orom nimqanič badiqər,бей бэунканин ором нимкаӈич бадикар,bej beunkanin orom nimkaŋič badikar
 eve_01620,train,ERM,False,False,2.824,pal'ina awrin aqmi,палина аврем акми,palina awrem akmi
@@ -1627,52 +1598,51 @@ eve_01624,train,ERM,False,False,3.804,ŋalgərəli qobalanəč otal iččawu,ӈ�
 eve_01625,train,ERM,False,False,2.327,daša tɨɣɨčiddən išla,даса тыгэчиддэн ислэн,dasa tɨgečidden islen
 eve_01626,train,ERM,False,False,3.585,daša ekənni tiniw unirin išu,дасаканнитинив унирин ишу,dasakannitiniw unirin išu
 eve_01627,train,ERM,False,False,4.004,daša tɨɣɨčiddən išla tiniw ekənni,даша тэгэчиддын ишлэ тинив экэнни,daša tegečiddɨn išle tiniw ekenni
-eve_01628,train,ERM,False,False,2.123,var'a bakərkinin,варя бакаркинин,wara bakarkinin
+eve_01628,train,ERM,False,False,2.354,var'a bakərkinin,варя бакаркинин,wara bakarkinin
 eve_01629,train,ERM,False,False,5.252,var'a tik awrin toqərəm,варя тык аврин токарам,wara tɨk awrin tokaram
-eve_01630,train,ERM,False,False,4.345,var'a bakərkinin toqərəndula tik,маря бакаркинин докарандула,mara bakarkinin dokarandula
+eve_01630,train,ERM,False,False,4.578,var'a bakərkinin toqərəndula tik,маря бакаркинин докарандула,mara bakarkinin dokarandula
 eve_01631,train,ERM,False,False,3.083,bu anŋattiwun in jurtalaš,бу анӈаптывун ил юрталаа,bu anŋaptɨwun il jurtalaa
 eve_01632,train,ERM,False,False,4.065,i tewriš jurtaw untəl'a torl'a,и тэвриси юртав уӈтэлэ тторла,i tewrisi jurtaw uŋtele ttorla
 eve_01633,train,ERM,False,False,6.365,bu anŋattiwun jurtadu i in,бу анӈаттывун юр таду ии,bu anŋattɨwun jur tadu ii
 eve_01634,train,ERM,False,False,4.591,noŋərtən ittitən teqequ urəkčəndula,ноӈартан иттытэн тэкэку урэк чяндулэ,noŋartan ittɨten tekeku urek čandule
 eve_01635,train,ERM,False,False,3.944,noŋərtən teqequl'a baqritən ikiriw,ноӈартан тэкэкулэ бакритан икирив,noŋartan tekekule bakritan ikiriw
-eve_01636,train,ERM,False,False,4.664,noŋertən baqtitən ikirimijaw teqequl'a,ноӈартан бакритан икирими яв токакулэт,noŋartan bakritan ikirimi jaw tokakulet
+eve_01636,train,ERM,False,False,2.313,iččaliwur otərənduk,иччэливур отардукан,iččeliwur otardukan
 eve_01637,train,ERM,False,False,2.183,ŋin mudəšnin,ӈен мудэснен,ŋen mudesn'en
 eve_01638,train,ERM,False,False,4.431,ŋin n'onin unŋidukije,ӈин нёнин унӈидду унӈиддукие,ŋin n'onin unŋiddu unŋiddukije
-eve_01639,train,ERM,False,False,4.17,ŋin n'onin unŋiduki mudəšnid'i,ӈил нёнин унӈидуки мудэсӈиди,ŋil n'onin unŋiduki mudesŋidi
+eve_01639,train,ERM,False,False,4.353,ŋin n'onin unŋiduki mudəšnid'i,ӈин нёнин унӈидуки мудэсниди,ŋin n'onin unŋiduki mudesnidi
 eve_01640,train,ERM,False,False,5.086,boŋačar əwritən urəkčanduk,боӈгачар эвритэн урэкчандук,boŋgačar ewriten urekčanduk
 eve_01641,train,ERM,False,False,1.122,kəmnəčiddin,кэмнучигдэ,kemnučigde
 eve_01642,train,ERM,False,False,5.006,artur ašanəddən l'ošatki,артур асаныддан лёшатки,artur asanɨddan l'ošatki
-eve_01643,train,ERM,False,False,5.47,artur ašanəddən l'ošatki nas't'a,ортур асанаддан лёшатки насчя,ortur asanaddan l'ošatki nasča
+eve_01643,train,ERM,False,False,5.694,artur ašanəddən l'ošatki nas't'a,ортур асанаддан лёшатки насча,ortur asanaddan l'ošatki nasča
 eve_01644,train,ERM,False,False,4.191,r'ita nedin ulləw ekal'a,рита нэдын уллэв икэлэн,rita nedɨn ullew ikelen
 eve_01645,train,ERM,False,False,2.244,r'ita tiniw unirin ekaw,эрита тину унирив экэ,erita tinu uniriw eke
 eve_01646,train,ERM,False,False,4.169,r'ita nedin ulləw ekal'a tiniw,рита нэдин уллэв экалэ тнив,rita nedin ullew ekale tniw
 eve_01647,train,ERM,False,False,6.974,van'a l'ošaɣli n'onitən d'utkiwər školaduk,ваня лёсагли нёнитан дютки дюткивр школэдук,wan'a l'osagli n'onitan d'utki d'utkiwr školeduk
 eve_01648,train,ERM,False,False,4.251,van'a l'ošaɣli entekaja ajawrə školawər,сванялёсали эмтэкая аяврыс школавур,swan'al'osali emtekaja ajawrɨs školawur
-eve_01649,train,ERM,False,False,8.111,van'a l'ošaɣli n'onitən d'utkiwər školaduk,баняя лёшали нёнитан дюткивар школа дук,ban'aja l'ošali n'onitan d'utkiwar škola duk
+eve_01649,train,ERM,False,False,8.335,van'a l'ošaɣli n'onitən d'utkiwər školaduk,баняя лёшали нёнитан дюткивар школадук,ban'aja l'ošali n'onitan d'utkiwar školaduk
 eve_01650,train,ERM,False,False,2.604,tan'a kojačiddən urəkčantəki,танякэ чэддэн урэкчянтаки,tan'ake čedden urekčantaki
 eve_01651,train,ERM,False,False,4.03,tan'a on'ada'j ajawran urəkčam,таня онядаяявран урэкчям,tan'a on'adajajawran urekčam
 eve_01652,train,ERM,False,False,1.002,on'ačatkin,он ачатки,on ačatki
-eve_01653,train,ERM,False,False,3.109,bi uniriwu indu ŋinu,би унириву индуӈинну,bi uniriwu induŋinnu
+eve_01653,train,ERM,False,False,3.332,bi uniriwu indu ŋinu,би унириву инду ӈинну,bi uniriwu indu ŋinnu
 eve_01654,train,ERM,False,False,2.929,unŋi kuširin ŋinu,унӈи кусилин ӈинну,unŋi kusilin ŋinnu
 eve_01655,train,ERM,False,False,4.95,bi uniriwu ŋingaš irewkə unŋi,би унириву ӈингас иравк унӈи,bi uniriwu ŋingas irawk unŋi
 eve_01656,train,ERM,False,False,1.526,anton imkən,ан тон имкэн,an ton imken
 eve_01657,train,ERM,False,False,5.651,tan'a toramačəddin antonnun orolbə,таня торамачиддэн антоннун орол оролба,tan'a toramačidden antonnun orol orolba
 eve_01658,train,ERM,False,False,4.53,irəwkə talli kuširin var'a,ирэвса тали кусирин варян,irewsa tali kusirin waran
-eve_01659,train,ERM,False,False,5.105,aməŋa teɣenuk ittən okatu ile kuŋal,амаӈа тэганук иддэн окату илэк куӈал,amaŋa teganuk idden okatu ilek kuŋal
+eve_01659,train,ERM,False,False,5.312,aməŋa teɣenuk ittən okatu ile kuŋal,амаӈа тэганук иддэн окату илек куӈал,amaŋa teganuk idden okatu il'ek kuŋal
 eve_01660,train,ERM,False,False,6.43,orol ipgitta anŋamta oŋkad'aku,карет ипгу ипгипта анӈантал куст оӈканан,karet ipgu ipgipta anŋantal kust oŋkanan
-eve_01661,train,ERM,False,False,2.004,orol eštən urəmšə,орол эстэн ур эмшэн,orol esten ur emšen
-eve_01662,train,ERM,False,False,1.961,kuščimŋəl bar orŋa,кусчимӈэл бар орӈа,kusčimŋel bar orŋa
+eve_01661,train,ERM,False,False,2.234,orol eštən urəmšə,орол эстэн ур эмшэ,orol esten ur emše
+eve_01662,train,ERM,False,False,2.193,kuščimŋəl bar orŋa,кусчимӈэл бар орӈа,kusčimŋel bar orŋa
 eve_01663,train,ERM,False,False,5.226,anton dabdərin sašadu mautlami,антон дабдарин сасадук ма малутладни,anton dabdarin sasaduk ma malutladni
-eve_01664,train,ERM,False,False,3.261,anton čelew inewu beləddin sašadu,антун чэлэминэӈу бэлэддын сашаду,antun čelemineŋu beleddɨn sašadu
+eve_01664,train,ERM,False,False,3.515,anton čelew inewu beləddin sašadu,антун чэлэминэӈу бэлэддын сашаду,antun čelemineŋu beleddɨn sašadu
 eve_01665,train,ERM,False,False,1.282,noŋan dabdača,ноӈан дардучан,noŋan dardučan
 eve_01666,train,ERM,False,False,2.908,kuŋal ewidde ištu,куӈалу виддэ ис исту,kuŋalu widde is istu
-eve_01667,train,ERM,False,False,4.828,eken girkarin tiniw išu kuŋal,нэкэн гиркэрин тинив ису куӈан,neken girkerin tiniw isu kuŋan
+eve_01667,train,ERM,False,False,5.053,eken girkarin tiniw išu kuŋal,нэкэн гиркэрин тинив ису куӈан,neken girkerin tiniw isu kuŋan
 eve_01668,train,ERM,False,False,4.751,eniŋa ulittin kuŋalbə qaməč,эниӈа улиттэн куӈалбакамич,eniŋa ulitten kuŋalbakamič
-eve_01669,train,ERM,False,False,3.987,erew tuɣəniw emd'in akmun n'an,эрэв дугэн ив эмдин акмун нян,erew dugen iw emdin akmun n'an
-eve_01670,train,ERM,False,False,7.625,kuŋal alačəddən tikeje tuɣeniw aqantan,куӈала алачиддэнтэкэе туӈэнив,kuŋala alačiddentekeje tuŋeniw
+eve_01669,train,ERM,False,False,4.212,erew tuɣəniw emd'in akmun n'an,эрев тугэнив эмдин акмон нян,erew tugeniw emdin akmon n'an
+eve_01670,train,ERM,False,False,2.934,emud'in emutgai,эмудюн эмудгэхи,emud'un emudgehi
 eve_01671,train,ERM,False,False,5.072,tan'a nišawrin ələku nišač,таня нишаврин элэку нишатчи,tan'a nišawrin eleku nišatči
-eve_01672,train,ERM,False,False,8.486,daša anirin tan'adu nišaw irič daša,даса анирин таняду нишал ирич даса,dasa anirin tan'adu nišal irič dasa
-eve_01673,train,ERM,False,False,8.907,qawərrin tawun al'oša tipkačan mow,кагаррин тавун тавун олёша тавучан могун,kagarrin tawun tawun ol'oša tawučan mogun
+eve_01672,train,ERM,False,False,2.111,nišawrin sumkaw,нишаврим сумкэв,nišawrim sumkew
 eve_01674,train,ERM,False,False,1.786,an'a dilən enšin,аняддылан энсэн,an'addɨlan ensen
 eve_01675,train,ERM,False,False,1.583,an'a dilamaddən,аня диламаддан,an'a dilamaddan
 eve_01676,train,ERM,False,False,4.506,studentəl diɣšitən kamčatkatki samal'otəč,студентэлдэвситэн комчаткатки самолётэч,stud'enteldewsiten komčatkatki samol'oteč
@@ -1685,24 +1655,23 @@ eve_01682,train,ERM,False,False,3.026,mautlačawan van'aɣčin,мавутлач�
 eve_01683,train,ERM,False,False,5.492,əl'bitiŋ dɨščiddən turkila,элбитын дэсчиддэн туркила,elbitɨn desčidden turkila
 eve_01684,train,ERM,False,False,2.404,naqat nokuttan s't'enal'a,накатна куттан эстенэлэт,nakatna kuttan est'enelet
 eve_01685,train,ERM,False,False,8.432,etikan nokrin taŋn'a oron taŋn'awan s't'enal'a i'la,этыкэн нокрин таӈнял орон таӈняван эсченэ эсчэнэлэт ил,etɨken nokrin taŋn'al oron taŋn'awan esčene esčenelet il
-eve_01686,train,ERM,False,False,3.368,bu urəddu okretki il'akkə oročil,бу ураддуократки илэкка орочал,bu uradduokratki ilekka oročal
-eve_01687,train,ERM,False,False,1.623,prazn'ikaddɨlatən,праздикоддылатан,prazdikoddɨlatan
+eve_01686,train,ERM,False,False,5.273,bu urəddu okretki il'akkə oročil prazn'ikaddə,бу урэддуократки илэкка орочал паразникадда,bu uredduokratki ilekka oročal paraznikadda
+eve_01687,train,ERM,False,False,1.623,prazn'ikaddɨlatən,праздиходдылатан,prazdihoddɨlatan
 eve_01688,train,ERM,False,False,2.971,prazn'ikaddɨtkitən,е празникад дыткитэн дэткитэн,je praznikad dɨtkiten detkiten
 eve_01689,train,ERM,False,False,3.723,var'a d'engaŋən abəl'čən orom,варя денгэӈэн аболчин,wara d'engeŋen abolčin
 eve_01690,train,ERM,False,False,2.924,var'a tamannan oronduli,варята маннан орондули,warata mannan oronduli
 eve_01691,train,ERM,False,False,4.952,oqatli temčiddən momi,окакли тяӈчиддэн моми,okakli t'aŋčidden momi
 eve_01692,train,ERM,False,False,4.89,kuŋal teamačiddə oqatla momi,куӈал тэмачаддукатла,kuŋal temačaddukatla
-eve_01693,train,ERM,False,False,4.245,orol n'ončiritən bujli,орол нёӈчэритан буйли,orol n'oŋčeritan bujli
+eve_01693,train,ERM,False,False,4.245,orol n'ončiritən bujli,орол нёӈчаритан буйли,orol n'oŋčaritan bujli
 eve_01694,train,ERM,False,False,1.483,bujun tabdəš,буим тамдас,buim tamdas
 eve_01695,train,ERM,False,False,7.287,orol n'ončiritən bujli ŋel'ukild'i eŋul'mi,орон нёӈчаритэн буйли ӈэлукилди эӈулми,oron n'oŋčariten bujli ŋelukildi eŋulmi
 eve_01696,train,ERM,False,False,6.566,bu čakaddiwun dɨwɨnnitu bujun ilekkə,бу чакаддывулдэвэн ӈикубуин илэкка,bu čakaddɨwuldewen ŋikubuin ilekka
-eve_01697,train,ERM,False,False,5.046,ŋin čiŋeddən uličan garučaɣčin,ӈинчиӈэддэн уличан гаручавчин,ŋinčiŋedden uličan garučawčin
+eve_01697,train,ERM,False,False,5.272,ŋin čiŋeddən uličan garučaɣčin,ӈин чиӈэддэн уличан гаручалчин,ŋin čiŋedden uličan garučalčin
 eve_01698,train,ERM,False,False,11.015,vas'a entil'ni nulgəritən twajanduk n'unŋənm'er anŋan amuški,вача энтэлни нулгэриддэнтава яндук какэсэдтычэл нюӈэн меранӈан амуски,wača entelni nulgeriddentawa janduk kakesedtɨčel n'uŋen meranŋan amuski
-eve_01699,train,ERM,False,False,4.405,vas'a entil'ni geled'ottə twajam,вача энтылни галэддётту товаям,wača entɨlni galedd'ottu towajam
+eve_01699,train,ERM,False,False,4.638,vas'a entil'ni geled'ottə twajam,вача энтылни гэлэддётту товаям,wača entɨlni geledd'ottu towajam
 eve_01700,train,ERM,False,False,3.064,eniŋa teleŋnin kuŋaldu nimkam,эниӈэтэлэӈнин куӈалду нимкам,eniŋeteleŋnin kuŋaldu nimkam
-eve_01701,train,ERM,False,False,6.892,kuŋal atiqan nimkačičalni,куӈал отыкан отыкан нимкачича нимкачичалник,kuŋal otɨkan otɨkan nimkačiča nimkačičalnik
 eve_01702,train,ERM,False,False,4.086,kuŋal n'omačəddə jurtaduk oqattəki,нёмачиддэ юттадук окаттаки,n'omačidde juttaduk okattaki
-eve_01703,train,ERM,False,False,4.645,eqintən n'urin jurtaduk iduk kuŋal,экэнтэн нюрин юр тадук,ekenten n'urin jur taduk
+eve_01703,train,ERM,False,False,4.872,eqintən n'urin jurtaduk iduk kuŋal,экэнтэн нюрин юр тадук,ekenten n'urin jur taduk
 eve_01704,train,ERM,False,False,6.646,d'eduška bəjčiddən ollaw oqatla ašukla kuŋal,дедушка ичэддэ ноллав окатла ауклакуӈл,d'eduška ičedde nollaw okatla auklakuŋl
 eve_01705,train,ERM,False,False,6.772,anton mergečiddən algandadaji k'itaj,ак антон нэргэчиддэн алгандада,ak anton nergečidden algandada
 eve_01706,train,ERM,False,False,8.064,bi uqəl bišiwu granicala k'itaj gran'icalan,би укан бисиву гараниссала китай граниссала,bi ukan bisiwu garanissala kitaj granissala
@@ -1713,11 +1682,10 @@ eve_01710,train,ERM,False,False,1.124,toramačəd'aknun,торомэчидякн
 eve_01711,train,ERM,False,False,0.822,d'uqaja,дюкар,d'ukar
 eve_01712,train,ERM,False,False,0.782,d'umkər,дюӈкар,d'uŋkar
 eve_01713,train,ERM,False,False,0.762,d'umija,дюмие,d'umije
-eve_01714,train,ERM,False,False,0.901,bejmkər,бэемкэр,bejemker
 eve_01715,train,ERM,False,False,0.741,ormija,оромия,oromija
 eve_01716,train,"BLE,ILK,INK",False,False,1.426,ŋerillin,ӈэриллин,ŋerillin
 eve_01717,train,"BLE,ILK,INK",False,False,2.756,n'ulten utalanǯiddən,нюлтэн та уталандирдэн,n'ulten ta utalandirden
-eve_01718,train,"BLE,ILK,INK",False,False,1.213,multurin,моктудин,moktudin
+eve_01718,train,"BLE,ILK,INK",False,False,1.191,multurin,мухуктудин,muhuktudin
 eve_01719,train,"BLE,ILK,INK",False,False,1.638,n'ulten n'urin,нюлтэн нюрин,n'ulten n'urin
 eve_01720,train,"BLE,ILK,INK",False,False,1.825,eǯi neikil,эди нэйдикил,edi nejdikil
 eve_01721,train,"BLE,ILK,INK",False,False,2.536,eǯille neirəkil,лэ адайша нэрэкил,le adajša nerekil
@@ -1738,12 +1706,12 @@ eve_01735,train,KGI,False,False,1.922,anton meni ŋellen,антон м эни ӈ
 eve_01736,train,KGI,False,False,4.307,anton konfetu mendulej nedin,антон компету мэндулэинэ,anton kompetu menduleine
 eve_01737,train,KGI,False,False,2.784,anton konfetu men karmandulej nedin,можно мэнкармандулай нэдын,možno menkarmandulaj nedɨn
 eve_01738,train,KGI,False,False,1.51,amŋelej nedin,амӈалайи нэдын,amŋalaji nedɨn
-eve_01739,train,KGI,False,False,4.664,anton meni diwetten immɨneduk,антон мэни гивэддэн иманнадук,anton meni giwedden imannaduk
+eve_01739,train,KGI,False,False,4.918,anton meni diwetten immɨneduk,антон мэни гивэддэн иманнадук,anton meni giwedden imannaduk
 eve_01740,train,KGI,False,False,2.963,anton mendɨ unirin ollaw,антон мэнды унэрин оллов,anton mendɨ unerin ollow
 eve_01741,train,KGI,False,False,2.683,anton ollaw mendɨ unirin,антон олламэнды унирин,anton ollamendɨ unirin
 eve_01742,train,KGI,False,False,2.201,anton ollaŋaj unirin,антон оллангайи унирин,anton ollangaji unirin
 eve_01743,train,KGI,False,False,1.361,umekken turren,умэккэн торэн,umekken toren
-eve_01744,train,KGI,False,False,8.005,anton kuŋadu ičikečibden nonarbutan kučuken bišiketen,антон куӈалду ичукэчиддэн ноӈорбутун кучукэл бишикэтэн,anton kuŋaldu ičukečidden noŋorbutun kučukel bišiketen
+eve_01744,train,KGI,False,False,8.232,anton kuŋadu ičikečibden nonarbutan kučuken bišiketen,амтон куӈалду ичукэчиддэн ноӈорбутун кучукэл бишикэтэн,amton kuŋaldu ičukečidden noŋorbutun kučukel bišiketen
 eve_01745,train,KGI,False,False,5.085,kuŋan beriptɨken akadmar gelnid'in noŋman,куӈаб эриптэкэн акадмур гэринэдин ноӈман,kuŋab eripteken akadmur gerinedin noŋman
 eve_01746,train,KGI,False,False,5.904,kuŋan imniten bilekteki innigatan oklin entekeje,куӈэл эмнутэн билэктэки иниӈэтэн окнин энтэкэен,kuŋel emnuten bilekteki iniŋeten oknin entekejen
 eve_01747,train,KGI,False,False,1.941,anton beririn untɨj,антон бэририн унтайи,anton beririn untaji
@@ -1759,8 +1727,8 @@ eve_01756,train,KGI,False,False,1.061,noŋan deptɨn,нонан дыптэн,non
 eve_01757,train,KGI,False,False,1.674,noŋan deptɨn ollaw,ноӈэндиптын,noŋendiptɨn
 eve_01758,train,KGI,False,False,0.941,deptɨn ollaw,диптэн олав,dipten olaw
 eve_01759,train,KGI,False,False,1.18,atikan toredden,та эти канторэддин,ta eti kantoreddin
-eve_01760,train,KGI,False,False,2.81,antoni eškedden noŋman i,антон эскэддэн ноӈман,anton eskedden noŋman
-eve_01761,train,KGI,False,False,2.281,antoni unirin kniga noŋandun i,ондон унерин книгаву,ondon un'erin knigawu
+eve_01760,train,KGI,False,False,2.952,antoni eškedden noŋman i,антон эскэддэн ноӈман,anton eskedden noŋman
+eve_01761,train,KGI,False,False,1.873,antoni unirin kniga j,тоест антон унерин книгову,tojest anton un'erin knigowu
 eve_01762,train,KGI,False,False,1.788,anton mendɨ kniga unirin,аантон мэнды унерин кни,aanton mendɨ un'erin kni
 eve_01763,train,KGI,False,False,2.363,anton unirin mendɨ kniga,антон унерин мэнду книга,anton un'erin mendu kniga
 eve_01764,train,KGI,False,False,2.062,anton unirin ollaw mendɨ,антон унирин книгамэнды,anton unirin knigamendɨ
@@ -1776,43 +1744,43 @@ eve_01773,train,KGI,False,False,2.501,ašal merur itte,асал мэрур ит�
 eve_01774,train,KGI,False,False,4.932,ašal idedde merur,ще со идодда мэрур,šče so idodda merur
 eve_01775,train,KGI,False,False,2.724,mačilɨ girkavačiddɨn,мачили гиркавачиддан,mačili girkawačiddan
 eve_01776,train,KGI,False,False,1.164,urekčendule,урэтчэлдулэ,uretčeldule
-eve_01777,train,KGI,False,False,4.945,ŋin'an tarak urekčeldule girkavatta mačilɨ tar,ни нян тарак уратчэлду лигиркаватан,ni n'an tarak uratčeldu ligirkawatan
+eve_01777,train,KGI,False,False,5.179,ŋin'an tarak urekčeldule girkavatta mačilɨ tar,ӈинян тарак уратчэлду лигиркаватам,ŋin'an tarak uratčeldu ligirkawatam
 eve_01778,train,KGI,False,False,7.836,ilenan taŋad'ak binni taŋan'ak leninskaja ulitsali,иленэн таӈадяк бинни таӈаняк ленинская улицэли бинни,il'enen taŋad'ak binni taŋan'ak l'eninskaja ulitseli binni
 eve_01779,train,KGI,False,False,5.092,noŋan tɨgɨčiddɨn stul'dule jak taburetkala,ноӈан тэгэчиддэн стольдэлэ як табуйиккала,noŋan tegečidden stol'dele jak tabujikkala
 eve_01780,train,KGI,False,False,2.409,taburetkadu tɨgɨttɨn,это буреткал ду эгэттэн,eto buretkal du egetten
 eve_01781,train,KGI,False,False,3.269,bi bakrɨwu orom bujla,би бакриву ором умбуйла,bi bakriwu orom umbujla
 eve_01782,train,KGI,False,False,1.426,bi bujdu biddɨwu,би буйду биддыгу,bi bujdu biddɨgu
 eve_01783,train,KGI,False,False,3.571,bi bakrɨwu orom bujla jak okrele,би бакриву ором буйла як окрэдэ,bi bakriwu orom bujla jak okrede
-eve_01784,train,KGI,False,False,4.07,bi bakrɨwu orom erekle bujla,би бакриву ором орэклэ буйла,bi bakriwu orom orekle bujla
+eve_01784,train,KGI,False,False,4.273,bi bakrɨwu orom erekle bujla,би бакриву ором эрэклэ буйла,bi bakriwu orom erekle bujla
 eve_01785,train,KGI,False,False,3.288,kuŋa uldɨ bebele biddɨn,куӈа ули бэбэлэ биддэн,kuŋa uli bebele bidden
 eve_01786,train,KGI,False,False,3.005,muran bɨriptɨn okrele,муран буриптын укрэлэ,muran buriptɨn ukrele
 eve_01787,train,KGI,False,False,4.11,awlandula išuriten n'učel,хавландула шуритэн нёчэни,hawlandula šuriten n'očeni
 eve_01788,train,KGI,False,False,3.702,min akmu tɨgɨčiddɨn stulle očid'ak la,мин акму тэгэчиддэн тстульдулэ,min akmu tegečidden tstul'dule
 eve_01789,train,KGI,False,False,4.049,taŋad'ak binni essola n'an anawgajdula,таӈадяк бинни эсола ян авӈайдула,taŋad'ak binni esola jan awŋajdula
-eve_01790,train,KGI,False,False,4.845,bi ŋinɨ emeniwu tul'dule,би ӈини эмэниву тулдэлин,bi ŋini emeniwu tuldelin
+eve_01790,train,KGI,False,False,5.092,bi ŋinɨ emeniwu tul'dule,биӈини эмэниву тулдэли,biŋini emeniwu tuldeli
 eve_01791,train,KGI,False,False,2.342,ŋinɨ emeniwu mašinalai,ӈини эмэниву машиналайи,ŋini emeniwu mašinalaji
-eve_01792,train,KGI,False,False,2.228,bu biddu bukčandula,бу бидду букчамдуган,bu biddu bukčamdugan
+eve_01792,train,KGI,False,False,2.451,bu biddu bukčandula,бу бидду букчандула,bu biddu bukčandula
 eve_01793,train,KGI,False,False,8.792,tobor dɨščin sundukle amilan g'akinun,тобар дысчэн сундуклэ амилын гякинун,tobar dɨsčen sundukle amilɨn gakinun
-eve_01794,train,KGI,False,False,4.263,unkan čakarurukla biddɨn,ункан чакарарукла биддэн,unkan čakararukla bidden
+eve_01794,train,KGI,False,False,4.497,unkan čakarurukla biddɨn,ункан чакарарукла биддэн,unkan čakararukla bidden
 eve_01795,train,KGI,False,False,3.142,muli olla tematten,мули олла тыематтал,muli olla tɨjemattal
 eve_01796,train,KGI,False,False,1.723,suple tak binni,супле так бинни,supl'e tak binni
 eve_01797,train,KGI,False,False,1.103,sup takrača,суптакрача,suptakrača
-eve_01798,train,KGI,False,False,3.471,bi dɨwɨnnitu bujla čakačiddiwu,би дэвэнӈиту буйла чакачиддыву,bi dewenŋitu bujla čakačiddɨwu
+eve_01798,train,KGI,False,False,3.613,bi dɨwɨnnitu bujla čakačiddiwu,би дэвэнӈиту буйла чакачиддыву,bi dewenŋitu bujla čakačiddɨwu
 eve_01799,train,KGI,False,False,2.302,noŋan čakačiddɨn dɨwɨnnitu,ноӈан чак чакачаддан дэвэнӈиту,noŋan čak čakačaddan dewenŋitu
 eve_01800,train,KGI,False,False,1.603,mo durɨddɨ dolla,му дурэддун тогла,mu dureddun togla
 eve_01801,train,KGI,False,False,2.785,ajawram ilattaj udond'iduk,а яврам илаттайи удандиддэкан,a jawram ilattaji udandiddekan
-eve_01802,train,KGI,False,False,5.607,tugenidu prazdnikud'ottu anŋamta anŋan,тугэниду празникуддётту анӈанта анӈан,tugenidu praznikudd'ottu anŋanta anŋan
-eve_01803,train,KGI,False,False,3.724,prazdnikla d'ibɨddɨwun ollaw,празникла дюбыддывун коллав,praznikla d'ubɨddɨwun kollaw
+eve_01802,train,KGI,False,False,5.833,tugenidu prazdnikud'ottu anŋamta anŋan,тугэниду празникуддётту анӈанта анӈан,tugenidu praznikudd'ottu anŋanta anŋan
+eve_01803,train,KGI,False,False,3.957,prazdnikla d'ibɨddɨwun ollaw,празникла дюбэддывун оллав,praznikla d'ubeddɨwun ollaw
 eve_01804,train,KGI,False,False,5.685,tipkirib čuptakačiddɨwu stenaduk n'an umen,тыпкэрэрбу чуптакачиддыусчинадук  ум,tɨpkererbu čuptakačiddɨusčinaduk um
-eve_01805,train,KGI,False,False,6.309,noŋan n'očew kinigale nedin,ноӈан нёчэв кинигэлэн нэдын,noŋan n'očew kinigelen nedɨn
+eve_01805,train,KGI,False,False,6.514,noŋan n'očew kinigale nedin,ноӈан нёчэв кинигэлэн нэдын,noŋan n'očew kinigelen nedɨn
 eve_01806,train,KGI,False,False,1.061,torendule,торэм дулэ,torem dule
 eve_01807,train,KGI,False,False,2.908,minteki ŋinal učurittɨn,минтэки ӈинал учуритэн,minteki ŋinal učuriten
 eve_01808,train,KGI,False,False,2.722,čukačar minteki dɨgčiddɨn,чукачар минтэки дыкчитэн,čukačar minteki dɨkčiten
 eve_01809,train,KGI,False,False,3.648,bujušemŋel kobalan otarandulu nuglitɨn,бую сэмӈэл кобалан оторандалунулиттэн,buju semŋel kobalan otorandalunulitten
-eve_01810,train,KGI,False,False,4.464,noŋan irin min komnatala n'an bi kak,ноӈан ирин минкумнэ тэлэву,noŋan irin minkumne telewu
-eve_01811,train,KGI,False,False,2.966,min komnatalawu irin biši tolle,мин комнатэл эву ирин биши толле,min komnatel ewu irin biši toll'e
+eve_01810,train,KGI,False,False,4.698,noŋan irin min tkiwu n'an bi kak,ноӈан ирин минкомнэ тэлэву,noŋan irin minkomne telewu
+eve_01811,train,KGI,False,False,3.171,min komnatalawu irin biši tolle,мин комнатэл эву ирин биши толле,min komnatel ewu irin biši toll'e
 eve_01812,train,KGI,False,False,1.806,noŋan irin dula,ноӈан ирин дюла,noŋan irin d'ula
-eve_01813,train,KGI,False,False,4.944,inin atki girkadnikan n'an irin magazindula,иниӈэтки киркадлика нян ирин магазиндулэ,iniŋetki kirkadlika n'an irin magazindule
+eve_01813,train,KGI,False,False,5.199,inin atki girkadnikan n'an irin magazindula,иниӈэтки киркадника нян ирин магазиндулэ,iniŋetki kirkadnika n'an irin magazindule
 eve_01814,train,KGI,False,False,4.79,inteki girkaddɨwu n'an dulaj iriwu d'iplew,интэки гиркандыву нян дёлайя ирив диплива,inteki girkandɨwu n'an d'olaja iriw dipliwa
 eve_01815,train,KGI,False,False,2.587,bi n'unčeddɨwu orontaki,би нёмчиддыв оронтаки,bi n'omčiddɨw orontaki
 eve_01816,train,KGI,False,False,5.229,noŋan dɨščin dɨgdi okešteki,ноӈан дысчин окно дылды укэскэтки,noŋan dɨsčin okno dɨldɨ ukesketki
@@ -1821,39 +1789,36 @@ eve_01818,train,KGI,False,False,3.25,erek otaran n'amgidatki,эрэкотора�
 eve_01819,train,KGI,False,False,1.942,tanmari dolan irin,танмари долан идит,tanmari dolan idit
 eve_01820,train,KGI,False,False,3.865,noŋan girkarɨn stenkakle,ноӈан гиркарин стенкэклэ,noŋan girkarin st'enkekle
 eve_01821,train,KGI,False,False,2.302,ŋinnin selokla,ӈыннин силокла,ŋɨnnin silokla
-eve_01822,train,KGI,False,False,2.745,girkadnikan'an zaborla,гиркадникан нян забордла,girkadnikan n'an zabordla
+eve_01822,train,KGI,False,False,2.951,girkadnikan'an zaborla,гиркадникан нян заборла,girkadnikan n'an zaborla
 eve_01823,train,KGI,False,False,2.065,noŋan tɨgɨčiddɨn stuldule,ноӈан тэгэчиддэн стулдулэ,noŋan tegečidden stuldule
 eve_01824,train,KGI,False,False,2.909,noŋartan tɨgɨčiddɨ tɨgɨnmejdule,ноӈартэн тэгэчидду тэгэнмэйдулэ,noŋarten tegečiddu tegenmejdule
 eve_01825,train,KGI,False,False,2.624,noŋan urekčelduk imnida,ноӈан урэкчэлдукэмнин,noŋan urekčeldukemnin
 eve_01826,train,KGI,False,False,3.031,noŋan werakčanduk imnida dutki,ноӈан биракчанду кэмнин дюткин,noŋan birakčandu kemnin d'utkin
-eve_01827,train,KGI,False,False,2.308,noŋan tenɨn uliduk,ноӈантэнин улидук,noŋantenin uliduk
+eve_01827,train,KGI,False,False,2.532,noŋan tenɨn uliduk,ноӈантэнин улидук,noŋantenin uliduk
 eve_01828,train,KGI,False,False,2.506,tɨgɨnmejdul'aš emeniwu knigaj,тыгэн мэйдуляс эмэниву кинигэи,tɨgen mejdul'as emeniwu kinigei
 eve_01829,train,KGI,False,False,3.265,erew jakitaw ele tewd'ip,эрев яки там эле тэвдиб,erew jaki tam el'e tewdib
 eve_01830,train,KGI,False,False,3.667,d'ulawur unid'ip gorod ančindula,дюгабур унидип гора танчиндуган,d'ugabur unidip gora tančindugan
-eve_01831,train,KGI,False,False,4.843,noŋan temečiddɨn namla,ноӈан темочаддан намла,noŋan t'emočaddan namla
+eve_01831,train,KGI,False,False,5.078,noŋan temečiddɨn namla,ноӈан темочаддан намла,noŋan t'emočaddan namla
 eve_01832,train,KGI,False,False,2.408,bi tiniw temečiddɨwu namla,битынив тэмачидды унамла,bitɨniw temačiddɨ unamla
-eve_01833,train,KGI,False,False,5.631,bi timina temečidd'im namla,би тымина тэмачиддам тэмачиддим на намдулар,bi tɨmina temačiddam temačiddim na namdular
 eve_01834,train,KGI,False,False,5.003,bi bišim kamčatkala anawgajdula,би  бишим камчаткала анамнайдула,bi bišim kamčatkala anamnajdula
-eve_01835,train,KGI,False,False,4.086,muran oratu dibɨdden awlandula,морон орату дибэддэн кавландула,moron oratu dibedden kawlandula
-eve_01836,train,KGI,False,False,3.645,awlandu muran biddɨn,авланду муран биддэн,awlandu muran bidden
-eve_01837,train,KGI,False,False,2.844,toŋerle momi,тоӈэрлэ моми,toŋerle momi
-eve_01838,train,KGI,False,False,1.137,neli jakə muriš,мучина сново пришел,mučina snowo prišel
+eve_01835,train,KGI,False,False,4.086,muran oratu dibɨdden awlandula,морон орату дибэддэн авландула,moron oratu dibedden awlandula
+eve_01836,train,KGI,False,False,3.877,awlandu muran biddɨn,авланду муран биддэн,awlandu muran bidden
+eve_01837,train,KGI,False,False,3.075,toŋerle momi,тоӈэрлэ моми,toŋerle momi
 eve_01839,train,KGI,False,False,4.271,ekən awaddən unad'i okatla,экен аладдан унади окатла,eken aladdan unadi okatla
-eve_01840,train,KGI,False,False,4.304,akədmər geletəddən unad'i a noŋman,акадмур голэтэддэн унади а ноӈман,akadmur goletedden unadi a noŋman
+eve_01840,train,KGI,False,False,2.414,ekədmər awaddən okatla,экэдмэр аваддан окатла,ekedmer awaddan okatla
 eve_01841,train,KGI,False,False,5.266,kuščimŋə beɣdettin ormi orom,кусчимӈэ бэгдэткин орни ор ором,kusčimŋe begdetkin orni or orom
-eve_01842,train,KGI,False,False,4.544,eniŋə erineddin kuŋani noŋman,иниӈэ эрин иддын куӈаӈи ноӈман,iniŋe erin iddɨn kuŋaŋi noŋman
+eve_01842,train,KGI,False,False,4.778,eniŋə erineddin kuŋani noŋman,иниӈэ эриниддын куӈаӈи ноӈман,iniŋe eriniddɨn kuŋaŋi noŋman
 eve_01843,train,KGI,False,False,0.761,bumšən,бумшин,bumšin
 eve_01844,train,KGI,False,False,6.929,əlikkə očiddən iwike noŋan mərgettən,элэккэ очиддэн ивикэ ноӈан ргээн,elekke očidden iwike noŋan rgeen
 eve_01845,train,KGI,False,False,6.473,al'ek bəririn murəm əlikkə bakčawan,алек быририн мурам элэккэ бакчаван,al'ek bɨririn muram elekke bakčawan
 eve_01846,train,KGI,False,False,2.504,ivan bəleddən asatkandu,иван былиддын асатканду,iwan bɨliddɨn asatkandu
 eve_01847,train,KGI,False,False,5.272,bi aram asatkam ŋikkə bəleddin ivandu,би арам асадкан ӈиккэ бэлэддын иванду,bi aram asadkan ŋikke beleddɨn iwandu
 eve_01848,train,KGI,False,False,2.387,uličan əpkenin munnukam,уличан эпкэнин муннукан,uličan epkenin munnukan
-eve_01849,train,KGI,False,False,6.226,an'a bakrin munnukaw taraw munnukaw uličan marin,аня бакрин муннукан тарав муннукан уличан мари,an'a bakrin munnukan taraw munnukan uličan mari
+eve_01849,train,KGI,False,False,6.226,an'a bakrin munnukaw taraw munnukaw uličan marin,аня пакрин муннукан тарав муннукан уличан мари,an'a pakrin munnukan taraw munnukan uličan mari
 eve_01850,train,KGI,False,False,5.925,bi torəmačiddəm asatkanun noŋən tik,би торэмэчиддум асатканна ноӈан,bi toremečiddum asatkanna noŋan
 eve_01851,train,KGI,False,False,2.784,noŋərtən timina gorodtəki urd'ir,ноӈэртэн тыминэ гороттаки урдир,noŋerten tɨmine gorottaki urdir
 eve_01852,train,KGI,False,False,3.563,etiken ŋinmi bauddin,итыкэн ӈинми бавуддын,itɨken ŋinmi bawuddɨn
-eve_01853,train,KGI,False,False,8.024,bi ŋinu geleddiwu noŋman etikekeje bauddin,ли гэлед гэлэддыв нуӈман этыкэн тарак этыкэкэеауддын,li gel'ed geleddɨw nuŋman etɨken tarak etɨkekejeauddɨn
-eve_01854,train,KGI,False,False,4.571,bi mərgeččiddəm erek ŋin d'ulin əmd'in,гимэргэчиддэм эрэк ӈин дюлин эмдын,gimergečiddem erek ŋin d'ulin emdɨn
+eve_01854,train,KGI,False,False,4.794,bi mərgeččiddəm erek ŋin d'ulin əmd'in,бимэргэчиддэм эрэк ӈин дюлин эмдын,bimergečiddem erek ŋin d'ulin emdɨn
 eve_01855,train,KGI,False,False,1.766,dabdukand'in čelewən,дэбдукандин челэвэн,debdukandin čelewen
 eve_01856,train,KGI,False,False,2.001,oror nawtatɨtɨn,урур нявтаты тар,urur n'awtatɨ tar
 eve_01857,train,KGI,False,False,2.325,əkən mergetten unidaji oram,экэн мэргэттун унидэйи ором,eken mergettun unideji orom
@@ -1866,7 +1831,7 @@ eve_01863,train,KGI,False,False,3.891,p'itre tətəddəkən mačilɨ toreddin,п
 eve_01864,train,KGI,False,False,1.906,bi əmnid'i intəki gund'im,би эмнэди интэки гундим,bi emnedi inteki gundim
 eve_01865,train,KGI,False,False,2.308,əmmi bi intəki gund'im,эмми биинтэкито гундим,emmi biintekito gundim
 eve_01866,train,KGI,False,False,3.209,kuŋal əmnid'ur toremačid'illiten,куӈал эмни дёр да торэмэчи диллитэн,kuŋal emni d'or da toremeči dilliten
-eve_01867,train,KGI,False,False,6.533,kuŋa təttəkən eqən gunin n'oden,куӈат эттэкэн экэнни гонин нёдэн,kuŋat etteken ekenni gonin n'oden
+eve_01867,train,KGI,False,False,6.756,kuŋa təttəkən eqən gunin n'oden,куӈат эттэкэн экэнни гонин нёдэн,kuŋat etteken ekenni gonin n'oden
 eve_01868,train,KGI,False,False,2.308,təttəd'i n'onni tuleške,тыттыди нёӈэнни толешки,tɨttɨdi n'oŋenni tol'eški
 eve_01869,train,KGI,False,False,2.568,p'itre əmnəken bi indu on'ad'im,петра эмнэкан би инду онядим,petra emnekan bi indu on'adim
 eve_01870,train,KGI,False,False,1.485,d'alrukan d'əptiwu,дял уракан дыптыву,d'al urakan dɨptɨwu
@@ -1879,19 +1844,18 @@ eve_01876,train,KGI,False,False,2.102,d'əbədəddid'u urrin okattəki,дебэ�
 eve_01877,train,KGI,False,False,2.723,edleji d'əptə urrin okattəki,этлэйдэ диптэ уррин окаттаки,etlejde dipte urrin okattaki
 eve_01878,train,KGI,False,False,1.124,edlen d'əptə,эдлэн диптэ,edlen dipte
 eve_01879,train,KGI,False,False,4.862,edleji d'əptə čelewe urrin okattəki,учэлэвэн нидаев сего уррин укаттаки,učelewen nidajew sego urrin ukattaki
-eve_01880,train,KGI,False,False,4.625,kuŋa on'addid'i urrin okattəki,куӈа оняддыд онян оняддыди мурринокатаки,kuŋa on'addɨd on'an on'addɨdi murrinokataki
 eve_01881,train,KGI,False,False,0.88,on'amnin,онямнин,on'amnin
 eve_01882,train,KGI,False,False,2.342,eleke mergetten mergeč,элэки мэргэттан мэргэч,eleki mergettan mergeč
-eve_01883,train,KGI,False,False,4.652,elekə gunin men mergeči unduk,элеккэ гонин мен мэргэчи ундук,el'ekke gonin men mergeči unduk
+eve_01883,train,KGI,False,False,5.795,elekə gunin men mergeči unduk,элеккэ гонин мэн мэргэчи ундук,el'ekke gonin men mergeči unduk
 eve_01884,train,KGI,False,False,5.45,anton mergettən kojetteji kinow,антон мэргэттан куеттайи кинол,anton mergettan kujettaji kinol
 eve_01885,train,KGI,False,False,5.147,kuŋa turkučiddin maŋa uličam,куӈатуркучиддын маӈа уличам,kuŋaturkučiddɨn maŋa uličam
-eve_01886,train,KGI,False,False,5.852,kuŋal turkuttə maŋa d'il'gəmkew,куӈал туркуттэ маӈа дылгэнкэв,kuŋal turkutte maŋa dɨlgenkew
+eve_01886,train,KGI,False,False,6.075,kuŋal turkuttə maŋa d'il'gəmkew,куӈал туркуттэ маӈа дылгэнкэв,kuŋal turkutte maŋa dɨlgenkew
 eve_01887,train,KGI,False,False,2.655,egd'em oltɨddən olləw,эгде олтаддан олло,egd'e oltaddan ollo
 eve_01888,train,KGI,False,False,2.083,egd'em olləw oltɨddən,эрдим олн олтарин,erdim oln oltarin
 eve_01889,train,KGI,False,False,1.325,egd'em oltɨddən,эбдем олтарин,ebd'em oltarin
 eve_01890,train,KGI,False,False,4.204,oltɨddu anton epkənčawan,олтаду антоан эпкэнчэбар,oltadu antoan epkenčebar
 eve_01891,train,KGI,False,False,2.385,unŋəddɨn unŋəšəndd'ɨn,унӈэддэн унӈэсэддин,unŋedden unŋeseddin
-eve_01892,train,KGI,False,False,2.614,bu alačiddiwun oddan,алачаддывун оддам,alačaddɨwun oddam
+eve_01892,train,KGI,False,False,1.231,unŋəddej,унӈэтдэи,unŋetdei
 eve_01893,train,KGI,False,False,3.244,noŋərtan tuɣešeddə ilam anŋanu,ноӈартан тугушиддэн илам анӈану,noŋartan tugušidden ilam anŋanu
 eve_01894,train,KGI,False,False,1.725,ilakan tuɣešedditən,иллакан тувашэддытан,illakan tuwašeddɨtan
 eve_01895,train,KGI,False,False,1.484,jašalən butennin,яшилун бутэнни,jašilun butenni
@@ -1909,11 +1873,11 @@ eve_01906,train,KGI,False,False,2.224,an'a okaməlbu čakatnarin,р вуннит
 eve_01907,train,KGI,False,False,4.563,dəwənŋitu čaknarin n'an dalləč čaričən umekič,дэвэнэӈиту чакнарин нян даллад чаритчин умэкичин,deweneŋitu čaknarin n'an dallad čaritčin umekičin
 eve_01908,train,KGI,False,False,3.485,noŋən d'urbu kučukəw ollakakar diptiw,оӈэн дёрбу кучэкэм оллакакарба диптын,oŋen d'orbu kučekem ollakakarba diptɨn
 eve_01909,train,KGI,False,False,2.031,bi kedelettem lenagli,би кэдулэттэмленэзли,bi keduletteml'enezli
-eve_01910,train,KGI,False,False,6.385,tital čelad'ur awail bišiten jurtaw,титэр чэлэдюр аваил бишитэн,titer čeled'ur awail bišiten
+eve_01910,train,KGI,False,False,4.952,tital čelad'ur awail bišiten jurtaw,тытэ чэлэдюр аваил бисэтэн,tɨte čeled'ur awail biseten
 eve_01911,train,KGI,False,False,1.242,turki orin,турки орин,turki orin
 eve_01912,train,KGI,False,False,0.983,takrariš,такрарис,takraris
 eve_01913,train,KGI,False,False,2.121,čakardariš kilebu,чакардарир килебу,čakardarir kil'ebu
-eve_01914,train,KGI,False,False,6.113,ekmu ɵlerin nimu dallɨwu,экму олэрин чюпу умэкиддэлла,ekmu olerin čupu umekiddella
+eve_01914,train,KGI,False,False,7.376,ekmu ɵlerin nimu dallɨwu,экму олэрин супу умэкиддэллан,ekmu olerin supu umekiddellan
 eve_01915,train,KGI,False,False,0.722,ɵmekič,омэкичэ,omekiče
 eve_01916,train,KGI,False,False,2.061,kamgiddiwu eweču,кам гиддыву эвичу,kam giddɨwu ewiču
 eve_01917,train,KGI,False,False,1.766,eweču ejdu kamgiriwu,э вичу эйду камгириву,e wiču ejdu kamgiriwu
@@ -1931,17 +1895,17 @@ eve_01928,train,KGI,False,False,2.405,tanja gunin noŋan upkuttin upkučekle,у�
 eve_01929,train,KGI,False,False,3.661,tanja gunin noŋan upkuttin upkučekle,упкучэклэу или гиркаваттан упкучэктэки,upkučekleu ili girkawattan upkučekteki
 eve_01930,train,KGI,False,False,1.403,kuŋa ban upkuttan,ну наконецтана,nu nakon'etstana
 eve_01931,train,KGI,False,False,1.082,d'oldamatte,адёлдаматта,ad'oldamatta
-eve_01932,train,KGI,False,False,6.462,anton bakrin nodu d'olu n'an kuligan emnin,антон бакрин ноду дёлу нян кулигэн эмнин,anton bakrin nodu d'olu n'an kuligen emnin
-eve_01933,train,KGI,False,False,4.929,kuŋal d'oldariten anton bakčawan d'olu,куӈал дёлдаритэн антон бакчаван дёлу,kuŋal d'oldariten anton bakčawan d'olu
+eve_01932,train,KGI,False,False,6.699,anton bakrin nodu d'olu n'an kuligan emnin,антон бакрин ноду дёлу нян кулигэн эмнин,anton bakrin nodu d'olu n'an kuligen emnin
+eve_01933,train,KGI,False,False,0.91,nodu,ноду,nodu
 eve_01934,train,KGI,False,False,3.567,p'itra atikalbədajə nɨkrən,петра атыкалба атыкалбадайин нэкрэн,petra atɨkalba atɨkalbadajin nekren
-eve_01935,train,KGI,False,False,1.645,bi ulgimidej nəkrəm,би ульгими дэй нэкрэм,bi ul'gimi dej nekrem
+eve_01935,train,KGI,False,False,1.873,bi ulgimidej nəkrəm,би ульгими дэй нэкрэм,bi ul'gimi dej nekrem
 eve_01936,train,KGI,False,False,2.603,adɨlan časla emd'iš,адаан часла эмдыс,adaan časla emdɨs
 eve_01937,train,KGI,False,False,1.723,asatkan nod,касаткан мот,kasatkan mot
 eve_01938,train,KGI,False,False,6.871,noŋən tarak nod asatkanəč atikalbarin,ноӈан тарак нот асаткануч атыкалбарин,noŋan tarak not asatkanuč atɨkalbarin
 eve_01939,train,KGI,False,False,3.003,mačalɨ unaddin atikalbarin,мачили унаддын отыкалбарин,mačili unaddɨn otɨkalbarin
 eve_01940,train,KGI,False,False,4.405,noŋən mərgɨč asatkanəč atikalbarin,ноӈан омэргэч асаткан ноч атыкалбарин,noŋan omergeč asatkan noč atɨkalbarin
 eve_01941,train,KGI,False,False,3.608,noŋən mərgɨč asatkand'in atikalbarin,ноӈан мургэч асаткан дин атыкалбарин,noŋan murgeč asatkan din atɨkalbarin
-eve_01942,train,KGI,False,False,6.106,noŋən ač orla tital biddin tər'jekan ač,ноӈан ач орла тытэл биддын тырекэн,noŋan ač orla tɨtel biddɨn tɨreken
+eve_01942,train,KGI,False,False,6.332,noŋən ač orla tital biddin tər'jekan ač,ноӈан ач орла тытэл биддын тырекэн,noŋan ač orla tɨtel biddɨn tɨreken
 eve_01943,train,KGI,False,False,0.981,orolbarin,орол бэрин дэ,orol berin de
 eve_01944,train,KGI,False,False,6.146,mačalɨ ariŋqa kojetli n'obatɨ orolnɨ biš,мачэли арянка коетли нёботы хоролны биш,mačeli aranka kojetli n'obotɨ horolnɨ biš
 eve_01945,train,KGI,False,False,3.342,un'ərin n'obatɨlbə orolbə,унэрин нёбаталбу коралбу,unerin n'obatalbu koralbu
@@ -1950,17 +1914,15 @@ eve_01947,train,KGI,False,False,2.946,n'obatɨləč orolbərin,нёбаталл�
 eve_01948,train,KGI,False,False,5.487,n'obatɨləč oronəč orolbərin,нёботтулуч оранач оролбарин,n'obottuluč oranač orolbarin
 eve_01949,train,KGI,False,False,1.163,korowalberin,коробалбарин,korobalbarin
 eve_01950,train,KGI,False,False,2.227,umen korowaŋgaje u'nirin,умэм коравангай уӈирин,umem korawangaj uŋirin
-eve_01951,train,KGI,False,False,3.485,ilam korowalgai un'irin,илэм коровал гэй коровал гэй унирин,ilem korowal gej korowal gej unirin
-eve_01952,train,KGI,False,False,4.162,tawərda noŋən korowalberin tabəč adi,таворда ноӈон коровалбарин скаромист,taworda noŋon korowalbarin skaromist
+eve_01952,train,KGI,False,False,4.417,tawərda noŋən korowalberin tabəč adi,таворда ноӈон коровалбэрин скаромиста,taworda noŋon korowalberin skaromista
 eve_01953,train,KGI,False,False,1.764,irgad minu mudešnin,иргот мину мудэшнин,irgot minu mudešnin
 eve_01954,train,KGI,False,False,12.565,anton olegnun epkeniten olləw anton amnak epkenin,антон алекнун эпкэнитэн оллолбо,anton al'eknun epkeniten ollolbo
-eve_01955,train,KGI,False,False,4.133,men egdemi ollan amnak epkenin,эгдеми оллоӈи амнак эпкэнин,egd'emi olloŋi amnak epkenin
-eve_01956,train,KGI,False,False,2.04,ulle dallamšən dulašən,уллид даламшин дюлашан,ullid dalamšin d'ulašan
+eve_01956,train,KGI,False,False,2.293,ulle dallamšən dulašən,уллид даламшин дюлашан,ullid dalamšin d'ulašan
 eve_01957,train,KGI,False,False,1.945,durulikaniwu toɣu,дурулэкэниву тогу,durulekeniwu togu
 eve_01958,train,KGI,False,False,2.443,egd'em toɣu durulikaniwu,эгдем тогу дуруликан иву,egd'em togu durulikan iwu
 eve_01959,train,KGI,False,False,0.922,utəlbərin,утэл бэрин,utel berin
 eve_01960,train,KGI,False,False,2.022,erew utəkaje gadin,эрев уткэй гадын,erew utkej gadɨn
-eve_01961,train,KGI,False,False,1.845,atikani kuŋəŋəlbarin,отыканни куӈаӈилбэрин,otɨkanni kuŋaŋilberin
+eve_01961,train,KGI,False,False,1.845,atikani kuŋəŋəlbarin,отыканни куӈаӈалбэрин,otɨkanni kuŋaŋalberin
 eve_01962,train,KGI,False,False,0.983,noŋən ɵše,ноӈан ошэ,noŋan oše
 eve_01963,train,KGI,False,False,1.925,noŋən atikaŋnin tarəč,ноӈан атыкаӈнин тарич,noŋan atɨkaŋnin tarič
 eve_01964,train,KGI,False,False,4.771,atikaŋnin t'ilkinəč atikand'i,атыкаӈнин чилкиныч атыкаӈди,atɨkaŋnin čilkinɨč atɨkaŋdi
@@ -1976,28 +1938,27 @@ eve_01973,train,KGI,False,False,1.541,čandrəč akantəm,чандрач ака�
 eve_01974,train,KGI,False,False,1.121,kedemettem,кэдэмэттэм,kedemettem
 eve_01975,train,KGI,False,False,0.941,dəbədd'im,дибэддим,dibeddim
 eve_01976,train,KGI,False,False,1.441,noŋərtən jaŋəttən,ноӈартан яӈатта,noŋartan jaŋatta
-eve_01977,train,KGI,False,False,2.221,noŋan tik išurin egden odin,ноӈантык ишуринэкде нодын,noŋantɨk išurinekd'e nodɨn
+eve_01977,train,KGI,False,False,2.434,noŋan tik išurin egden odin,ноӈантык ишуринэкде нодин,noŋantɨk išurinekd'e nodin
 eve_01978,train,KGI,False,False,5.069,bi omŋariwu in ajawriwuš,би омӈариву и яврву,bi omŋariwu i jawrwu
 eve_01979,train,KGI,False,False,1.541,bi omŋariwu u,би омӈаривуу,bi omŋariwuu
 eve_01980,train,KGI,False,False,2.362,noŋartan ulariten ulləw,ноӈартан улэритэн уллу,noŋartan uleriten ullu
 eve_01981,train,KGI,False,False,3.824,ulle oiptən ŋollan uleŋešen,улле уяптан ӈоллан улэӈэшэн,ull'e ujaptan ŋollan uleŋešen
 eve_01982,train,KGI,False,False,3.845,upkučimŋe gunnin taŋdakun erew knigaw,упкучимӈа гонин таӈдакун эрэв кинигэв,upkučimŋa gonin taŋdakun erew kinigew
-eve_01983,train,KGI,False,False,2.065,bi ŋellem iŋeməldəkəšən,биӈэллэм иӈэм улдыкэчэна,biŋellem iŋem uldɨkečena
+eve_01983,train,KGI,False,False,2.311,bi ŋellem iŋeməldəkəšən,биӈэллэм иӈэмулдыкэчэна,biŋellem iŋemuldɨkečena
 eve_01984,train,KGI,False,False,2.486,bi ŋellem u iŋeməlǯiš,ӈэллэм у иӈэм улдикэшэн,ŋellem u iŋem uldikešen
-eve_01985,train,KGI,False,False,1.53,bi ŋellem u,биӈэллэм,biŋellem
+eve_01985,train,KGI,False,False,5.656,bi ŋellem kawaldəkəšən min iwikəwu,биӈэллэм кавалдыкашон мин ивикэву,biŋellem kawaldɨkašon min iwikewu
 eve_01986,train,KGI,False,False,7.799,bi gunniwu tumujom ukəl təlɣeriwu,би  гониву ор тумуём укал тылгэриву,bi goniwu or tumujom ukal tɨlgeriwu
 eve_01987,train,KGI,False,False,7.653,bi gunniwu menken təlɣeǯim taraw tumujom,бигунив мэнкэ тылгадим тарав,biguniw menke tɨlgadim taraw
 eve_01988,train,KGI,False,False,4.165,eniŋe noŋartakitən gunnin tewladaten,иниӈан ноӈартакитэн гунин тэвлэдэтэн,iniŋan noŋartakiten gunin tewledeten
 eve_01989,train,KGI,False,False,3.965,eniŋe gunnin tewladawur,элэ иӈэн гунин тывлэ давур,ele iŋen gunin tɨwle dawur
 eve_01990,train,KGI,False,False,2.184,amaŋa olečiddən ukledai,амаӈа олэкчиддэн уклэддэй,amaŋa olekčidden ukleddej
-eve_01991,train,KGI,False,False,4.105,bi mergettəm olləw emučawuten,би мэргэттэм олла омучэвутэн,bi mergettem olla omučewuten
+eve_01991,train,KGI,False,False,4.071,bi mergettəm olləw emučawuten,би мэргэттэм олло омучэвутэн,bi mergettem ollo omučewuten
 eve_01992,train,KGI,False,False,3.689,i olekčeriš beɣdetčai kunaw,иволэкчэрис бэгдэт чэйи куӈав,iwolekčeris begdet čeji kuŋaw
 eve_01993,train,KGI,False,False,3.345,omŋarišen kuŋaw beɣdettawur,умӈэричэн куӈав бэгдэттэвур,umŋeričen kuŋaw begdettewur
 eve_01994,train,KGI,False,False,3.644,i olekčeriš beɣdettai kunaw,и олэкчэрир бэгдэттэй куӈал,i olekčerir begdettej kuŋal
-eve_01995,train,KGI,False,False,6.779,u olekčerišen beɣdettawur kuŋaw,у олэкчиришэн бэгдэттэгир бэгдэттэвур куӈа,u olekčirišen begdettegir begdettewur kuŋa
 eve_01996,train,KGI,False,False,5.045,bi arəm noŋartan oriten ǯuɣawər,би арам ноӈартан оритан дюгавар,bi aram noŋartan oritan d'ugawar
 eve_01997,train,KGI,False,False,6.826,bi arəm noŋartan očiddawər,би арам ноӈартан очидавур,bi aram noŋartan očidawur
-eve_01998,train,KGI,False,False,6.205,n'ari gaščirin ɵrdai umettu,гасчирин гасчирин ордайи,gasčirin gasčirin ordaji
+eve_01998,train,KGI,False,False,7.041,n'ari gaščirin ɵrdai umettu,гасчирин  гасчирин ордайи,gasčirin gasčirin ordaji
 eve_01999,train,KGI,False,False,4.303,gaščirin umettu bejčinadawur,гасчирин умутту пропэчинэдэвур,gasčirin umuttu propečinedewur
 eve_02000,train,KGI,False,False,2.625,bi emniwu amnak ǯibešəndaje,эмниву эмниву амнак дибэсэндаи,emniwu emniwu amnak dibesendai
 eve_02001,train,KGI,False,False,1.761,ok urǯinni ǯebnadai,окурдынни дебнэдэйи,okurdɨnni d'ebnedeji
@@ -2011,20 +1972,19 @@ eve_02008,train,KGI,False,False,3.806,emnin ittin n'an dabdukannin,аэмнин 
 eve_02009,train,KGI,False,False,1.522,tarawda ittiš,тарав да иттыш,taraw da ittɨš
 eve_02010,train,KGI,False,False,4.437,emniǯida n'an iwikawu kawalliš,эмниди дэ нян  ивикэву кавагллис,emnidi de n'an iwikewu kawagllis
 eve_02011,train,KGI,False,False,7.008,emniǯida kawallišda min iwikawuda,эмнидида кабыллисда мин ивикаву да,emnidida kabɨllisda min iwikawu da
-eve_02012,train,KGI,False,False,6.033,emniǯida poluda ejdu kirdeririš,эмниди дэ полу да эйду,emnidi de polu da ejdu
-eve_02013,train,KGI,False,False,3.748,ekedmer gunnin kuŋa itii,экэдмэр гунин куӈа ит,ekedmer gunin kuŋa it
+eve_02012,train,KGI,False,False,5.935,emniǯida poluda ejdu kirdeririš,эмниди дэ полу да эйду,emnidi de polu da ejdu
+eve_02013,train,KGI,False,False,4.693,ekedmer gunnin kuŋa itii awdan,экэдмэр гунин куӈа итыи авдан,ekedmer gunin kuŋa itɨi awdan
 eve_02014,train,KGI,False,False,1.965,ečiš omŋar awdai itii,эчиш омӈар авдайи итыи,ečiš omŋar awdaji itɨi
 eve_02015,train,KGI,False,False,2.522,bi ešem arə timina udan biǯin,би сумарэттэминэ удун бидин,bi sumarettemine udun bidin
 eve_02016,train,KGI,False,False,3.095,bi etem undu gun biǯin timina udan,би этэм унду гун бидинтыминэ удан,bi etem undu gun bidintɨmine udan
-eve_02017,train,KGI,False,False,4.987,bi etem undu gun biǯingu timina udan,гу тымина удан,gu tɨmina udan
+eve_02017,train,KGI,False,False,6.313,bi etem undu gun biǯingu timina udan,очто если бидингу бидингу тымина удын,očto jesli bidingu bidingu tɨmina udɨn
 eve_02018,train,KGI,False,False,3.857,umənil'uk ǯurǯul'uk ilanul'uk dəɣanəl'uk,омэнэлюк дюрдюлук иланолуклюк,omenel'uk d'urd'uluk ilanolukl'uk
-eve_02019,train,KGI,False,False,5.751,bi urečilte epkanniwu orom,би урэччилтэ эпкэниву ором,bi ureččilte epkeniwu orom
+eve_02019,train,KGI,False,False,5.994,bi urečilte epkanniwu orom,би урэчилтэ эпкэниву ором,bi urečilte epkeniwu orom
 eve_02020,train,KGI,False,False,2.538,bi innun təɣəčiddaku,бииннун тэгэч тэгэчитдэку,biinnun tegeč tegečitdeku
 eve_02021,train,KGI,False,False,2.46,minnun təɣəčidǯinni,миннун тэг тэгэчиддинни,minnun teg tegečiddinni
 eve_02022,train,KGI,False,False,7.171,tr'et'ijlen ijul'le bu arčildamatčiru,третилэн июллэ бу ачарчилдэ матчау,tretilen ijulle bu ačarčilde matčau
 eve_02023,train,KGI,False,False,5.229,bu mergettiwun arčildamattawər,бу мэргэттывун моргэтт арчилда маттавур,bu mergettɨwun morgett arčilda mattawur
 eve_02024,train,KGI,False,False,2.837,bi omŋariwu unidai kilebu,би омӈариву унидэйи килету,bi omŋariwu unideji kil'etu
-eve_02025,train,KGI,False,False,5.783,bi omŋariwu uničai kilebu,би отта унидэи уничэи а,bi otta unidei uničei a
 eve_02026,train,KGI,False,False,3.848,omŋariwu uničai kilebəŋi magazindule,хумӈари уӈничэйи икилэбэӈи мэгэдиндулэ,humŋari uŋničeji ikilebeŋi megedindule
 eve_02027,train,KGI,False,False,4.638,bi nəkrəm badušəndai uməttu,би никрим будасиндая умуту,bi nikrim budasindaja umutu
 eve_02028,train,KGI,False,False,4.406,bu baduriwun uməttu badumattiwun,бубадуривун умудду бадуматтывун,bubaduriwun umuddu badumattɨwun
@@ -2033,34 +1993,32 @@ eve_02030,train,KGI,False,False,1.605,ŋiɣli badumattiš,нигли водум�
 eve_02031,train,KGI,False,False,5.658,bi gunniwu badušəndaje uməttu murənəč,бигуниву бадушандаи умутту муроноч,biguniwu badušandai umuttu muronoč
 eve_02032,train,KGI,False,False,4.185,mergettem badušəndaje uməttu,мэргэтым бадушиндая умэту,mergetɨm badušindaja umetu
 eve_02033,train,KGI,False,False,4.224,bi olekčiriwu badušəndaje uməttu,биолетчере уженда,biol'etčere uženda
-eve_02034,train,KGI,False,False,5.08,bi arəm badušəndaje uməttu,би арам бадушиндая умэту,bi aram badušindaja umetu
+eve_02034,train,KGI,False,False,5.337,bi arəm badušəndaje uməttu,би арам бадушиндая умэту,bi aram badušindaja umetu
 eve_02035,train,KGI,False,False,3.186,bi ŋellem badušəndaje uməttu,би ӈэлэм бадашинда умату,bi ŋelem badašinda umatu
 eve_02036,train,KGI,False,False,3.437,bi bariwu badušəndaje uməttu,би бариву бадушинда умату,bi bariwu badušinda umatu
 eve_02037,train,KGI,False,False,5.398,bi turkuriwu badušŋa uməttu,битур курив бадушӈа умутту,bitur kuriw badušŋa umuttu
-eve_02038,train,KGI,False,False,4.029,bi omŋariwu badušəndaje uməttu,би ом эриву бадышиндай кундун,bi om eriwu badɨšindaj kundun
+eve_02038,train,KGI,False,False,4.273,bi omŋariwu badušəndaje unnun,би ом эриву бадушинда кундун,bi om eriwu badušinda kundun
 eve_02039,train,KGI,False,False,3.245,bi mudakriwu badušəndaje uməttu,би мудакриву бадушиндая умэту,bi mudakriwu badušindaja umetu
-eve_02040,train,KGI,False,False,2.624,bi tekišem baduwatte uməttu,битэкэшэм бадуватта умутту,bitekešem baduwatta umuttu
+eve_02040,train,KGI,False,False,2.624,bi tekišem baduwatte uməttu,битэк эшэм бадуватта умутту,bitek ešem baduwatta umuttu
 eve_02041,train,KGI,False,False,4.222,bi ittiwu badumattiwur uməttu,тывур бадуват тывурумутту,tɨwur baduwat tɨwurumuttu
-eve_02042,train,KGI,False,False,5.163,indule bišni kubek minŋi binni,аручин например там кубэк мн н,aručin naprimer tam kubek mn n
 eve_02043,train,KGI,False,False,2.043,mindule binni,ӈиндулэ бинни,ŋindule binni
 eve_02044,train,KGI,False,False,1.903,adida elekəl binni,адыда элэкэл бинни,adɨda elekel binni
 eve_02045,train,KGI,False,False,3.684,mindule bišni adida elekelbu,миндулэ бинни бисни адыда элэкэлбу,mindule binni bisni adɨda elekelbu
-eve_02046,train,KGI,False,False,2.483,mindule elekel bišni,ниндуле элэкэл бишни,nindul'e elekel bišni
+eve_02046,train,KGI,False,False,2.715,mindule elekel bišni,ӈиндуле элэкэл бишни,ŋindul'e elekel bišni
 eve_02047,train,KGI,False,False,1.745,inŋi elekelši binni,инӈи элэкэлшэ бинни,inŋi elekelše binni
 eve_02048,train,KGI,False,False,2.555,inŋi elekəš binni,инӈи элэкэс бимни,inŋi elekes bimni
-eve_02049,train,KGI,False,False,2.836,inŋin'an elekəš binni,инӈинян элэкэс бинни,inŋin'an elekes binni
-eve_02050,train,KGI,False,False,2.461,oja untelbu bišin,оя унталбуву бишин,oja untalbuwu bišin
+eve_02049,train,KGI,False,False,2.813,inŋin'an elekəš binni,инӈинян элэкэс бинни,inŋin'an elekes binni
+eve_02050,train,KGI,False,False,2.434,oja untelbu bišin,оя унталбуву бишин,oja untalbuwu bišin
 eve_02051,train,KGI,False,False,4.255,bi išuǯim n'an oja minŋi biǯin,би ишудимнян ояминӈи бидин,bi išudimn'an ojaminŋi bidin
-eve_02052,train,KGI,False,False,0.984,biǯimči,ыли бидимчи,ɨli bidimči
 eve_02053,train,KGI,False,False,7.086,bi ajawrem entekeje minŋi oja bidetən kuŋal,би аяврым энтэкэя оя минӈи оя бидэтэн куӈал,bi ajawrɨm entekeja oja minŋi oja bideten kuŋal
-eve_02054,train,KGI,False,False,1.504,in ŋinəš binni,ин ӈиныж бинни,in ŋinɨž binni
+eve_02054,train,KGI,False,False,1.504,in ŋinəš binni,ин ӈиныш бинни,in ŋinɨš binni
 eve_02055,train,KGI,False,False,2.444,inŋi ŋin binni,инӈи ӈин би бинни,inŋi ŋin bi binni
 eve_02056,train,KGI,False,False,1.424,ačča min ŋinu,ачча мин ӈину,ačča min ŋinu
-eve_02057,train,KGI,False,False,2.267,minŋi oja ŋinu,минӈи оя ӈину,minŋi oja ŋinu
-eve_02058,train,KGI,False,False,3.324,inŋi binni ŋinəl,инӈи бинни ӈинал,inŋi binni ŋinal
+eve_02057,train,KGI,False,False,2.511,minŋi oja ŋinu,минӈи оя ӈину,minŋi oja ŋinu
+eve_02058,train,KGI,False,False,3.336,inŋi binni ŋinəl,инӈи бинни ӈинал,inŋi binni ŋinal
 eve_02059,train,KGI,False,False,3.497,iŋe oja ŋinəlbu biš,иӈэм оэӈиналбу бис,iŋem oeŋinalbu bis
 eve_02060,train,KGI,False,False,3.765,iluǯinni ew banə čaš nogdak,илюдинни эвбанни чач ногдак,il'udinni ewbanni čač nogdak
-eve_02061,train,KGI,False,False,2.736,i orəč ešni bi n'uči,аорач ысены бинючи,aorač ɨsenɨ bin'uči
+eve_02061,train,KGI,False,False,2.736,i orəč ešni bi n'uči,аорач ысени бинючи,aorač ɨseni bin'uči
 eve_02062,train,KGI,False,False,4.068,i jak oroč bišenni i n'uči,и як орыч бишинны и нючи,i jak orɨč bišinnɨ i n'uči
 eve_02063,train,KGI,False,False,7.225,i jak oroč i n'uči bišenni,и як ороч ты не ивенка и нючи бишинни,i jak oroč tɨ n'e iwenka i n'uči bišinni
 eve_02064,train,KGI,False,False,5.679,i oroč bišenni noŋanaši n'uči,и ороч бишинни т ивенка но ӈанаши нючи,i oroč bišinni t iwenka no ŋanaši n'uči
@@ -2072,7 +2030,7 @@ eve_02069,train,KGI,False,False,3.684,noŋan jak eŋi noŋan mərgəč,ноӈа�
 eve_02070,train,KGI,False,False,4.409,noŋan ešni eŋi biš tabəč noŋan mərgəč,ноӈан эчни иӈи бис табоч ноӈан мыргэч,noŋan ečni iŋi bis taboč noŋan mɨrgeč
 eve_02071,train,KGI,False,False,1.223,girkawatnaǯip,гиркалатнатип,girkalatnatip
 eve_02072,train,KGI,False,False,2.896,etep mačalɨ eč emni unət,этэп мачила эчи умнэ унут,etep mačila eči umne unut
-eve_02073,train,KGI,False,False,6.118,u girkawačiddišən ečiwun inukke alačiddiwun,у гиркавачиддышин эчивун инукгалачиддывун,u girkawačiddɨšin ečiwun inukgalačiddɨwun
+eve_02073,train,KGI,False,False,6.117,u girkawačiddišən ečiwun inukke alačiddiwun,у гиркавачиддышин эчивун инукгалачиддывун,u girkawačiddɨšin ečiwun inukgalačiddɨwun
 eve_02074,train,KGI,False,False,1.565,girkawatnašišən,гирковатнасчишон,girkowatnasčišon
 eve_02075,train,KGI,False,False,6.669,i girkawatnašiš ečiwu inukke alačiddiwun,и дирковадна сиш сис эчиву ину алачиддыву,i dirkowadna siš sis ečiwu inu alačiddɨwu
 eve_02076,train,KGI,False,False,3.385,bi ǯomčirem taraw butenčei,би дёӈчарам тарав бутэнчэи,bi d'oŋčaram taraw butenčei
@@ -2099,7 +2057,6 @@ eve_02096,train,"KLE,SVG",False,False,2.783,akmu oltɨddən,акму олтд о
 eve_02097,train,"KLE,SVG",False,False,2.494,egdem olləw debədditən,экде моллав дыбэрдитэн,ekd'e mollaw dɨberditen
 eve_02098,train,"KLE,SVG",False,False,2.416,eweču oltɨritən,евичи отритан,jewiči otritan
 eve_02099,train,"KLE,SVG",False,False,2.858,egdem olləw oltɨritən,эггемолла олтэриттан,eggemolla olterittan
-eve_02100,train,"KLE,SVG",False,False,1.592,bu debəddiwun,быди бэддывунол,bɨdi beddɨwunol
 eve_02101,train,"KLE,SVG",False,False,4.21,oltɨriwun olləw epkənčawən daša,олтаривун олав эпкэчэман даста,oltariwun olaw epkečeman dasta
 eve_02102,train,"KLE,SVG",False,False,2.676,d'urbə kabewu diptitən,дюрбэ кабиву дыптытэн,d'urbe kabiwu dɨptɨten
 eve_02103,train,"KLE,SVG",False,False,3.1,bejčinariten uličam,бичинэбичэ туличэ,bičinebiče tuliče
@@ -2107,7 +2064,7 @@ eve_02104,train,"KLE,SVG",False,False,2.788,munnukam bejčinariten,муннак�
 eve_02105,train,"KLE,SVG",False,False,2.188,bi olləw dibəmšəm,би оллам дибэмтэм,bi ollam dibemtem
 eve_02106,train,"KLE,SVG",False,False,5.029,kuŋal iwidde oral bidewər,куӈал хилиддэ орол бидэвэр,kuŋal hilidde orol bidewer
 eve_02107,train,"KLE,SVG",False,False,7.995,tuɣenidu oromŋəl tuɣešedditən alnej ančindulan,тугэмиду орамӈал тогэсиддытэн алӈи инчэндулан,tugemidu oramŋal togesiddɨten alŋi inčendulan
-eve_02108,train,"KLE,SVG",False,False,11.186,ireldu oromŋəl kojalatnawattə urekčantaki a,ирэлду оромӈал коялатнаватта эст итэ урэтчэнтэки,ireldu oromŋal kojalatnawatta est ite uretčenteki
+eve_02108,train,"KLE,SVG",False,False,4.051,ašalbə kuŋalbəgli emniwattə tam že,асалбакуӈалгала эмэвэттэ та,asalbakuŋalgala emewette ta
 eve_02109,train,"KLE,SVG",False,False,6.382,ukči bišiken ireldu oromŋəl kojalatnawattə urekčantaki,укчи бисэкэн ирэлду оромӈан коялатлаватта урэкчэнтэки,ukči biseken ireldu oromŋan kojalatlawatta urekčenteki
 eve_02110,train,"KLE,SVG",False,False,3.536,noŋan orin turkiw,н орин орин туркиву,n orin orin turkiwu
 eve_02111,train,"KLE,SVG",False,False,2.659,urumkəldərin usiw,урэнкэлдэрин хусщел,urenkelderin husščel
@@ -2116,7 +2073,6 @@ eve_02113,train,"KLE,SVG",False,False,1.716,bokatlariten,бокатладита�
 eve_02114,train,"KLE,SVG",False,False,5.198,dɨɣən təwtəw čakrin tiw dipten merker,бидин тэлтул чакрир и диптэн мэнкэн,bidin teltul čakrir i dipten menken
 eve_02115,train,"KLE,SVG",False,False,3.745,təwlariten ojaw təwtəw ojee,тэвлиритам оя тэвтэое,tewliritam oja tewteoje
 eve_02116,train,"KLE,SVG",False,False,1.378,l'oša nɵw bišni,нун биснэ,nun bisne
-eve_02117,train,"KLE,SVG",False,False,3.97,noŋən atɨkaŋnin,ноӈан аттыкан атыкан оттыкандин,noŋan attɨkan atɨkan ottɨkandin
 eve_02118,train,"KLI,KML",False,False,1.724,noŋartan deptetar ollaw,ноӈартар дипты таравла,noŋartar diptɨ tarawla
 eve_02119,train,"KLI,KML",False,False,5.911,oročil tugenidu bidditer d'ula,орачил дюлэниду биддытардюла,oračil d'ulenidu biddɨtard'ula
 eve_02120,train,"KLI,KML",False,False,2.105,mašina d'utki urečin,машина дюдки урэчин,mašina d'udki urečin
@@ -2126,10 +2082,10 @@ eve_02123,train,"KLI,KML",False,False,3.469,bej bujušen nikičalbu,бый бу�
 eve_02124,train,"KLI,KML",False,False,5.626,noŋartar okatli ujušniter momič,эӈэртэр окатлы буюфнитар момиди,eŋerter okatlɨ bujufnitar momidi
 eve_02125,train,"KLI,KML",False,False,2.279,noŋan badurin orondu,ноӈан бадурин орандо,noŋan badurin orando
 eve_02126,train,"KLI,KML",False,False,2.947,biilekteki emnin oronač,рэллэптэки эмнэн оран эччэ,rellepteki emnen oran ečče
-eve_02127,train,"KLI,KML",False,False,3.533,noŋan murundarin bilekla,ноӈан мурандарин мосна бинэкнэки,noŋan murandarin mosna binekneki
+eve_02127,train,"KLI,KML",False,False,3.513,noŋan murundarin bilekla,ноӈан мурандарин мусна билэкнэки,noŋan murandarin musna bilekneki
 eve_02128,train,"KLI,KML",False,False,4.204,bi baduriwu amandula nirilan,би бандуриву амандула нирилан,bi banduriwu amandula nirilan
 eve_02129,train,"KLI,KML",False,False,2.668,bi uriwu nirilan papala,би уриву нирилан тапала,bi uriwu nirilan tapala
 eve_02130,train,"KLI,KML",False,False,1.488,on ini gerbəš,имни гэрбэчэ,imni gerbeče
 eve_02131,train,"BLE,PGK",False,False,1.818,ešem uklemše,же буклэмше,že buklemše
 eve_02132,train,"BLE,PGK",False,False,3.502,jak dəɣəntəki angidatki urli,якдэгэнтэки анӈидат кюрлин,jakdegenteki anŋidat kurlin
-eve_02133,train,"BLE,PGK",False,False,3.659,u girkawattišən ešni,у гиркаваттэшинэсни,u girkawattešinesni
+eve_02133,train,"BLE,PGK",False,False,4.036,u girkawattišən ešni,у гиркаваттышини,u girkawattɨšini

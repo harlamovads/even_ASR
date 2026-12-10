@@ -324,9 +324,10 @@ def main():
     def key_txt(t): return re.sub(r"[^\w]", "", str(t).lower())
     def key_tr(t): return re.sub(r"[^\w]", "", str(t).lower().replace("ё", "е")) if isinstance(t, str) else None
     tr = df[df["split"] == "train"]
-    tr_txt, tr_tr = set(tr["text"].map(key_txt)), set(tr["translation"].map(key_tr)) - {None, ""}
+    tr_txt = set(tr["text"].map(key_txt))
+    tr_tr = {k for k in tr["translation"].map(key_tr) if isinstance(k, str) and k}   # NaN-переводы не считаются совпадением
     df["seen_text"] = df["text"].map(key_txt).isin(tr_txt) & (df["split"] != "train")
-    df["seen_translation"] = df["translation"].map(key_tr).isin(tr_tr) & (df["split"] != "train")
+    df["seen_translation"] = df["translation"].map(lambda t: (key_tr(t) or "") in tr_tr) & (df["split"] != "train")
 
     # write clips
     clip_dir = os.path.join(args.out, "clips")

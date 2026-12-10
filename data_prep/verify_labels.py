@@ -327,7 +327,9 @@ def decide(r):
         and r["judge_new"] < 0.8
     ):
         return "recut"
-    if r["judge_old"] < 0.5:   # судья подтверждает исходную пару (паузы с дыханием и запинками не в счёт)
+    if (
+        r["judge_old"] < 0.5
+    ):  # судья подтверждает исходную пару (паузы с дыханием и запинками не в счёт)
         return "keep"
     return "drop"
 
@@ -414,13 +416,14 @@ def main():
         rows.append(r)
     out = pd.DataFrame(rows).drop(columns=["abs_path"])
     tr = out[out["split"] == "train"]
-    tr_txt, tr_tr = (
-        set(tr["text"].map(key_txt)),
-        set(tr["translation"].map(key_tr)) - {None, ""},
-    )
+    tr_txt = set(tr["text"].map(key_txt))
+    # NaN-переводы не считаются совпадением
+    tr_tr = {k for k in tr["translation"].map(key_tr) if isinstance(k, str) and k}
     ev = out["split"] != "train"
     out["seen_text"] = out["text"].map(key_txt).isin(tr_txt) & ev
-    out["seen_translation"] = out["translation"].map(key_tr).isin(tr_tr) & ev
+    out["seen_translation"] = (
+        out["translation"].map(lambda t: (key_tr(t) or "") in tr_tr) & ev
+    )
     out.to_csv(os.path.join(args.out, "metadata.csv"), index=False)
     for s in ("train", "dev", "test"):
         out[out["split"] == s].to_csv(os.path.join(args.out, f"{s}.csv"), index=False)
