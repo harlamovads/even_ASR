@@ -28,17 +28,11 @@ SR = 16000
 # ---------------------------------------------------------------------------
 # 1. text
 # ---------------------------------------------------------------------------
-# spelling unification inside the lab notation (agreed rules can be edited here)
-LAB_MAP = {
-    "γ": "ɣ",   # Greek gamma instead of Latin gamma
-    "ʂ": "š", "ʤ": "ǯ", "ø": "ɵ", "ө": "ɵ", "ӈ": "ŋ",
-    "’": "'", "‘": "'", "ʼ": "'", "`": "'", "´": "'",
-    "ɲ": "n'",  # n' is the dominant spelling (377 vs 110)
-}
-LAB_LETTERS = set("abcdefghijklmnopqrstuvwxyz") | set("əɨŋčšžǯɣɵɛɸ'")
+# single alphabet agreed with the lab: rules and word list in lab_spelling.py
+from lab_spelling import spell_line
+
 # romanization for the MMS_FA aligner (its alphabet is a-z and ')
-ROMAN = {"ŋ": "ng", "ɨ": "y", "ə": "e", "č": "ch", "š": "sh", "ž": "zh", "ǯ": "dzh",
-         "ɣ": "g", "ɵ": "o", "ɛ": "e", "ɸ": "f"}
+ROMAN = {"ŋ": "ng", "ɲ": "n'", "ə": "e", "č": "ch", "š": "sh", "ž": "zh", "ǯ": "dzh"}
 
 CYR_RE = re.compile(r"[А-Яа-яЁё]")
 LINGUIST_RE = re.compile(r"я произнош|произнесла я|произнес(?:ла)? я|я произнесла|"
@@ -56,8 +50,9 @@ def pick_variant(t):
     return good[0] if good else None
 
 
-def surface(raw):
-    """Linguistic transcription -> (surface text in lab Latin, flags)."""
+def surface(raw, gloss=None):
+    """Linguistic transcription -> (surface text in lab Latin, flags). The gloss, when it lines up with
+    the words, decides the vowels of the suffixes (see lab_spelling.py)."""
     flags = []
     if not isinstance(raw, str) or not raw.strip():
         return None, "empty"
@@ -77,20 +72,10 @@ def surface(raw):
     t = re.sub(r"\?\?.*?\?\?", " ", t)
     t = re.sub(r"(?<=\w)\([^()\s]*\)(?=[\w-])", "", t)   # tew-li(e)-d-di-n -> tew-li-d-di-n
     t = re.sub(r"\(.*?\)|\[.*?\]", " ", t)
-    t = unicodedata.normalize("NFC", t).replace("s̆", "š").lower()
-    t = re.sub(r"[-=.]?[∅⊘]", "", t)                    # zero morpheme together with its hyphen
-    t = re.sub(r"(?<=[\w'’])[-.=](?=[\w'’])", "", t)   # ur-ri-n -> urrin, entil'-ni -> entil'ni
-    out = []
-    for ch in t:
-        ch = LAB_MAP.get(ch, ch)
-        if all(c in LAB_LETTERS for c in ch):
-            out.append(ch)
-        elif unicodedata.category(ch) == "Mn":          # stray combining accents
-            continue
-        else:
-            base = unicodedata.normalize("NFD", ch)[0]
-            out.append(base if "a" <= base <= "z" else " ")
-    t = re.sub(r"\s+", " ", "".join(out)).strip()
+    t = unicodedata.normalize("NFC", re.sub(r"\.{2,}|…", " ", t))
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn" or c == "\u0306")   # stray accents, not s̆
+    t = re.sub(r"[^\w\s'’‘ʼ`´.=∅⊘\u0306-]", " ", t)
+    t = " ".join(spell_line(t.split(), gloss))
     t = re.sub(r"(^|\s)'+|'+(\s|$)", " ", t)            # apostrophes only inside words
     t = re.sub(r"\s+", " ", t).strip()
     if not re.search(r"[^\s']", t):
@@ -192,7 +177,7 @@ def candidates(src):
                          abs_start=r["start"] / 1000))
     df = pd.DataFrame(rows)
     df = df[df["audio"].map(os.path.exists)].reset_index(drop=True)
-    norm = df["transcription"].map(surface)
+    norm = pd.Series([surface(t, g) for t, g in zip(df["transcription"], df["gloss"])], index=df.index)
     df["text"] = norm.map(lambda x: x[0])
     df["flags"] = norm.map(lambda x: x[1])
     lingv = df["comment"].fillna("").str.contains(LINGUIST_RE)

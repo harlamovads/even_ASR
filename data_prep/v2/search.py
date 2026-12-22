@@ -45,19 +45,7 @@ FA_LABELS = (
 )
 FA_IDX = {c: i for i, c in enumerate(FA_LABELS)}
 FA_BLANK = 0
-ROMAN = {
-    "ŋ": "ng",
-    "ɨ": "y",
-    "ə": "e",
-    "č": "ch",
-    "š": "sh",
-    "ž": "zh",
-    "ǯ": "dzh",
-    "ɣ": "g",
-    "ɵ": "o",
-    "ɛ": "e",
-    "ɸ": "f",
-}
+ROMAN = {"ŋ": "ng", "ɲ": "n'", "ə": "e", "č": "ch", "š": "sh", "ž": "zh", "ǯ": "dzh"}
 FA_STEP = 0.02
 W2V_STEP = 0.04
 
@@ -76,6 +64,8 @@ class W2VTok:
                     ids.append(self.sep)
             elif c in self.vocab:
                 ids.append(self.vocab[c])
+            elif c == "ɲ":  # модели, обученные на записи n' вместо ɲ
+                ids += [self.vocab["n"], self.vocab["'"]]
         while ids and ids[-1] == self.sep:
             ids.pop()
         return np.array(ids, np.int32)

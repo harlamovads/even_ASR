@@ -151,7 +151,7 @@ def main():
     print("duplicate recordings collapsed:", dup)
     rids = [list(dict.fromkeys(dup.get(x, x) for x in lst)) for lst in rids]
     ex["rids"] = [";".join(x) for x in rids]
-    norm = ex["transcription"].map(surface)
+    norm = pd.Series([surface(t, g) for t, g in zip(ex["transcription"], ex["gloss"])], index=ex.index)
     ex["text"] = norm.map(lambda x: x[0])
     ex["flags"] = norm.map(lambda x: x[1])
     lingv = ex["comment"].fillna("").str.contains(LINGUIST_RE)
