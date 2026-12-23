@@ -9,7 +9,7 @@
 консультанты переводили одни и те же фразы, и иначе модель заранее знала бы часть ответов.
 
 lmplz (программа KenLM) собирается один раз, на Kaggle, в Colab или на любом Linux:
-    apt-get install -y libboost-all-dev
+    apt-get update && apt-get install -y libboost-all-dev
     git clone --depth 1 https://github.com/kpu/kenlm
     cmake -S kenlm -B kenlm/build && make -C kenlm/build -j4 lmplz
 
