@@ -38,6 +38,9 @@ from huggingface_hub import snapshot_download
 v1_dir = snapshot_download("Futyn-Maker/even-asr-dataset", repo_type="dataset", revision="v1")
 ```
 
+Клипы лежат в `clips/` и теми же файлами в `clips.zip`: архив скачивается одним запросом, а при загрузке
+тысяч файлов по одному Hugging Face возвращает ошибку 429.
+
 ## Колонки `metadata.csv`
 
 - `path`, `uid`, `split`, `duration`;
