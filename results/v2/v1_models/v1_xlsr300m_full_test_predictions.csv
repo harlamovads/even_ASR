@@ -1,0 +1,983 @@
+uid,consultants,seen_text,seen_translation,duration,hyp,ref
+v2_00257,BPM,False,False,0.743,adu masken,adəlu tulneli
+v2_00258,"BTE,PJI",False,False,4.198,kuličar dewəšniten aiki oddin,kuličan dewušnitən aiki odən
+v2_00259,"BTE,PJI",False,False,2.475,noŋaman ǯairiwun,noŋman ǯajriwun
+v2_00260,"BTE,PJI",False,True,4.339,noŋan eregl ile dəkənčiǯotten,noŋan ereger ilede dikeŋčiǯottən
+v2_00261,"BTE,PJI",False,False,5.15,bi nipkariwu čiwakčam awadd,bi nipkeriwu čimakčam awanǯi
+v2_00262,"BTE,PJI",False,False,3.724,čimakčan erəwər jatta dipkupbotten,čimakčan ereger jawtə nipkubottən
+v2_00263,"BTE,PJI",False,False,5.224,bii koškaw uludala čakalli,bi koškaw ullala čakalliwu
+v2_00264,"BTE,PJI",False,False,2.661,təkoška dipkutten olləla,tik koška nipkuttən ullala
+v2_00265,"BTE,PJI",False,False,3.742,ti kamšiwu niuen nipkutten,tik awšiwu nipkuttən
+v2_00266,"BTE,PJI",False,False,1.652,mnipkirin,ǯui nipkerin
+v2_00267,"BTE,PJI",False,False,7.126,talegi tičun eniŋe tetuč elrən kuŋaw,taridit ičun eniŋe teturin kuŋaw
+v2_00268,"BTE,PJI",False,False,1.755,bi upkuriwu reweke,bi upkuriwu erew ikew
+v2_00269,"BTE,PJI",False,False,2.374,taɲa aŋarin nutkəw,taɲa aŋarin urkəw
+v2_00270,"BTE,PJI",True,True,1.47,urkanaptən,urke aŋaptin
+v2_00271,"BTE,PJI",False,False,2.27,urkarka amŋattan,tik urke aŋattən
+v2_00272,"BTE,PJI",False,False,2.022,bi depkerewu urkew,bi nipkerəwu urkəw
+v2_00273,"BTE,PJI",False,False,3.583,tik urke ɲipkutte,tik urke nipkuttən
+v2_00274,"BTE,PJI",False,False,2.373,taɲada uuččinlu,taɲada ujuttin muw
+v2_00275,"BTE,PJI",False,False,0.992,mu durrin,mo durrin
+v2_00276,"BTE,PJI",False,False,3.939,mut čelewer mow durutti,mut čelewen mow duruttit
+v2_00277,"BTE,PJI",False,False,4.446,mut kamlekalti olgiriten,mut kamlejkaltə olgəritən
+v2_00278,"BTE,PJI",False,False,2.235,elekke minu ŋelukenen,elekke minu ŋelukanin
+v2_00279,"BTE,PJI",True,False,1.313,bi dukniwu,bi dikniwu
+v2_00280,"BTE,PJI",False,False,5.859,bu čelaǯur dikniwun elekkeduw stoldola,mut čeleǯur dikniwun elekkeduk stol dolan
+v2_00281,"BTE,PJI",False,False,2.522,stol kuverkiline,stol kumerkinin
+v2_00282,"BTE,PJI",False,False,2.561,təgstoe k umerkinče,tik stol kumerkinča
+v2_00283,"BTE,PJI",False,False,2.182,kuŋal berebe,kuŋal gelbeti
+v2_00284,"BTE,PJI",False,False,1.52,ǯebukanariten,dibukanaritən
+v2_00285,"BTE,PJI",False,False,2.749,kuŋalbə aič upkuttiter,kuŋalbə aič upkuttitən
+v2_00286,"BTE,PJI",False,False,6.721,butennel bakuŋalbə čelewen begdettiten,butenəlbə kuŋalbə čelewen begdettitən
+v2_00287,"BTE,PJI",False,False,5.299,mindu animkaw eŋuldəw telegniten,mindu ŋelem nimkam eŋundew teleŋnitən
+v2_00288,"BTE,PJI",False,False,2.113,bi menken oddaj nikri,bi menken odai nikriwu
+v2_00289,"BTE,PJI",False,False,2.262,bi akədde belewriwu,bi akandi belewriwu
+v2_00290,"BTE,PJI",False,False,4.772,bi buriwu olləw nimetti,bi buriwu ollaw nimektu
+v2_00291,"BTE,PJI",False,False,4.986,mindu buriten ollaw guniten čelewer kamgidaku,mindu buritən ollaw gunitən čelewen kamgidaku
+v2_00292,"BTE,PJI",False,False,4.184,bi boriwu orom erektu bej,bi buriwu orom erektu bejdu
+v2_00293,"BTE,PJI",False,False,1.186,du boriwu,edu buriwu
+v2_00294,"BTE,PJI",False,False,1.903,bi edu təgəttem,bi edu təgəttəm
+v2_00295,"BTE,PJI",False,False,2.083,tik urkanipkutten,tik urke nipkuttən
+v2_00296,"BTE,PJI",False,False,7.852,jaduta čikamu uttite jutišen,jadu tačikan muw ujuttišən
+v2_00297,"BTE,PJI",False,False,3.247,tik ɲočemnep čajur,tik ɲočəmnəp čajəw
+v2_00298,"BTE,PJI",False,False,1.375,mo durrite,mo durrin
+v2_00299,"BTE,PJI",False,False,2.702,bi olgačieddem,bi olgičiddəm
+v2_00300,"BTE,PJI",False,False,1.057,bi ŋelle,bi ŋellem
+v2_00301,"BTE,PJI",True,False,1.238,vi dəkniw,bi dikniwu
+v2_00302,"BTE,PJI",False,False,1.898,bi ǯariwu kubeki,bi ǯajriwu kubeki
+v2_00303,"BTE,PJI",False,False,6.523,bučeleǯur bikniwun ikaduk stolarde,bu čeleǯur dikniwun elekeduk stol erden
+v2_00304,"BTE,PJI",False,False,3.926,bi taɲaw iɲukettiw,bi tanjaw inukattiwu
+v2_00305,"BTE,PJI",False,False,3.666,taɲa minu inimalukan,tanja minu iniməlukanin
+v2_00306,"BTE,PJI",False,False,2.654,taɲa minuda iɲukettin,tanja minude inukattin
+v2_00307,"BTE,PJI",False,False,2.503,štol kumerkinin,stol kumerkinin
+v2_00308,"BTE,PJI",False,False,1.577,kumer giptən,kumerkittən
+v2_00309,"BTE,PJI",False,False,1.216,elekumer kiptən,kumerkiptən
+v2_00310,"BTE,PJI",False,False,4.106,i uləčinne kuŋaw kilebeč,i uličənni kuŋaw kilebəč
+v2_00311,"BTE,PJI",False,False,2.873,bi dibukaniwu kungawa,bi dibukaniwu kuŋaw
+v2_00312,"BTE,PJI",False,False,1.038,ulittiw,ulittiwu
+v2_00313,"BTE,PJI",False,False,2.178,kuŋa dəptən telebu,kuŋa diptən kilebu
+v2_00314,"BTE,PJI",False,False,2.02,bi mariwu uličam,bi mariwu kuličam
+v2_00315,"BTE,PJI",False,False,2.817,ekmu ičukenin dčukačaw,ekmu ičukanin čukačam
+v2_00316,"BTE,PJI",False,False,2.395,bu depki kojemettu,bu depki kojemettu
+v2_00317,"BTE,PJI",False,False,2.384,eaiw tərkawarrin,tik igtə kawarrin
+v2_00318,"BTE,PJI",False,False,0.996,ki bolča,kibalča
+v2_00319,"BTE,PJI",False,False,2.087,menken kibalrin,menken kibarrin
+v2_00320,"BTE,PJI",False,False,3.723,bi doldariwu polinekai,bi doldariwu polina ŋinun
+v2_00321,"BTE,PJI",False,False,2.274,bi doldariwu telem,bi doldariwu teleŋu
+v2_00322,"BTE,PJI",False,False,1.641,bi ajawram erede,bi ajawrəm ereddeji
+v2_00323,"BTE,PJI",False,False,2.312,ila ajawrem erentej,bide ajawrəm ereddeji
+v2_00324,"BTE,PJI",False,False,1.412,bi ešem unur,bi ešem unur
+v2_00325,"BTE,PJI",False,False,1.748,bida ešem nun,bide ešem unur
+v2_00326,"BTE,PJI",False,False,2.694,min ormu a,min ormu inma
+v2_00327,"BTE,PJI",False,False,1.469,inušikan girkali,inmašukan girkali
+v2_00328,"BTE,PJI",False,False,1.266,erdile šukan,ergilešukan
+v2_00329,"BTE,PJI",False,False,1.579,dəgəngidele,dəgəngidele
+v2_00330,"BTE,PJI",False,False,2.951,dəgel bideštule,dəgəngidaštule
+v2_00331,"BTE,PJI",False,False,1.718,ǯendalewu,dəgəngidəlewu
+v2_00332,"BTE,PJI",False,False,1.595,okkat maki,okatmakla
+v2_00333,"BTE,PJI",False,False,1.654,dimaka urukle,diwukagəkla
+v2_00334,"BTE,PJI",False,False,2.229,etikedməken ikeden,etikenmakan ikeden
+v2_00335,"BTE,PJI",False,False,1.488,etikenmeken,etikenmakan
+v2_00336,"CNG,LMP",False,False,1.329,ritan etewer,awritən itiwur
+v2_00337,"CNG,LMP",False,False,1.716,awliton gelbatəč,awritən gelbetič
+v2_00338,"CNG,LMP",False,True,1.928,kuŋal nodu ətutten,kuŋal nodəč tetuttə
+v2_00339,"CNG,LMP",False,False,2.483,kuŋal noda təttiten,kuŋal nodəč tettitən
+v2_00340,"CNG,LMP",False,False,4.104,čeleǯur ɲuriteten itča,čeleǯur nurititən itča
+v2_00341,"CNG,LMP",False,False,2.271,ilčarutten ɲuriteten,ilčaruttə nurititən
+v2_00342,"CNG,LMP",False,False,2.658,kukuŋal diptitən,kuŋal diptitən
+v2_00343,"CNG,LMP",False,False,2.472,kuŋalbə debukanitən,kuŋalbə dibukanitən
+v2_00344,"CNG,LMP",False,True,1.558,kuŋal bulittitən,kuŋalbə ulittitən
+v2_00345,"CNG,LMP",False,False,4.366,čelewan kuŋalbə buten enilbə beggettitn,čelewen kuŋalbu butenəl begdettitən
+v2_00346,"CNG,LMP",False,False,1.474,ič ukamniwu,ičukamniwu
+v2_00347,"CNG,LMP",False,False,3.386,mindu teleŋedditən undəw umekisnimka,mindu teleŋditən eŋundəwə umekič nimkam
+v2_00348,"CNG,LMP",False,False,2.332,eiw uda ilkawrinuda,nejewriwuda irkawriwuda
+v2_00349,"CNG,LMP",False,False,2.596,bi boriwu nimekče olləw,bi buriwu nimekčil ollaw
+v2_00350,"CNG,LMP",False,False,4.303,bi umkeriwu mow betuk,bi uŋkeriwu muw kubektuk
+v2_00351,"CNG,LMP",False,False,3.66,min ilukčawu ejdu umkurite,min ilukčew ejdu uŋkeritən
+v2_00352,"CNG,LMP",False,False,1.814,bi zariwu kubeku,bi ǯajriwu kubeku
+v2_00353,"CNG,LMP",False,False,4.901,mindu baduši untəw untel ŋinutan,mindu bodəšnənə untel ŋinətən
+v2_00354,"CNG,LMP",False,False,1.248,ǯəpkučir,eǯipkukir
+v2_00355,"CNG,LMP",False,False,1.3,bi əpkəddiw,bi epkuddiwu
+v2_00356,CNG,False,False,1.504,bi ilačiddem,bi iličeddem
+v2_00357,CNG,False,False,1.01,bi iladdam,bi iləddem
+v2_00358,CNG,False,False,1.413,bi gaddem,bi gadem
+v2_00359,CNG,False,False,1.512,be gadem orom,bi gaddem orron
+v2_00360,CNG,False,False,1.854,bi gaddəm orom,bi gadǯim orron
+v2_00361,CNG,False,False,1.173,adi orolšen,adi orolši
+v2_00362,CNG,False,False,1.725,adirakan toreǯim,adirakan toraǯim
+v2_00363,CNG,False,False,3.953,bi boriwu knigaw biblotekatki,bi buriwu kinigaw bibliotekatki
+v2_00364,CNG,False,True,2.326,egden uukŋin,egden ŋin
+v2_00365,CNG,True,True,0.992,ŋin kaja,ŋinkaja
+v2_00366,CNG,False,False,1.752,bi ittiwu ŋinamkor,bi ittiwu ŋinəmkəru
+v2_00367,CNG,True,False,1.263,ŋinɲakan,ŋinjakan
+v2_00368,CNG,True,True,1.153,ŋinkakan,ŋinkakan
+v2_00369,CNG,False,False,1.063,ačikan,kačikan
+v2_00370,CNG,False,False,0.747,untučan,umtəčan
+v2_00371,CNG,False,False,2.343,orron bakurin,orron bakurin
+v2_00372,CNG,False,False,1.264,oron ɲomčirin,oron ɲoŋčerin
+v2_00373,CNG,False,False,1.493,orola emedde,orol emeddə
+v2_00374,CNG,False,False,3.134,noŋan grəger očidǯotten ǯulu,noŋan ereger očeǯǯotten ǯuw
+v2_00375,CNG,False,False,2.261,ok i emǯinni,ok i emǯinni
+v2_00376,CNG,False,False,1.832,irločin awanni,irročin awanni
+v2_00377,CNG,False,False,1.422,erekle muturǯiw,irekle mət urǯip
+v2_00378,CNG,False,False,1.773,erekleji biddimni,irekle i biǯinni
+v2_00379,CNG,False,False,0.824,tarručin,tarročin
+v2_00380,CNG,False,False,1.368,tawaroč imgali,tawarročin gali
+v2_00381,CNG,False,False,0.732,awum,awuw
+v2_00382,CNG,False,False,0.805,bešedni,aššen
+v2_00383,CNG,False,False,0.952,ŋi bišenni,ŋi bišenni
+v2_00384,CNG,False,False,2.437,okaraklan biddinn,okaraklan biǯinni
+v2_00385,CNG,False,False,1.699,ergidele bi dimni,irgidele biǯinni
+v2_00386,CNG,False,False,1.521,bi onuram,bi unurim
+v2_00387,CNG,False,False,0.927,buuli,buli
+v2_00388,CNG,False,False,1.117,bulle,bulle
+v2_00389,CNG,False,False,0.882,bulle,bulile
+v2_00390,CNG,False,False,0.685,bodaku,bodeku
+v2_00391,CNG,False,False,1.526,noŋartan buǯir,noŋartan buǯir
+v2_00392,CNG,False,False,0.882,bu dip,buǯip
+v2_00393,CNG,False,False,1.393,tadu bidneli,aič bidli
+v2_00394,CNG,False,False,3.419,noŋan an ennik ar emni piatamtana biše,noŋan gunnin əmnikar emnem bi etem tala biši
+v2_00395,CNG,False,False,3.264,bi bulučiwun olottəbu belčariwu,i bu ečiwun ulotte bu dolčiriwun
+v2_00396,CNG,False,False,2.061,kadebi kučukan bišiwun,i kogda bi kučukan bišiwu
+v2_00397,CNG,False,False,4.746,kenili imǯinnmina kondinili groteni ŋin,keɲeli ǯenǯinni esli minaw konǯinni ili goru etenni in
+v2_00398,CNG,False,False,3.484,mannuŋani upkukintej aita mbindeji,mannuŋanni upkučiddei aičda biddei
+v2_00399,CNG,False,False,1.419,anmuŋannə,mannuŋanni
+v2_00400,CNG,False,False,1.298,noŋan gunnin,noŋan gunnin
+v2_00401,CNG,False,False,4.442,uneč kɲomar timina ɲomari,uneč eč fst ɲomar timina ɲomarin
+v2_00402,CNG,False,False,3.633,nanoŋan inteki məktekin nerw čelewe nindiw,nan noŋan tintaki mətučiddin erew čelawən iniw
+v2_00403,CNG,False,False,5.039,mannudaku eneji dakon an biddej mupkučindakla,mannudaku edejeda kolba aič biddej upkučiddaku aje
+v2_00404,CNG,False,False,3.294,upkuttaku an kunikur gewčilbinni,upkutdaku nan gunni gurgewčidǯinni
+v2_00405,CNG,False,False,2.853,kuŋan alšina wiǯanan aittem iǯiš,kuŋaŋalšida biǯir nan ajeda biǯiš
+v2_00406,CNG,False,False,0.768,doltarin,doldariwu
+v2_00407,CNG,False,False,4.587,noŋartan duniten entilbur riwar dozčill amla,noŋartan guniten eɲtilbu ərəgər dolčigalli
+v2_00408,CNG,False,False,1.233,ajaw garani,ajawgarali
+v2_00409,CNG,False,False,5.632,belge beldiš noŋardutan eni nikar ular,fst bəlǯiš noŋardutən enikar enikar fst uler
+v2_00410,CNG,False,False,3.414,eǯille enkilbur ulegek ille,eǯille eɲtilbu ulagəkille
+v2_00411,CNG,False,False,3.524,inišan aič bidin iniǯišta gor,inišən aič biǯin inǯiǯišta goru
+v2_00412,CNG,False,False,7.608,bu noŋŋan etiken ǯawu ǯainin nɲama anŋannu,bu noŋman etikan ǯaw ǯa inin ɲam ɲama anŋanu
+v2_00413,CNG,False,False,1.337,ɲomarin aj,i ɲomarin aje
+v2_00414,CNG,False,False,1.882,ečtajatta bu tenni,ete jate butenni
+v2_00415,CNG,False,False,1.984,boktur emnin gojattin,doktor emnin kojatən
+v2_00416,CNG,False,False,0.732,gunin,gunin
+v2_00417,CNG,False,False,1.727,noŋan daw lenijadi,noŋan davlenjan
+v2_00418,CNG,False,False,1.176,pul'sen,pul'san
+v2_00419,CNG,False,False,2.955,buč šujsakdali imdasi bolin,oj šes'at ili semǯes'at gunin
+v2_00420,CNG,False,False,1.314,nadan mer,nadanmer
+v2_00421,CNG,False,False,2.201,jaŋi tačan noŋan bišin,jami tačin noŋan bišin
+v2_00422,CNG,False,False,1.475,onga gowattula,onka gowatte
+v2_00423,CNG,False,False,3.245,tala belebi kučuken biši,tala kada bi kučukan bišiwu
+v2_00424,CNG,False,False,1.291,ešim dordawatta,ešem doldawatte
+v2_00425,CNG,False,False,3.595,aša tarak ǯani ǯakmu šni govatli,daže tarak ǯa i ǯakmu ešni gowatte
+v2_00426,CNG,False,False,2.364,tarak eɲušen ekiriwunšen,tarak enšin ikiriwun enšin
+v2_00427,CNG,False,False,3.586,eli unməlbu enšən nanulanšin,ili unumelbu enšin ŋalu enšin
+v2_00428,CNG,False,False,5.846,noŋartan erirn girkawattəten erəwur gurgawčidditen,noŋartan ərəgər girkawattiten ərəgər gurgewčidditen
+v2_00429,CNG,False,False,5.299,gurgawčidditen ešten təgəči ǯottə,ərəgər ešten təgəčiǯǯotte
+v2_00430,CNG,False,False,4.361,regeru bišiten enim mo toda,ərəgər bišiten onkə inimotteda
+v2_00431,CNG,False,False,2.26,ešten nab učid ǯotte,ešten nabučiǯǯotte
+v2_00432,CNG,False,False,2.42,umekič ewečil bišiten,umekič ewečil bišiten
+v2_00433,CNG,False,False,2.175,nibakaldamattəwun unin,bi bakaldəmattiwu nunumi
+v2_00434,CNG,False,False,1.319,noŋan gaščinarin,noŋan gasčinarin
+v2_00435,CNG,False,False,2.076,noŋan gaščidden debdeli,noŋan gasčiddin ǯabdaj
+v2_00436,CNG,False,False,4.006,orol urriten oŋkanariten,orol urriten onkanariten
+v2_00437,CNG,False,False,2.289,orol urriten oŋkanariten,orol urriten oŋkanariten
+v2_00438,CNG,False,True,1.327,takrariš ilu,takrariš ilu
+v2_00439,CNG,False,False,2.864,be unkanəč dibeddəm,bi unkanəč dibeddem
+v2_00440,CNG,False,False,1.685,unkanni dibəttem,unkanǯi ǯibeddem
+v2_00441,CNG,False,False,1.891,temčiddem momiǯi,temčiddem momiǯi
+v2_00442,CNG,False,False,2.671,noŋan tenin momiǯi,noŋan tenen momiǯi
+v2_00443,CNG,False,False,2.974,bi moč teniwu,bi moč tenewu
+v2_00444,CNG,False,True,2.85,noŋan ušiŋdarin ǯolləw,noŋan ušiŋdarin ǯolu
+v2_00445,CNG,True,True,1.346,noŋan ǯoldarin,noŋan ǯoldarin
+v2_00446,CNG,False,True,2.964,ǯoč doldarin,ǯolč ǯoldarin
+v2_00447,CNG,True,False,1.423,moč ulerin,moč ulerin
+v2_00448,CNG,False,False,0.836,modarin,moldarin
+v2_00449,CNG,False,False,0.922,awaddan,awaddiw
+v2_00450,CNG,False,False,3.762,t ekenni kuŋaŋi awaddelbə,ekenni kuŋani awaddilbə
+v2_00451,CNG,False,False,2.993,awaddilba akanni geletedden,awaddilbə akanni geleteddən
+v2_00452,CNG,False,False,2.735,akadmer geletedde awaddili,akadmar geleteddən awaddilbə
+v2_00453,CNG,False,True,4.306,oromŋe begdarin oram,oromŋe begderin orom
+v2_00454,CNG,False,True,2.273,oromŋə begdečewen,oromŋe begdečewen
+v2_00455,CNG,False,False,3.135,etikan alačidden kuŋani,atikan alačeddən kuŋani
+v2_00456,CNG,False,False,3.117,etiken edən kuŋaŋnin,etikan erineddən kuŋani
+v2_00457,CNG,False,False,4.723,vaɲa beleddən ošatkandu,vaɲa beleddən ašatkandu
+v2_00458,CNG,False,False,4.596,bi aram ašatkam bəliddə vaɲadu,bi aram ašatkam beleddi vaɲadu
+v2_00459,CNG,False,False,1.971,beleddiw vaɲadu,beleddiw vaɲadu
+v2_00460,CNG,False,False,2.168,bi teemačiddem okatla,bi tematčiddəm okatla
+v2_00461,CNG,False,False,3.402,bi tematai nikəddem,bi temattaj nikəddəm
+v2_00462,CNG,False,False,4.654,bi goru temana girkeddem temataji okattaki,bi gorru teamatna girkaddəm temataj okattəki
+v2_00463,CNG,False,False,4.971,noŋarten urriten bubuju neriten,noŋartan urriten buju bujuneriten
+v2_00464,CNG,False,False,1.731,noŋartan bujun meritem,noŋartan bujuneriten
+v2_00465,CNG,False,False,2.543,noŋartan goru bujunašiten,noŋartan gorru bujunešiten
+v2_00466,CNG,False,False,2.556,noŋartan goru ŋenedditen,noŋartan gorru ŋonidditen
+v2_00467,CNG,False,False,2.612,bi goru mural boɲanidiw,bi gorru muralbu onanniddiwu
+v2_00468,CNG,False,False,1.059,bi itnariw,bi itneriwu
+v2_00469,CNG,False,False,3.401,l'oša urrin gorodtaki gurgawčinarin,l'oša urrin gorodtaki gurgawčinerin
+v2_00470,CNG,False,False,0.926,ɲimkani,nimkani
+v2_00471,CNG,False,False,4.006,etikan girkaddin ǯutki nimkanilkan,etikan girkaddin ǯutkij nimkanilkan
+v2_00472,CNG,False,False,1.884,orondašnin selotki,orondašnen selotki
+v2_00473,CNG,False,False,2.178,bujurin munnukam,bujurin munnukam
+v2_00474,CNG,True,False,1.467,munnukamarin,munnukamarin
+v2_00475,CNG,False,False,2.539,noŋan eč maram unnukam,noŋan ič mare munnukan
+v2_00476,CNG,False,False,5.43,bej manarin munnukan turkurin maŋa,bej manarin munnukan no turkurin maŋa
+v2_00477,CNG,False,False,1.569,manarin mannukam,manarin munnukam
+v2_00478,CNG,False,True,3.078,noŋan telenerin,noŋan telinarin
+v2_00479,CNG,False,False,1.769,mannukan unijarin,munnukan nijarin
+v2_00480,CNG,False,False,1.496,čaiw gadirin,čaiv gadirin
+v2_00481,CNG,False,False,1.921,čaniŋgai gaderin,čaiŋgai gadirin
+v2_00482,CNG,False,False,2.264,aimarin gačaiŋga,ajmarin ga čaiŋgai
+v2_00483,CNG,False,False,4.104,l'oša bodaji nikren ewikaw,l'oša bodaj nikrən ewikew
+v2_00484,CNG,False,False,0.645,anidaj,anidaj
+v2_00485,CNG,False,False,4.125,l'oša očidden beikam ani,l'oša očiddən beikew anidaj
+v2_00486,CNG,False,False,2.862,oleg beririn ɲončam oram,oleg beririn ɲončaw muram
+v2_00487,CNG,False,False,1.666,bakčawan anton,bakčawan anton
+v2_00488,CNG,False,False,1.378,etikanǯim,etikanǯim
+v2_00489,CNG,False,False,2.652,uličan gojunin munnukaw,uličan gojunnin munnukam
+v2_00490,CNG,False,False,1.571,oɲanali turkitki,oneneli turkitki
+v2_00491,CNG,False,False,2.471,itnarin urekčanduk orolbə,itnerin urekčenduk oralbu
+v2_00492,CNG,False,False,2.267,edi uni arewi kalbe,eči unijar ewikalbə
+v2_00493,CNG,False,False,4.044,ečiwən tematnaš gilšə bišikən okat,ečiwun tematnaši gilši bišiken okat
+v2_00494,CNG,False,False,3.221,bejčiwu galnar oram,bi ečiwu gelnar oram
+v2_00495,CNG,False,False,5.306,aj bimti ešiken maru kobalaw,abimči ešiken marrə kobala
+v2_00496,CNG,False,False,3.795,eden madik kobala nogdu,eden maǯik kobalan nogdək
+v2_00497,CNG,False,False,1.353,temačidden,temačiddən
+v2_00498,CNG,False,False,1.087,tamačnarin,tematnarin
+v2_00499,CNG,False,False,1.165,tamatnaǯiš,tematnaǯik
+v2_00500,CNG,False,False,3.423,i əpkeneǯinni orom,i ipkənaǯinni orom
+v2_00501,CNG,False,False,4.738,noŋan unijaǯin noŋandun bejikam,noŋan unijaǯin noŋandu bejikaw
+v2_00502,CNG,False,False,2.634,bujunemi bi emuwattem ojalkabi,bujunami bi emuwattəm ojaw kabiw
+v2_00503,CNG,False,False,1.408,gurgawčinidinni,gurgewčineǯinni
+v2_00504,CNG,False,False,1.902,ŋurgewčimšənni,gurgewčimšinni
+v2_00505,CNG,False,False,4.805,vas'a bujunelen buriwu noŋandən pupturewŋen,vas'a bujuneden buriwu noŋandin pukterewuŋe
+v2_00506,CNG,False,False,4.576,murundarin nasabagə ŋindarin,orondarin murundarin ŋindarin
+v2_00507,CNG,False,False,0.727,eltərin,elderin
+v2_00508,CNG,False,False,2.609,noŋan urrin ɲučidgiw,noŋan urrin ɲučatki
+v2_00509,CNG,False,False,1.806,beji uličamidden,bej uličamidden
+v2_00510,CNG,False,False,2.403,goru ličamidde la,goru uličamidden
+v2_00511,CNG,False,False,1.976,goru uliča mašen,goru uličamašen
+v2_00512,CNG,False,False,1.644,uličan munurukanarin,uličan munnukamirin
+v2_00513,CNG,False,False,1.185,molidden,molidden
+v2_00514,CNG,False,False,1.366,bi moliddəwu,bi moliddewu
+v2_00515,CNG,False,False,1.484,bu əlgečiddu,bu ilgečiddu
+v2_00516,CNG,False,False,2.395,magazintaki tebekilarin,magazinteki tebekilerin
+v2_00517,CNG,True,False,3.339,ašatkan ŋolarin,ašatkan mularin
+v2_00518,CNG,False,False,1.385,unijarin mo,unijarin muw
+v2_00519,CNG,False,False,1.59,olləwu nijarin,olləw unijarin
+v2_00520,CNG,True,False,1.118,ollamarin,ollamarin
+v2_00521,CNG,False,False,3.076,noŋartan olləw bejčidǯiš,noŋartan olləw bəjčidǯir
+v2_00522,CNG,False,False,3.142,bi urukaniwu kuŋaw tuleški,bi ururiwu kuŋaw toleški
+v2_00523,CNG,False,False,3.805,bi emuriwu ŋinu ǯutki,bi emuriwu ŋinu ǯutki
+v2_00524,CNG,False,False,1.593,teleškiw urli,toleški urli
+v2_00525,CNG,False,False,3.493,bi kuŋakam toleški urewkaniwu,bi kuŋakam toleški uruwkaniwu
+v2_00526,CNG,False,False,2.005,bi guniw urdan tulaški,bi gunniwu urden toleški
+v2_00527,CNG,False,False,2.339,kobalan dalila girkaddin,kobalan dalila girkaddən
+v2_00528,CNG,False,False,2.774,ančinliwu girkawačiddən,ančinduwu girkawačəddən kobalan
+v2_00529,CNG,False,False,1.808,amardaduu girkadden nin,amardaduwu girkaddən ŋin
+v2_00530,CNG,True,False,2.565,bi ŋni boduriwu,bi ŋini boduriwu
+v2_00531,CNG,False,True,2.881,bi aməški ǯutki mniwu,bi amuški ǯutki emniwu
+v2_00532,CNG,False,True,1.33,bi emešniwu ǯutki,bi eməšniwu ǯutki
+v2_00533,CNG,False,False,2.012,noŋan ŋindi mučuwrin,noŋan ŋindi mučuwrin
+v2_00534,CNG,True,True,0.99,bi tikriw,bi tikriwu
+v2_00535,CNG,False,False,1.841,kuŋal gelbetil,kuŋal gelbetil
+v2_00536,CNG,False,False,2.423,kuŋal awriten itewer,kuŋal awritən itiwur
+v2_00537,CNG,False,True,5.726,kuŋan nodat nodəč təətte mtəttə,kuŋal nodič tetuttə
+v2_00538,CNG,False,False,3.314,kuŋal ɲuriteten ilčeča,kuŋal nuritətən ilčača
+v2_00539,CNG,False,False,2.903,kuŋal ɲuritərbur ilčawriten,kuŋal nuritəwur ilčawritən
+v2_00540,CNG,False,False,2.258,kuŋal aič upkutčer,kuŋal aič upkučər
+v2_00541,CNG,False,False,2.361,kuŋalbə aič upkuttiten,kuŋalbu aič upkuttitən
+v2_00542,CNG,False,False,1.982,kuŋal ajač upkučiwriten,kuŋal aič upkučəwritən
+v2_00543,CNG,False,False,2.438,kuŋal čeleǯur uklešniten,kuŋal čeleǯur uklešnitən
+v2_00544,CNG,False,False,5.236,i ešenni aša bi i bišenni ašatkan,i ešənni aši bišə i bišenni ašatkan
+v2_00545,CNG,False,False,3.737,bi oroč ešni bi čajčiba,i orəč ešni bi čajčiba
+v2_00546,CNG,False,False,1.357,ŋi bišenni,ŋi bišenni
+v2_00547,CNG,False,False,1.357,erek marat,erek marat
+v2_00548,INE,False,False,4.025,takčene urrin urekčenteki,tikčine urrin urekčenteki
+v2_00549,INE,False,False,3.205,rukčendula girkawattən,urekčendula girkawatten
+v2_00550,INE,False,False,2.581,i bakriš orolbə bunula,i bakriš orolbə bujla
+v2_00551,INE,False,False,1.38,bi bišem buj,bi bišim bujdu
+v2_00552,INE,False,False,1.457,bi bišim buiwa,bi bišim bujla
+v2_00553,INE,False,False,3.479,bi čakabuttiwu deweni bujla,bi čakabuttiwu deweni bujla
+v2_00554,INE,False,False,2.299,oron bəriptən buila,oron bəriptin bujla
+v2_00555,INE,False,False,3.443,bi təgəčiddim tedekele,bi təgəčidǯim tedekele
+v2_00556,INE,False,True,2.52,bula ɲoča iddin,bujla ɲuče iddin
+v2_00557,INE,False,False,4.493,awlandula iddin ɲuče,awlandula iddin ɲuče
+v2_00558,INE,False,False,3.035,awlandula bišni ɲoča,awlandula bišni ɲuče
+v2_00559,INE,False,False,1.272,amaskadula,bu moskvaduk
+v2_00560,INE,False,False,2.112,bi tamčatkala,bi kamčatkala
+v2_00561,INE,False,False,1.711,bi anawgaj dula,bi anawgajdula
+v2_00562,INE,False,False,2.484,bi bidim anaw gaju,bi bidǯim anawgajdu
+v2_00563,INE,False,False,1.526,noŋən ele bišin,noŋan ele bišin
+v2_00564,INE,False,False,4.836,min dibliwu iotten šaladilnikla,min ǯiblewu ilitten holodil'nikla
+v2_00565,INE,False,False,5.302,kuŋal tačiə ešennəttətən bejikelbə ɲan,kuŋal tačinnon ošenni tittən beikelbə nan
+v2_00566,INE,False,False,4.34,min ŋinəwu uvapten analgajdula,min ŋin ulaptin anawgajdula
+v2_00567,INE,False,False,3.494,ŋiniwu lapten tulle,min ŋin ulaptin tulle
+v2_00568,INE,False,False,3.002,tobor manwu rele,tobor muŋgurəle
+v2_00569,INE,False,False,1.76,tolbar turkiw,tobor turkirala
+v2_00570,INE,False,False,4.181,tobor tikrin imənnula,tobor tikrin imənnəla
+v2_00571,INE,False,False,2.542,tobor emənnuwa dəwčin,tobor imənnəla dəščin
+v2_00572,INE,False,False,2.317,ǯeblile bišni tak,ǯiblile bišni tak
+v2_00573,INE,False,False,3.241,mu dulila bišni olla,mu dolila bišni olla
+v2_00574,INE,False,True,3.225,okatla bišni ola,okatla bišni olla
+v2_00575,INE,False,False,3.585,bi dəwčiddem imennula,bi dəščiddim imənnəla
+v2_00576,INE,False,False,4.328,noŋan dəščidden imennula,noŋan dəščiddin imənnəla
+v2_00577,INE,False,False,4.566,bu ǯuriur dəščiddəp imennu,bu ǯuriǯur dəščiddip imənnəla
+v2_00578,INE,False,False,1.016,orli,urli
+v2_00579,INE,False,False,1.556,bu ilanəč,bu ilənəč
+v2_00580,INE,False,False,1.55,bu ilnaǯur,bu ilnəǯur
+v2_00581,INE,False,False,1.78,gali uldəwu,gali untəw
+v2_00582,INE,False,False,0.958,edikko,eǯi kolla
+v2_00583,INE,False,False,1.857,kimana emŋenni,timəna emŋenni
+v2_00584,INE,False,False,3.061,pimena minteki emŋedni,timəna minteki emŋenni
+v2_00585,INE,False,False,2.037,aič uredlilli,ai č uridlille
+v2_00586,INE,False,False,2.563,aič otaran biden,ai č ottaran bidden
+v2_00587,INE,False,False,1.619,čaš orger,čaš urger
+v2_00588,INE,False,False,1.912,čaš ikedli,čaš ikedli
+v2_00589,INE,False,False,2.04,čašk oplečidger,čaš koplečitger
+v2_00590,INE,False,False,1.979,ai otaran bidej,aje ottaran biden
+v2_00591,INE,False,False,2.402,čaš emedlili aič,čaš emədlille aič
+v2_00592,INE,False,False,2.262,abgar bidlillin,abgar bidlille
+v2_00593,INE,False,False,1.736,bidli amgarəč,bidli abgarəč
+v2_00594,INE,False,False,1.619,awgar bi genni,abgar bidŋenni
+v2_00595,INE,False,False,2.663,bi awgar biddej nəkrəm,bi abgar biddej nəkrəm
+v2_00596,INE,False,False,1.751,jawtala nekeddiš,jaw tala nəkəddəš
+v2_00597,INE,False,False,1.05,urli tartak,urli tartəki
+v2_00598,INE,False,False,1.496,urli toleški,urli toleški
+v2_00599,INE,False,False,0.855,tulin,tulli
+v2_00600,INE,False,False,1.478,urli čaški,urli čaški
+v2_00601,INE,False,False,1.38,urǯi tuli,urdim tulli
+v2_00602,INE,False,False,1.848,i urli toleški,i urli tuleški
+v2_00603,INE,False,False,4.668,tiw urdəkəš toleški bi aŋaneddiwu,i urdəkəš tuleški bi aŋaniddiwu
+v2_00604,INE,False,False,2.46,i timana urdinni doleški,i timəna urǯinnə tuleški
+v2_00605,INE,False,False,2.072,temena biddini torulle,timəna biǯinne tulle
+v2_00606,INE,False,False,2.414,imena i urdinni toleška,timəna i urŋenni tuleški
+v2_00607,INE,False,False,1.196,urlilli,urlille
+v2_00608,INE,False,False,1.095,urǯiš,urǯiš
+v2_00609,INE,False,False,1.136,urŋešin,urŋešen
+v2_00610,INE,False,False,6.237,i timena urdinni kojetnaǯ ojnaǯiš oram,i timəna urǯinne koetneǯiš oraw
+v2_00611,INE,False,False,1.189,əwəškim nej,əwuški əmne
+v2_00612,INE,False,False,1.77,kojetle aməški,koetli aməški
+v2_00613,INE,False,False,0.988,ɲunčiriwu,ɲončeri
+v2_00614,INE,False,False,2.363,oron ɲunčašnin,oran ɲončešni
+v2_00615,INE,False,False,1.359,oron ɲončarin,oran ɲončerən
+v2_00616,INE,False,True,1.147,ɲul gišli,ɲulgešli
+v2_00617,INE,False,False,1.395,ɲulgadli,ɲulgedli
+v2_00618,INE,False,False,1.414,ɲulgiddali,ɲulgegreli
+v2_00619,INE,False,False,4.706,ɲulgadli titel erečinni,ɲulgedli titel urečinne
+v2_00620,INE,False,False,2.778,iǯi kolla upsim,eǯi kolle uksimu
+v2_00621,INE,False,False,2.974,eǯi tebewkiw kolwa,eǯi tebekiw kolle
+v2_00622,INE,False,False,1.894,inəken kolla,ineken kolle
+v2_00623,INE,False,False,1.659,enəken urrir,ineken urre
+v2_00624,INE,False,False,1.819,eniken kolarəw,ineken kollərə
+v2_00625,INE,False,False,1.079,onŋunǯip,on gundip
+v2_00626,INE,False,False,3.496,anton ewrin orekčenduk,anton ewrin urekčenduk
+v2_00627,INE,False,False,3.309,kuŋa urin ǯutkinəč upkučetki,kuŋa urrin ǯutkinuč upkučetki
+v2_00628,INE,False,True,4.718,noŋan urrin toŋergič ǯutki dutki,noŋan urrin toŋergič ǯutkii
+v2_00629,INE,False,False,2.012,l'oša tekren təgen nejduk,l'oša tikrin tegenmejduk
+v2_00630,INE,False,False,4.015,ekele uidde noŋan tala nedin ulləw,ekele ujudden noŋan tala neri ulliv
+v2_00631,INE,False,False,4.446,noŋan ɲurin toleški nan ŋinəw debleken,noŋan ɲorin tolleški nan ŋinu deblikan
+v2_00632,INE,False,False,2.912,nan dibləw borin ŋindu,nan deblu borin ŋindu
+v2_00633,INE,False,True,2.451,minetikenin beidu,ŋin etikenin bejduk
+v2_00634,INE,False,False,3.602,bu ittiwun anin bejlagduk,bu ittiwun anin builagduk
+v2_00635,INE,False,False,0.923,etewerin,etewrin
+v2_00636,INE,False,False,2.475,mindu ekmu ejtegrin,mindu ekmu etewrin
+v2_00637,INE,False,False,3.505,omkeken bišin temin noŋan omken,omkeken bišin temi noŋan omken
+v2_00638,INE,False,False,4.16,noŋman itte nomke ie,noŋman ittin omken
+v2_00639,INE,False,False,3.846,oŋken gowerin noŋantəkin,omken gowrin noŋantekin
+v2_00640,INE,False,False,5.596,bujla ešudden čolbaɲa noŋan gut,bujla išuddən čalbaɲa noŋan gud
+v2_00641,INE,False,False,2.804,erew čolbaɲak ittin omke,erew čalbaɲaw ittin omken
+v2_00642,INE,False,False,2.443,bojla erin təwtə,bujla irrin tewtə
+v2_00643,INE,False,False,3.385,erew təwtəw ittin ɲarikan,erew təwtəw ittin ɲarikan
+v2_00644,INE,False,False,9.244,erek awan anannən oroč ataraw anannin čejčewa,erek awan aŋannin oroč a tarak aŋannin čajčiba
+v2_00645,INE,False,False,4.165,erew ǯiblin oletten oroč,erew ǯiblin olettin oroč
+v2_00646,INE,False,False,2.773,tarak čolbane aič ičun,tarak čalbaɲa aič ičun
+v2_00647,INE,False,False,2.724,bi ečiwu ittəč olbana,bi eččiwu ittə čolbaɲa
+v2_00648,INE,False,False,3.183,nan taraw čolbaɲaw aečittim,nan taraw čalbaɲaw ai ittəm
+v2_00649,INE,False,False,4.101,təknan aič doldərəm okat,tik nan ai dolderəm okat
+v2_00650,INE,False,False,3.08,min gebleŋu ejdu ǯiptəten,min dibleŋu eidu diptətən
+v2_00651,INE,False,True,2.079,korotu enewellen,koratu enewellin
+v2_00652,INE,False,False,5.176,doldariš pal'ina korotan eniwellin,dolderiš polina koratən enewellin
+v2_00653,INE,False,False,3.615,pal'inala korotan enewellen,polinala koratən enewellin
+v2_00654,INE,False,False,2.704,minni koŋaŋu neriten,minŋi kuŋaŋu neiritən
+v2_00655,INE,False,False,2.914,minŋi koŋaŋu jamiwuč neriten,minŋi kuŋaŋu jamiwuč neiritən
+v2_00656,INE,False,False,2.593,min kuŋaŋu neiwrin,min kuŋaŋu neiwrin
+v2_00657,INE,False,True,2.612,min kuŋaw eškariten,min kuŋaw eškeritən
+v2_00658,INE,False,False,2.423,noŋman eškeweritin,noŋman eškeritən
+v2_00659,INE,False,False,3.604,kuŋaw eškerewriten,kuŋaw eškeriwritən
+v2_00660,INE,False,False,2.138,min ŋirkam kalabarin,minŋi irkamu kawarrin
+v2_00661,INE,False,False,3.263,mi mirkamu kawakrin,min irkamu kawakrin
+v2_00662,INE,False,False,1.811,min irkam kawagrin,min irkamu kawawrin
+v2_00663,INE,False,True,1.558,kubekew tewli,kubekəw tewli
+v2_00664,INE,False,False,2.375,girkawatnadip noŋo,girkawatnaǯip nogdak
+v2_00665,INE,False,True,2.724,bi ešem ašadiši bi tekčene,bi ešəm maša biši bi tekčene
+v2_00666,INE,False,False,2.078,erek iak maša bišin,erek iak maša bišin
+v2_00667,INE,False,False,3.271,erek iak maša bišen erek tekčene,erek iak maša bišin erek tekčene
+v2_00668,INE,False,False,1.919,minŋi ačča murən,minŋi ačča murən
+v2_00669,INE,False,False,2.514,minŋi binni muran,minŋi binni murən
+v2_00670,INE,False,True,2.883,minŋi binni muri,minŋi binni murəl
+v2_00671,INE,False,True,1.598,minŋi mural binni,minŋi murəl binni
+v2_00672,INE,False,True,1.816,minŋi mural bišni,minŋi murəl bišni
+v2_00673,INE,False,False,2.506,min ǯur mural biš,min ǯur murəl biš
+v2_00674,INE,False,False,1.741,ešni nod biše,ešni nod bišə
+v2_00675,INE,False,False,2.491,ajawrin mergeča šatkan,ajawrin mergeč ašatkan
+v2_00676,INE,False,False,1.874,mindu jak dawla,mindu iak dallə
+v2_00677,INE,False,False,1.52,mindu ešni dal,mindu ešni dallə
+v2_00678,INE,False,False,1.957,ŋindu ešni dalla biše,mindu ešni dallə bišə
+v2_00679,INE,False,False,1.919,jak bi girdə bišəm,iak bi kirdi bišəm
+v2_00680,INE,False,False,1.977,bi jakkirdə bišem,bi iak kirdi bišəm
+v2_00681,INE,False,False,3.118,erek ešni min udǯim pišli,erek ešni min uǯin bišni
+v2_00682,INE,False,False,2.745,erek ešni minudi,erek ešni min uǯin
+v2_00683,INE,False,False,3.123,ešni biečiwu tala biši,ešni bi ečiwu tala bišə
+v2_00684,INE,False,False,3.651,ŋan ešnitən ŋan anŋən biši,mindu ešni tunŋan anŋan bišə
+v2_00685,INE,False,False,3.309,mindu ǯormer anŋannən,mindu ǯor mar anŋanən
+v2_00686,INE,False,False,2.677,tarakiak utkadu əmnin,tarak iakutskaduk emnin
+v2_00687,INE,False,False,4.361,i če noŋan emnin maskladuk,ečə noŋan emnin moskvaduk
+v2_00688,INE,False,False,2.207,ittiwu oje irkarbəw,ittiwu oja irkarbəw
+v2_00689,INE,False,False,1.493,barəm gimtə,barəm ǯiptə
+v2_00690,INE,False,False,1.855,meni uwəški,menei uwuški
+v2_00691,INE,False,False,0.891,ekmu,ekmu
+v2_00692,INE,False,True,0.735,ekken,ekən
+v2_00693,INE,False,False,0.755,akmu,akmu
+v2_00694,INE,False,True,0.702,akən,akən
+v2_00695,INE,False,False,1.256,udəndidən,udənǯidən
+v2_00696,INE,False,False,2.041,i mel dədim,imənǯidən
+v2_00697,INE,False,False,0.741,onnə,unŋə
+v2_00698,INE,False,False,0.691,eden,edən
+v2_00699,INE,False,False,1.224,təkɲuldan,tik nulten
+v2_00700,INE,False,False,1.317,ultedden,ɲulteddən
+v2_00701,INE,False,False,3.184,tik aje i neŋnin,tik aje ineŋin
+v2_00702,INE,False,False,0.443,uke,uke
+v2_00703,INE,False,False,1.957,pik ilŋeɲe,tik iŋine
+v2_00704,INE,False,False,1.185,ukukere,ukukeee
+v2_00705,INE,False,False,1.137,tanmarin,tanmari
+v2_00706,INE,False,False,3.165,bakčinaǯipp ile təəčidǯi,bakčinaǯip ile təgəčidǯip
+v2_00707,INE,False,False,2.218,ok urdičan akdajtaki,ok urǯiš anawgajteki
+v2_00708,INE,False,False,1.735,aɲaw gaikla,anawgajkla
+v2_00709,INE,False,False,0.732,nerte,ɲefte
+v2_00710,INE,False,False,1.563,beile terkiten,bejkeken
+v2_00711,INE,False,False,4.245,atikalbarinnan untiwodej,atikalbərin nan untə odən
+v2_00712,KEP,False,False,1.669,imənŋə ɲelin,imanna nenin
+v2_00713,KEP,False,False,1.037,apkurin,apkurin
+v2_00714,KEP,False,False,2.577,bi iŋiməllim ǯuski orgar,bi iŋemelliwu ǯutki urgər
+v2_00715,KEP,False,False,1.767,bej oronni bəriptən,bej oroŋi beriptin
+v2_00716,KEP,False,False,1.992,noŋan bəriwurin orolbi,noŋan beriwrin orolbi
+v2_00717,KEP,False,False,3.054,oroč oroldə bəriwurin,oroč orolbi beriwrin
+v2_00718,KEP,False,False,1.94,ašiwurən enəllin,aši urin enellin
+v2_00719,KEP,True,False,0.977,eŋelewrin,enelewrin
+v2_00720,KEP,False,False,3.12,erek awundu kuŋa aŋannin,erek avandu kuŋa aŋannin
+v2_00721,KEP,False,False,2.052,erek awu maŋannənu kuŋa,erek avam aŋannin kuŋa
+v2_00722,KEP,False,False,3.96,erek kuŋa ukal ebden temi taŋnaddən,erek kuŋa ukel egden temi taŋnaddən
+v2_00723,KEP,False,False,2.872,taŋaǯattu erekuŋ,taŋaǯaktu erek kuŋa
+v2_00724,KEP,False,False,3.731,noŋərtan noŋman gowritenan tenin ullin,noŋartən noŋman gowritən nan temi eŋullin
+v2_00725,KEP,False,False,2.662,kuŋa ŋinmi tolaskniwurin,kuŋa ŋinnunli tolaški ɲurin
+v2_00726,KEP,False,False,2.444,erek ornač iwrin kačikanu,erek oron ičiwrin kačkandu
+v2_00727,KEP,False,False,1.444,bejabeddən,bej ebeddən
+v2_00728,KEP,False,False,1.876,noŋən noŋman epkenin,noŋan noŋman epkenin
+v2_00729,KEP,False,False,3.43,anton magazin təkuri nanimun olawurin,anton magazintək urrin ɲan elgele imannaləwrin
+v2_00730,KEP,False,False,1.715,elgləw timunala,elgele imannaləwrin
+v2_00731,KEP,False,False,1.097,aikawda,aikagdə
+v2_00732,KEP,False,False,2.63,anton dula kagdaj munudant,antondula aikagdə mun udanət
+v2_00733,KEP,False,False,1.047,tewlidaduu,təwliǯak
+v2_00734,KEP,False,False,1.539,tewlašsiten,təwlašiten
+v2_00735,KEP,False,False,1.683,tewledde,təwliddə
+v2_00736,KEP,False,False,2.655,erek ajawnu ulniddaji,erek ajawrən ulneddaje
+v2_00737,KEP,False,False,3.619,bi iriwu bujlaliw nandulawriwu,bi irriwu bujla nan udalawriwu
+v2_00738,KEP,False,False,1.102,bugunnən,bugannin
+v2_00739,KEP,False,False,1.443,udanəč oloptəwu,udanəč ulaptiwu
+v2_00740,KEP,False,False,1.542,ilkanudawawritən,ilkan udalawriten
+v2_00741,KEP,False,False,3.164,kala udendiddən eleš ɲultən,tala udanǯidən eleš ɲulten
+v2_00742,KEP,False,False,3.936,ereli bodandiddən mindule nultən,erele udanǯidən mindu ɲulten
+v2_00743,KEP,False,False,1.658,baj kičiddən,baikəčəddən
+v2_00744,KEP,False,False,1.397,bai owariwu,bailəwriwu
+v2_00745,KEP,False,False,3.28,noŋan nobatə temiger burut ɲobaŋ,noŋan ɲobati temi gurburitən ɲobaŋa
+v2_00746,KEP,False,False,1.662,kačikan tulask ɲuri,kačikan toleški ɲurin
+v2_00747,KEP,False,False,2.432,čeleden ičuri odin,nan čeledi ičuri odin
+v2_00748,KEP,False,False,1.299,noŋman gowriten,noŋman gowritən
+v2_00749,KEP,False,True,2.424,min kačiŋukamu bəriptən,min kačikamu beriptən
+v2_00750,KEP,False,False,2.453,bi kačkami bəriwuriwu,bi kačkami beriwriwu
+v2_00751,KEP,False,False,1.98,bi noŋman gelnariwu,bi noŋman gelenariwu
+v2_00752,KEP,False,False,3.943,bujlaušen čalba noŋan ilken gudu egden,bujla išun čalban noŋan ilkan gude egden
+v2_00753,KEP,False,False,3.879,čalbantəki ŋilniwuna kuličandučiwrin,čalbantki ŋənniwu nan kuličandu ičiwriwu
+v2_00754,KEP,True,False,2.337,bi gurči unelewrin,bi korati enelewriwu
+v2_00755,KEP,False,False,3.205,boldurəš pal'ina orčanni bəriptən,dolderiš polina orčaŋi beriptən
+v2_00756,KEP,False,False,2.201,pal'ina awmannašakriten,polina awmu našakritən
+v2_00757,KEP,False,False,0.766,oloptu,olaptiwu
+v2_00758,KEP,False,False,1.019,abdulli,abdalliwu
+v2_00759,KEP,False,False,1.484,abdalawriwun,abdalawriwun
+v2_00760,KEP,False,False,2.158,ŋindu tarakčawan eječičun,mindu tarak čalban aič ičun
+v2_00761,KEP,False,False,3.023,tikerew okatejəč idoldəwattəm,tik erew okatu aič doldewattəm
+v2_00762,KEP,False,False,1.027,bowriwu,dibuwriwu
+v2_00763,KEP,False,False,3.134,kuŋal čerew dipliw o mannətən,kuŋal čelew deplu mannitən
+v2_00764,KEP,False,False,1.729,tikaǯiplin odəw,tik ač dipliŋu odəwu
+v2_00765,KEP,False,False,2.255,irkam kigəlliten,irkam kiŋəllitən
+v2_00766,KEP,False,False,1.668,kilekritən,irkam kiŋəkritən
+v2_00767,KEP,False,False,1.055,kingunukn,kiŋenukenin
+v2_00768,KEP,False,False,1.158,kingəlewuriš,kiŋeliwriš
+v2_00769,KEP,False,False,0.978,kobalnən,kobalnən
+v2_00770,KEP,False,False,2.113,baklə tokatla girkwatəten,nakat okatli girkawattən
+v2_00771,KEP,False,False,0.986,kaowrin,kawawrin
+v2_00772,KEP,False,False,1.123,awun ukanən,kawanukanin
+v2_00773,KEP,False,False,2.832,miladu nan əšsen kawallaa niuttiš,minadu nan išin kawallən jadmi utteš
+v2_00774,KEP,False,False,1.057,kawalawrin,kawalawrin
+v2_00775,KEP,False,False,3.981,tik irkanač isodən kawaku,tik irkan ač iši odin kawaku
+v2_00776,KEP,False,False,2.25,kuličan utunilu kawattən,kuličan utuniləwkawattən
+v2_00777,KEP,False,False,1.951,ašatkan dəwunŋit takrən,ašatkan dewunŋitu čakrin
+v2_00778,KEP,False,False,2.281,tarawča obam seloǯuk aič iču,tarak čalban seloduk aič ičun
+v2_00779,KEP,False,True,2.017,palinar kanəki ballin,polina irkanni kibarrin
+v2_00780,KEP,True,False,2.747,bi girkami kabalabrin,bi irkami kawalawriwu
+v2_00781,KEP,False,False,1.802,kubku oŋatan kawarrin,kubek oŋatən kawarrin
+v2_00782,KEP,False,False,2.272,kuŋaŋi newriwu,kuŋaŋi nejiwriwu
+v2_00783,KEP,False,False,2.268,erek i urte tulutten orodtiš,erek jurta tuluttən orattič
+v2_00784,KEP,False,False,4.642,terek ašatkan iuriten orodtəč ilčattan,tarak ašatka ɲuriten orattič ilčattən
+v2_00785,KEP,False,False,0.582,neskki,našaku
+v2_00786,KEP,False,False,2.021,bi buduli eŋbelewuriwu,bi budeli iŋemeliwriwu
+v2_00787,KEP,False,False,2.339,min budulelbu ɲamallitən,min budeləlbu ɲamallitən
+v2_00788,KEP,False,False,1.879,min buduli ɲamallin,min budelu ɲamallin
+v2_00789,KEP,False,False,1.215,ŋeturedden,etereddən
+v2_00790,KEP,False,False,0.993,təwurin,tewurin
+v2_00791,KEP,True,True,2.04,bi awmi dornuriwu,bi awmi ǯormiwriwu
+v2_00792,KEP,False,False,1.59,min awmu oirin,min awmu ujrən
+v2_00793,KEP,False,True,2.754,min toŋə iwrin,min togu iwrin
+v2_00794,KEP,False,False,0.564,iɲduk,induk
+v2_00795,KEP,False,False,1.8,bi kuŋa ulešem kanidde,kuŋaw uklešemkanǯiddəm
+v2_00796,KEP,False,False,2.799,bi išušta duler bujuwriwu,bi ičuštə gurgew boriwriwu
+v2_00797,KEP,False,False,2.142,mindu gurgawurg boriten,mindu urgew gurgew buritən
+v2_00798,KEP,False,False,2.873,elekke min togi uwrin,eleke min toŋi iwuwrin
+v2_00799,KEP,False,False,2.27,elikka toŋi uwrin,erek elekke togi iwuwrin
+v2_00800,KEP,False,True,2.03,bi kuŋaw uruken utuleski,bi kuŋaw urukaniwu toleški
+v2_00801,KEP,False,False,1.108,inəšniwu,inəšniwu
+v2_00802,KEP,False,False,1.567,ulask ɲowkaniwu,toleški ɲowkaniwu
+v2_00803,KEP,False,False,3.1,bi əlgešɲu menun ŋinu,bi elgešniwu mennun ŋinu
+v2_00804,KEP,True,False,2.092,bi nŋimi boduriwu,bi ŋini boduriwu
+v2_00805,KEP,False,False,1.658,ŋiləgəlgeriwu,ŋini elgeriwu
+v2_00806,KEP,False,False,1.814,bi emuriwu dutk ŋinə,bi emuriwu ǯutki ŋini
+v2_00807,KEP,False,False,0.982,əmŋennəč,emuŋanni
+v2_00808,KEP,False,False,1.098,bodudan,bodudan
+v2_00809,KEP,False,False,1.289,ujušemkaniwu,ujəšəmkaniwu
+v2_00810,KEP,True,True,3.334,bi tikukaniwu tikukaniwu kuŋaw,bi tikukaniwu kuŋaw
+v2_00811,KEP,False,False,1.471,noŋən təkukanin,noŋan tikukanin
+v2_00812,KEP,False,False,1.659,noŋan təkəwrin,noŋan tikewrin
+v2_00813,KEP,False,False,2.132,ninə ulurin kobalam,ŋin ulurin kobalam
+v2_00814,KEP,False,False,1.406,ŋinu buunukalin,ŋinu buunukanin
+v2_00815,KEP,False,False,0.803,təgdtəm,təgəttəp
+v2_00816,KEP,False,False,0.882,təwrin,təgurin
+v2_00817,KEP,False,False,0.927,təwuddən,təguddən
+v2_00818,KEP,False,False,1.122,aboroddan,ɲabarəddən
+v2_00819,KEP,False,False,2.474,ŋin ŋel ukenen čukačarm,ŋinu ŋelukanin čukačarbu
+v2_00820,KEP,False,False,2.208,bi kumakač ǯukanniwu ŋini,bi kumakačiǯukanniwu ŋini
+v2_00821,KEP,False,False,2.558,murmi ilabriwu,murəmi ilawriwu
+v2_00822,KEP,False,False,2.517,babuš kulgimerin debdinni,babuška ulgimirin ǯebǯinni
+v2_00823,KEP,False,False,3.404,maksim gərbəttən mərgəč bišni,maksim gerbuten men mergəč bišni
+v2_00824,KEP,False,False,2.52,tarəǯit ǯawriwu orom,tarədit ǯawriwu orom
+v2_00825,KEP,False,False,2.008,bi awačan dipkaniwu,bi awajəčanǯi epkaniwu
+v2_00826,KEP,False,False,1.126,umeniluk,uməɲiluk
+v2_00827,KEP,False,False,3.377,bu gulduriwur buški ordawər,bu guldariwun bujuški urdawər
+v2_00828,KEP,True,True,1.861,bi ananniwu awam,bi aŋanniwu awam
+v2_00829,KEP,False,False,0.927,isariwu,nišariwu
+v2_00830,KEP,True,False,2.391,erew ni orem,erew ŋi orin
+v2_00831,KEP,False,False,1.225,erek iakǯi,erek jak bi
+v2_00832,KEP,False,False,3.217,erek untəč owrin,erek unteč owrin
+v2_00833,KEP,False,False,1.142,narta orin,nartaw orin
+v2_00834,KEP,True,True,1.812,bi sakur taknən amurin,bi čakaru taknun amuwriwu
+v2_00835,KEP,False,False,1.318,ǯugnen,ǯugenon
+v2_00836,KEP,False,False,3.535,asloladaki enodden,sodaki ednotten
+v2_00837,KEP,False,False,4.904,min kuŋaŋədu tanadakla erimkaw buliten,min kuŋaŋude taŋaǯakle erimkem gunnitən
+v2_00838,KEP,False,False,2.602,min kuŋanu erimkaw ičukaniten,min kuŋaŋu erimkem ičukanitən
+v2_00839,KEP,False,False,1.554,bi menken taŋniš,i menken taŋniš
+v2_00840,KEP,False,False,4.175,akmu bəllin mindu akmu bəllin,ešni mindu akmu bəllin
+v2_00841,KEP,False,False,3.443,bi upkučin ŋedu irkabriwu,bi upkučimŋedu irkawriwu
+v2_00842,KEP,False,False,1.64,mindula olla nadin,mindula ollə nadin
+v2_00843,KEP,False,False,2.28,bi ulikidu nawrin,bi ulikidu nawriwu
+v2_00844,KEP,False,False,3.531,taɲa upkučidden gorodtəw,tanja upkučiddən orottiw
+v2_00845,KEP,False,False,1.795,bi upkučiddem munu,bi upkučiddəm unu
+v2_00846,KEP,False,False,1.637,urkəw ɲepkuptən,urkəw nipkuptən
+v2_00847,KEP,False,False,1.857,tik urken epkutden,tik urkə nipkuttən
+v2_00848,KEP,False,False,2.979,ɲadu tačkan ujutčawu mow,jadu tačikan ujutčaw muw
+v2_00849,KEP,False,False,1.418,mu uidden,mu ujəddən
+v2_00850,KEP,False,False,2.103,čawaniwu egtuw,kewaniwu igtiw
+v2_00851,KEP,False,False,2.999,tikəwtə tew ančin,tik igti kewamčin
+v2_00852,KEP,False,False,3.384,bi kamakriwu wetkal iwtəw,bi kawakriwu wetkaw iktiw
+v2_00853,KEP,False,False,3.12,urbekəlbun nukučiddə gerowkala,urbakalbun nokučiddə berovkala
+v2_00854,KEP,False,False,2.061,taɲa olgəčiddən,tanja olgičiddin
+v2_00855,KEP,False,False,1.899,urbakəlbun olgəddə,urbakalbun olgəddə
+v2_00856,KEP,False,False,1.619,urbəkəw təkriten,urbakal tikriten
+v2_00857,KEP,False,False,3.583,ti kuliwkanəwun ulekseru,tikulukaniwun alekseju
+v2_00858,KEP,False,False,2.49,udan tikluw kanin min,udan tikulukanin minu
+v2_00859,KEP,False,False,2.48,mindu eŋundə,mindu eŋundi
+v2_00860,KEP,False,False,2.881,bi ŋellem oleksejiw,bi ŋelləm alekseju
+v2_00861,KEP,False,False,1.836,taɲawr solukanin,tanjaw olukanin
+v2_00862,KEP,True,False,1.417,bi dəkniwu,bi dikniwu
+v2_00863,KEP,False,False,3.821,bu čelidur dəknwuektiwnerdulen,bu čeleǯur dikniwun ektəwun erdelen
+v2_00864,KEP,False,False,2.159,bi enin imkaniwu tanaw,bi ininəmkaniwu tanjaw
+v2_00865,KEP,False,False,1.979,taɲa iləmkanin minu,tanja ininəmkanin minu
+v2_00866,KEP,False,False,2.77,bi enileddem taɲaj nineddən,bi ininəddəm tanja ininəddən
+v2_00867,KEP,False,False,3.043,lora tikkanən ektəwun,l'oša tikukanin ektəwum
+v2_00868,KEP,False,False,2.061,b ektəwun kumerkinni,iktiwun kumərkinin
+v2_00869,KEP,False,False,2.039,tikəktəwun kumərgittən,tik ektəwun kumərkittən
+v2_00870,KEP,False,False,1.498,kumər kiptə,kumərkiptə
+v2_00871,KEP,False,False,1.553,bi təgəčiddəm,bi təgəčiddəm
+v2_00872,KEP,False,False,8.466,bi tu təwkoniwu kuŋaw oje stolzabtəgənmejle,bi təgukaniwu kuŋaw təgənmajle
+v2_00873,KEP,False,False,1.407,min təgəč laku,min təgəčiǯaku
+v2_00874,KEP,False,False,2.695,əgrn təgril təgəčiddən,kuŋa təgrin təgəčiddən
+v2_00875,KEP,False,False,1.396,bi debəddəm,bi dibuddəm
+v2_00876,KEP,False,False,1.487,bi ŋina ulečiddem,bi ŋinu ulečəddəm
+v2_00877,KEP,False,False,2.862,ŋina dəbəddən ollaw,ŋin dibuddən ollaw
+v2_00878,KEP,False,False,1.834,koŋčal ǯebəddə minu,kuličar dibuddə minu
+v2_00879,KEP,False,False,2.297,bi mariwu kulučam,bi mariwu kuličam
+v2_00880,KEP,False,False,1.559,kulučan kokerin,kuličan kokerin
+v2_00881,KEP,False,False,2.902,bej ɲomarin biušem aru jami,bej ɲomerin bi ešəm arər jami
+v2_00882,KEP,False,False,2.694,bi ittem ukaabu sukataritti min,bi ittəm čukačarbu čukačar ittə minu
+v2_00883,KEP,False,False,2.139,muran oŋkaddən,muran oŋkaddən
+v2_00884,KEP,False,False,0.756,ilattan,iləttən
+v2_00885,KEP,False,False,1.646,ŋinattə,ninettən
+v2_00886,KEP,False,False,0.707,ninariwu,nineriwu
+v2_00887,KEP,False,False,0.927,naddəwu,neddiwu
+v2_00888,KEP,False,False,1.309,naš iš əmniwu,našašəmniwu
+v2_00889,KEP,False,False,1.894,mindu borut ollaw gunəč,mindu ollaw buriten
+v2_00890,KEP,False,False,4.294,bi umkrəwu kubektuk mu,bi uŋkeriwu kubektuk muw
+v2_00891,KEP,False,False,2.009,atikamu čakrən oilli,atikamu čakrin ojalbə
+v2_00892,KEP,False,False,3.364,minduk čeliwon alikalbu dariten,minduk čelewen alikalbu ǯajritən
+v2_00893,KEP,False,False,2.212,bi dəkliwu ǯalduki,bi dikniwu ǯaldukə
+v2_00894,KEP,False,False,1.727,ǯabu dəknitən,ǯalbu diknitən
+v2_00895,KEP,False,False,2.022,oilbu ǯaereten minduk,ojəlbə ǯajritən minduk
+v2_00896,KEP,False,False,2.028,kobalandu bi bodawriwu,kobalandu bi bodewriwu
+v2_00897,KEP,False,False,1.497,bi guniwniwu,bi gunemniwu
+v2_00898,KEP,False,False,1.523,bi guniw toraw,bi gunewniwu torem
+v2_00899,KEP,False,False,0.862,apkurin,akurin
+v2_00900,KEP,False,False,0.822,arurin,arrin
+v2_00901,KEP,False,False,1.718,noŋan ŋənnə ǯukla,noŋan ŋennin ǯuklə
+v2_00902,KEP,False,False,1.609,noŋan emnin duklaw,noŋan emnin ǯuklə
+v2_00903,KEP,False,False,0.714,keššin,iššin
+v2_00904,KEP,False,False,1.006,iukamnŋi,irukanin
+v2_00905,KEP,False,False,0.922,diščin,iščin
+v2_00906,KEP,False,False,1.189,ɲamniddun,ɲamniddəm
+v2_00907,KEP,False,False,1.077,tušurin,tušurin
+v2_00908,KEP,False,False,1.236,ɲoŋčiddenu,ɲomčiddən
+v2_00909,KEP,False,False,1.099,tušukanə,tušukanin
+v2_00910,KEP,False,False,1.273,ulikawin,bulekegrin
+v2_00911,KEP,True,False,0.802,orlin,orrin
+v2_00912,KEP,False,False,1.619,trəbu orumkanən,ribaw orukanin
+v2_00913,KEP,False,False,0.822,ilbarin,gilbarin
+v2_00914,KEP,False,False,0.923,dəbgəlli,dibgellin
+v2_00915,KEP,False,False,0.768,nawkanən,nawkanin
+v2_00916,KEP,False,False,1.134,bi gujumnu,bi gujumniwu
+v2_00917,KEP,False,False,1.088,ɲoča olgarin,ɲočə olgarin
+v2_00918,KEP,False,False,1.873,noŋən bočuwrin ɲočaŋ,noŋan bučuwrin ɲočəŋi
+v2_00919,KEP,False,False,0.902,čelduwri,dildawriwu
+v2_00920,KEP,False,False,1.48,bi duriwriwu nali,bi durəwriwu ŋali
+v2_00921,KEP,False,False,1.249,balgačiddem,dalgačiddəm
+v2_00922,KEP,False,False,1.437,daldukamiwu,dalgukaniwu
+v2_00923,KEP,False,False,0.926,balgawuriwu,dalgawriwu
+v2_00924,KEP,False,False,0.915,tarkari,arkariwu
+v2_00925,KEP,False,False,1.315,tow burillin,tog durəllin
+v2_00926,KEP,False,False,1.548,bi bulriwu tolu,bi guluriwu towu
+v2_00927,KEP,False,False,1.278,maltəriwu,maltariwu
+v2_00928,KEP,False,False,1.136,malturiw,malturiwu
+v2_00929,KEP,False,False,1.252,əkkeriwu,erkeriwu
+v2_00930,KEP,False,False,1.007,učiddun,učiddəm
+v2_00931,KEP,False,False,1.329,toməddəm nitku,toməddəm nitku
+v2_00932,KEP,False,False,2.146,immi alačiddən,bi aričiddəm
+v2_00933,KEP,False,False,1.575,minu ašukanitun,minu ašukanitən
+v2_00934,KEP,False,False,1.113,aša oburiw,ašalawriwu
+v2_00935,KEP,False,False,0.874,awšiklan,ašukanəm
+v2_00936,KEP,False,False,1.518,birim kačiddem,bi imkačiddəm
+v2_00937,KEP,False,False,1.22,bi imkkaniw,bi imkaniwu
+v2_00938,KEP,False,False,1.089,bi geleteddu,bi geletəddəm
+v2_00939,KEP,False,False,1.309,ojal tərəten,ojaltəritən
+v2_00940,KEP,False,False,1.083,naduriwu,bi ɲaduriwu
+v2_00941,KEP,False,False,1.82,bi təšəddem bokətu,bi tešeddəm bokatu
+v2_00942,KEP,False,False,1.901,i urtaw imənnə školarin,jurtaw imannəč kulərin
+v2_00943,KEP,False,False,1.078,uŋi maptən,imaptin
+v2_00944,KEP,False,False,2.052,bi ajawrm ulləw deptəi,bi ajawrim ollaw diptə
+v2_00945,KEP,False,False,2.283,talliwrəm kolaləw debdei,dalliwrim kolaliw dibdə
+v2_00946,KEP,False,False,2.182,bi taniwu ušiw,bi tanniwu ušiw
+v2_00947,KEP,False,False,0.745,kantər,kaŋtara
+v2_00948,KEP,False,False,1.801,kantrač onariwu,kaŋtarač oneriwu
+v2_00949,KEP,False,False,1.833,noŋən tikkarin mo,noŋan tikukanin mow
+v2_00950,KEP,False,False,0.901,indarin,indarin
+v2_00951,KEP,False,False,1.581,elefon suralallin,telefon čoraləllin
+v2_00952,KEP,False,False,1.206,borgəšniwu,bargašniwu
+v2_00953,KEP,False,False,1.479,torašniwu,torešniwu
+v2_00954,KEP,False,False,1.413,dolbušəmniwu,dolbašəmniwu
+v2_00955,KEP,False,False,1.224,dolbowriŋur,dolbawriwu
+v2_00956,KEP,False,False,1.864,bi irotniwu ilčakaw,bi irešniwu ilčakaw
+v2_00957,KEP,False,False,0.944,iran urin,iranuriwu
+v2_00958,KEP,False,False,1.187,mo iruriwu,mow iruriwu
+v2_00959,KEP,False,False,1.517,ulariwu tukar,bi ulariwu tokaru
+v2_00960,KEP,False,False,2.159,moriwu moduk,oriwu moduk
+v2_00961,KEP,False,False,1.841,ovattem moduk,owattəm moduk
+v2_00962,KEP,False,False,2.06,očiǯottem moduk,očiǯottəm moduk
+v2_00963,KEP,False,False,1.541,ni aiš gurgawč,ŋi aič gurgewčin
+v2_00964,KEP,False,False,1.238,awdəwərin,agdəwrin
+v2_00965,KEP,False,False,1.266,araki orčaniw,araki arčaniwu
+v2_00966,KEP,False,False,1.779,aračam kani,arčamkaniwu
+v2_00967,KEP,False,False,3.09,bi ačamkaniwu antom,bi arčamkaniwu antom
+v2_00968,KEP,False,False,3.611,bi maratəki gunwə karčandan antom,bi marattaki guniwu arčandan antom
+v2_00969,KEP,False,False,2.421,arčandan arčimkaniw,arčandan arčimkaniwu
+v2_00970,KEP,False,False,5.053,bi maratu k elmettiwu orčamkandan antom,bi maratu kelmettəwu arčamkandan antom
+v2_00971,KEP,False,False,1.188,i ačamkani,i arčamkaniš
+v2_00972,KEP,False,False,2.343,noŋən ačamkanin,noŋan arčamkanin
+v2_00973,KEP,False,False,4.664,noŋan kalmatten ičukandakuddeniwnikani,noŋan kelmettən ičukandaku dnevnikami
+v2_00974,KEP,False,False,1.206,noŋan gunin,noŋan gunin
+v2_00975,KEP,False,False,1.16,ičukamkanin,ičukamkanin
+v2_00976,KEP,False,False,1.571,ešu bu gawatte,əšu bu gowattə
+v2_00977,KEP,False,False,4.671,arak ŋulaɲač aawlačimnə ešni,i erek ŋulaɲač awəlačinni ešni
+v2_00978,KEP,False,False,2.321,ešnimin kaw ŋuleɲa biši,ešni min awəmu ŋulaɲa bišə
+v2_00979,KEP,False,False,4.545,ak ešnə uleɲa biš awmu čulbaɲa,ešni ŋulaɲa biš awəmu čulbaɲa
+v2_00980,KEP,False,False,2.228,ak ŋuluɲawmu sulbaɲa,jak ŋulaɲa awəmu čulbaɲa
+v2_00981,KEP,False,False,3.682,noŋan jak əgni tarbə mərgəč,noŋan jak eŋi tarbə mərgəč
+v2_00982,KEP,False,False,3.254,tiniw ŋən əwəmčiš bi olamču,tiniwnun eməmčiš bi olamču
+v2_00983,KEP,False,False,2.941,emumčəšte bi olamču,eməmčiš bi olamču
+v2_00984,KEP,False,False,3.717,timina udənǯinnu tep awuškiu urrə,timina udanǯinnun etep awuškida urre
+v2_00985,KEP,False,False,3.421,i udalǯin nun timina tep awuški orri,udalǯinnun timina etep awuškida urre
+v2_00986,KEP,False,False,2.361,tili unu aj bgora bimči,tiniwnun aj pogoda bimči
+v2_00987,KEP,False,False,1.929,tənu atčan uldən bišin,tiniw ɲulten ačča bišin
+v2_00988,KEP,False,False,0.747,dalgaw,gawgaw
+v2_00989,KEP,False,False,0.745,kobegu,kabew
+v2_00990,KEP,False,False,0.817,otekčaan,tekčaka
+v2_00991,KEP,False,False,0.762,komkən,koŋkoŋ
+v2_00992,KEP,False,False,0.932,tarka,karkar
+v2_00993,KEP,False,False,1.158,gorən,gowrən
+v2_00994,KEP,False,False,3.584,bi olattu dalləw ilu ilešu,bi olettəwu dalləw ilušu
+v2_00995,KEP,False,False,1.696,bečusa suler,i ečiš aič oler
+v2_00996,KEP,False,False,1.287,ač dallule,ač dalləla
+v2_00997,KEP,False,False,3.188,bi ač dalləla olariwu,bi ač dalləla oleriwu
+v2_00998,KEP,False,False,3.875,bi oleriwu jak dallə nimen,bi oleriwu iak dalləw ɲiməm
+v2_00999,KEP,False,False,4.059,noŋan ajawallən aš nodla ašiw,noŋan ajawəllin ač nodla ašiw
+v2_01000,KEP,False,False,2.604,ijak nod ašiw,iak nod aši
+v2_01001,KEP,False,False,1.168,jak nodla,iak nodla
+v2_01002,KEP,False,True,2.54,in ŋia irkansu bišni,in irkanši bišni
+v2_01003,KEP,False,False,0.944,bišni,bišni
+v2_01004,KEP,False,True,2.434,minŋi bi ešni irkam,minŋi bišni irkamu
+v2_01005,KEP,False,False,2.026,bi irkalkantik bišim,bi irkalkan tik bišəm
+v2_01006,KEP,False,True,1.982,jakta bišni,iakta bišni
+v2_01007,KEP,False,False,1.497,i aš nodla,i ač nodla
+v2_01008,KEP,False,False,1.471,i jak nod bizenni,i jak nod bišenni
+v2_01009,KEP,False,False,2.864,i jak nod kla bišenno,i jak nodla bišenni
+v2_01010,KEP,False,False,1.428,i ešni nod biši,i ešni nod bišə
+v2_01011,KEP,False,False,1.798,at todla kuruške,ač nodla kuruška
+v2_01012,KEP,False,False,1.818,ešni dala kile biši,ešni dallə kileb bišə
+v2_01013,KEP,False,False,2.116,abalun abalunkar,abəl unkan abəl unkar
+v2_01014,KEP,False,False,1.682,unkan abəlčin,unkan abəlčin
+v2_01015,KEP,False,False,1.202,jakawutelle,iakawu tolle
+v2_01016,KEP,False,True,1.128,iseledden,išeleddən
+v2_01017,KEP,False,False,1.699,imann manuddən,imanna manuddən
+v2_01018,KEP,False,False,0.788,nanǯipdən,nenǯiddən
+v2_01019,KEP,False,False,0.986,gilkərən,ilkarin
+v2_01020,KEP,False,False,1.177,ektəwun,ektiwun
+v2_01021,KEP,False,False,1.575,tueš ešn dau,əšəšniš
+v2_01022,KEP,False,False,1.398,kučuw diwrin,kuču giwriwu
+v2_01023,LMP,True,False,3.325,anton meli awaddan,anton meni awaddan
+v2_01024,LMP,True,True,1.284,anton awaddan,anton awaddan
+v2_01025,LMP,False,False,1.749,anton minerin nali,anton minerin nali
+v2_01026,LMP,False,False,2.421,ašiw meli ešken,aši meni ešken
+v2_01027,LMP,False,False,2.294,tetiken menǯi emulli,etiken mendi emenin
+v2_01028,LMP,False,False,4.5,anton ulerin oi menduki,anton ulerin oji menduki
+v2_01029,LMP,False,False,1.366,bi meni ajawram,bi meni ajawran
+v2_01030,LMP,True,True,1.417,toldurillin,tog durellin
+v2_01031,LMP,True,True,1.877,okatčilkənnə,okat tilkannin
+v2_01032,LMP,False,True,4.774,kuŋan un bəriptəkən akadmər noŋman gelleǯin,kuŋan beripteken akadmar noŋman gelnedin
+v2_01033,LMP,False,False,5.661,kuŋal emnəketen selotke ejigetu ejin,kuŋan emliketen selotki eŋiŋeten oknin
+v2_01034,LMP,False,False,3.102,etiken bəririn valinki,etiken beririn valenkij
+v2_01035,LMP,False,False,2.736,bi kojačiddiwu vali,bi koječiddiwu nali
+v2_01036,LMP,False,False,4.484,anton kelmetten karin ulideen ollaw,anton kelmetten karina uliden ollaw
+v2_01037,LMP,False,True,2.359,ošal merur kojer,ašal merur kojer
+v2_01038,LMP,False,True,1.794,mačadda merur,ašal idede merur
+v2_01039,LMP,True,True,2.684,noŋan diptən olləw,noŋan deptin ollaw
+v2_01040,LMP,True,True,1.047,noŋan ǯəptin,noŋan deptin
+v2_01041,LMP,False,True,3.981,bi arəm noŋənne ikewetten ikew,bi aram noŋan ikewetten ikew
+v2_01042,LMP,False,False,4.001,noŋan iken dəkeneddəken bi turkuwettem uklešŋe,noŋan ikew ikeneddeken bi turkuwettew uklešŋe
+v2_01043,LMP,False,False,3.535,etikeɲ menmennumi ukčeneǯottem,etiken mennuni ukčeneǯotten
+v2_01044,LMP,False,False,4.275,anton taŋnin kdigaw meni,anton taŋnin knigaw meni
+v2_01045,LMP,False,False,2.512,kuŋal merduoliwu neimačidde,kuŋal merdur neimočedde
+v2_01046,LMP,False,False,4.446,bi upkučiddem angleskiu torew,bi upkučiddəm angliskiju torem
+v2_01047,LMP,False,False,2.502,bi upkučettem kuŋalbəš koladu,bi upkučottəm kuŋalbə školedu
+v2_01048,LMP,False,False,4.575,kuŋa ušim etkin oilbi bi ušičakaddam,kuŋa ušiŋettin ojəlbi bi eši čakəddəm
+v2_01049,LMP,False,False,2.021,bi čakačiddem dewennitu,bi čakəčiddəm diwinnitu
+v2_01050,LMP,False,False,4.163,ašatk ančaka sakačiddu ǯildolbəw,ašatkan čakəčiddən dildolbə
+v2_01051,LMP,False,False,2.071,bi kojačiddem urekčantekin,bi koječiddəm urekčentəki
+v2_01052,LMP,False,False,2.335,bi kojerem ŋi girkabdun,bi kojerəm ŋi girkaddən
+v2_01053,LMP,False,False,2.492,bi tiniw kojeriwu erek okattum,bi tiniw kojeriwu erew okatu
+v2_01054,LMP,False,False,4.024,tin bi geloteddəwu ŋil aɲan bakriwu,tiniw bi geletəddiwu men ŋini ɲan bakriwu
+v2_01055,LMP,False,False,8.152,kele geleddin getan skučawu ikni ɲan ordin,kuŋa geleǯiddin geleddin ekmi ɲan oddin
+v2_01056,LMP,False,False,1.814,bi geleliwun mnin,bi geleriwu men ŋini
+v2_01057,LMP,False,False,2.744,tikɲamšən bi olgičiddem ojlbi,tik ɲamšən bi olgičiddəm ojilbi
+v2_01058,MVV,False,False,4.659,matalə uretenduli gerkaaiški,mačələ urekčenduli girkavačidden
+v2_01059,MVV,False,False,3.364,matela gilakadden otorandulin,mačələ girkadden otaranduli
+v2_01060,MVV,False,False,2.801,atil ilətten otaran,mačələ ilattan otarandula
+v2_01061,MVV,False,False,4.856,bŋi bbaksriwu orom bijli,bi bakriwu orom bujla
+v2_01062,MVV,False,False,2.763,kuŋan dəš inda,kuŋa dəščin bebe
+v2_01063,MVV,False,False,1.902,bakturəwu awlan,bakriwu awlandu
+v2_01064,MVV,False,False,3.881,mina emu təgəǯiddən mstelskalu,min akmu təgəčidden očiǯakla
+v2_01065,MVV,False,False,1.777,tian očiǯakdu,bi bišim očiǯakdu
+v2_01066,MVV,False,False,2.475,kotidakrojlan imendu,očiǯak ojla imanra
+v2_01067,MVV,False,False,2.019,turkela gəščin,turkila dəščin
+v2_01068,MVV,False,False,3.124,tobor dəštin nimannala,tobor dəščin imannala
+v2_01069,MVV,False,False,2.536,tobor ik minaən,tobor tikrin imannala
+v2_01070,MVV,False,True,2.779,min bidd bukukčalan,bu biddu bukčala
+v2_01071,MVV,False,False,4.524,bi tiŋi čakačidewədəgəllitu bol,bi tiniw čakačiddiwu dewennitu bujla
+v2_01072,MVV,False,False,4.202,bi tininača naibdewun mit bejila,bi timina čaknaǯim dewennitu bujla
+v2_01073,MVV,False,False,2.34,tellilə torlen,təgli torle
+v2_01074,MVV,False,False,2.478,neni tobar pinne,neli toboru torle
+v2_01075,MVV,False,False,2.014,tedekele tekeku,tedekele takaku
+v2_01076,MVV,False,True,3.198,mle odele tenatten,moli olla tematten
+v2_01077,MVV,False,False,2.618,niməndule binni tak,imandule binni tak
+v2_01078,MVV,False,True,1.838,modurillen tal,mo durren togla
+v2_01079,MVV,False,False,3.936,pemtəŋi tiddim inŋindu,bi təgəčiddem iɲandula
+v2_01080,MVV,False,True,3.2,nola čuka tar pəgəčiče,mola čukačar təgəčidde
+v2_01081,MVV,False,False,3.823,tulle dəštin kobalan,torle dəščin kobalan
+v2_01082,MVV,False,False,2.618,doŋkadəštim torlin,doŋka dəsčin torle
+v2_01083,MVV,False,False,3.358,i dər tinin dəštaknin,bi dəščerem dəsčekle
+v2_01084,MVV,False,False,3.78,bi bištilen duləbdi deekele,bi dəsčerem dilǯi tedekele
+v2_01085,MVV,False,False,5.222,ŋin dəščin idu tedekedun,ŋin dəščin ištu tedekedu
+v2_01086,MVV,False,False,2.856,olek iwrin urek čenduk,oleg ewrin urekčenduk
+v2_01087,MVV,False,True,3.099,kuŋa tenin emkariduk,kuŋa taŋnin emkerduk
+v2_01088,MVV,False,False,5.299,kuŋakan urrin toŋerdəw ǯelətkiw,kuŋa urrin toŋerduk ǯutki
+v2_01089,MVV,False,True,3.297,maŋan ǯamača biddənnamdula,noŋan tamačidden namdula
+v2_01090,MVV,False,False,5.425,bi bəriniwr orod tannanila,bi bəririwu orom tanmarila
+v2_01091,MVV,False,True,4.723,bi ajawram udanǯitakan ilataja,bi ajawram udanǯidakan ilattaj
+v2_01092,MVV,False,False,3.078,oleg ikren telenneduk,oleg tikrin təgənmejduk
+v2_01093,MVV,False,False,6.061,noŋan ulirin ulilaw eggadu,noŋan nuririn ullew jekeduk
+v2_01094,MVV,False,False,4.604,noŋan nedin unddaw iketen,noŋan nedin ullew jekele
+v2_01095,MVV,False,True,2.74,in unniduki ɲoldin,ŋin unŋiduk ɲonnin
+v2_01096,MVV,True,True,2.761,min ɲoniwu kobalanduk,bi ɲonniwu kobalanduk
+v2_01097,MVV,False,True,3.06,ŋinun uttiken mintəkin,ŋinal ultiten minteki
+v2_01098,MVV,False,False,2.423,noŋan lennin ǯuklaj,noŋan emnin ǯuklaj
+v2_01099,SAN,False,False,3.044,tiniw mojašeǯin,tiniw molašeddin
+v2_01100,SAN,False,False,2.325,bučali upkutičiš min iŋiw,ilneǯur upkučiddəš min inŋewu
+v2_01101,SAN,False,True,4.346,bi urukaniwu kuŋani tolaški,bi urukanniwu kuŋaŋi tolaški
+v2_01102,SAN,False,False,0.781,urrəp,urrəp
+v2_01103,SAN,False,False,0.866,urdiru,urǯiru
+v2_01104,SAN,False,False,3.24,ŋan mindu banitte nŋinə,ŋin mindu bodettən
+v2_01105,SAN,False,False,1.879,amardadu ŋinbudetten,amardadu ŋin bodettən
+v2_01106,SAN,False,False,0.787,emukaniwu,emukaniwu
+v2_01107,SAN,False,False,0.788,mučuwrin,mučuwriwu
+v2_01108,SAN,False,False,1.299,titaka kemeŋe,čičika kəməŋa
+v2_01109,SAN,False,False,4.964,bargič dəgšiten taplita dəgšidden,bargič digšiten taŋatəl eveški munteki
+v2_01110,SAN,False,False,1.117,taŋaddil,taŋadil
+v2_01111,SAN,False,False,1.977,ɲurəča s ilčattem,ɲurit ilečatten
+v2_01112,SAN,False,False,2.06,oromŋal nulgədditən,orəmŋəl nulgidditen
+v2_01113,SAN,False,False,1.931,oromŋal nulbaditen,orəmŋəl nulgidditen
+v2_01114,SAN,False,False,0.687,orolkar,orəlkar
+v2_01115,SAN,False,False,2.754,min entil bəmnitən wijaktaki,min entilbu emniten ewiǯaktaki
+v2_01116,SAN,False,False,2.245,uttəden utəddən,ətuddən
+v2_01117,SAN,False,False,3.022,innun puligia utudǯin,innun poligija ətuddən
+v2_01118,SAN,False,False,0.902,minnun,minnun
+v2_01119,SAN,False,False,3.627,bi ɲonkiriw jutki debešendaji,bi ɲončiriw ǯutki ǯebəšəndaje
+v2_01120,SAN,False,False,2.762,awkəldən eniwəllij,awkaldən eniwəllie
+v2_01121,SAN,False,False,1.919,olekten eniwəllij,olekčin eniwəllie
+v2_01122,SAN,False,False,2.213,ŋanu ɲomkanin kobalam,ŋinu ɲomkannən kobalam
+v2_01123,SAN,False,False,2.583,nŋin ɲomnən kobalam,ŋin ɲomnən kobalam
+v2_01124,SAN,False,False,1.669,turaki oraduitten,toraki oratu ittən
+v2_01125,SAN,False,False,2.029,turaki turli utten,toraki turli tuttən
+v2_01126,SAN,False,False,2.331,turaki tokaru ittin,toraki tokaru ittən
+v2_01127,SAN,False,False,3.35,munnukan gunniwličamtaki ekekedeji,munnukan gunin uličanteki ekkeketei
+v2_01128,SAN,False,False,2.733,ŋin tudukanən kbolaw,ŋin tutukanin kobalam
+v2_01129,SAN,False,False,1.481,olŋič irgarin,olgič ergəriwun
+v2_01130,SAN,False,False,3.425,čandar gunin kojettaku mo ŋerdelen,čander gunin kojetteku momi erdelen
+v2_01131,SAN,False,False,2.962,bi kojattiwu ɲaɲamtaki,bi kojettiwu ɲaɲinteki
+v2_01132,SAN,False,False,5.627,i iwli ǯutki gadaji tiwtu ločawspišn,i iwli ǯutki gadajə olačaw tiwtiw
+v2_01133,SAN,False,False,3.184,gewǯip ojčiǯip tokarendul,gawǯip ojčiǯip tokaranduli
+v2_01134,SAN,False,False,5.142,i gunǯi mindu əwlikkadeli təwtəw,i gundi mindu iwli tik gadali tiwtiw
+v2_01135,SAN,False,False,6.126,elekka timina omŋarin urdaje anugattaki,əlekke timina omŋarin urdaje anawgajteki
+v2_01136,SAN,False,False,2.071,bi ttik aram anton emǯin,bi tik arəm anton emǯin
+v2_01137,SAN,False,False,1.515,noŋan bəriptin,noŋan beriptən
+v2_01138,SAN,False,False,3.955,bindu gunnir emčinni anton ileten,mindu gunǯir emǯinni anton ili eten
+v2_01139,SAN,False,False,3.306,bi inniwu tam gunejan,bi indu etem gunne
+v2_01140,SAN,False,False,2.508,tugnidu eŋemnen ɲiwta,tugənidu iŋinin ɲewte
+v2_01141,SAN,False,False,3.375,bi urriwu ɲiwtatki tugenitu,bi urriwu ɲewtetki tugənidu
+v2_01142,SAN,False,False,3.014,nelke kobalan ilin,nəlkə kobalan illin
+v2_01143,SAN,False,False,0.742,ǯebnadi,ǯebnaǯiru
+v2_01144,SAN,False,False,1.822,čanargəl dawriwun basak,čandergli dawuriwun baššaki
+v2_01145,SAN,False,False,2.741,bi ulgemniwila čannar min puktram,bi ulgimniwu ile čander min pukterewu
+v2_01146,SAN,False,False,4.482,bi ugəški kojattu mo a,bi ugəški kojettiwu
+v2_01147,SAN,False,False,3.116,bi ittəm urekčan ejdewan,bi ittim urekčən ojdewen
+v2_01148,SAN,False,False,4.32,moŋŋatan iwrin eššeki dibešendaj oratu,boŋgačan iwrin eššeki debušendaji oratu
+v2_01149,SAN,True,True,0.823,bi tikriw,bi tikriwu
+v2_01150,SAN,False,False,3.082,škoškaŋu ojrin tene kuŋan utik,koškamu ojrin temi kuŋaŋu tikrin
+v2_01151,SAN,False,True,0.971,bej dəgšen,degi digšin
+v2_01152,SAN,False,False,2.126,ŋin ŋelukanin ədejl,ŋin ŋelukanin degiw
+v2_01153,SAN,False,False,2.72,bi kuličandu kikawriw,bi kuličandu kikewriwu
+v2_01154,SAN,False,False,1.92,mindu anaritan ilkam,mindu aneritən irkam
+v2_01155,SAN,False,False,1.952,erek irka mindu onrit,erew irkam mindu aneritən
+v2_01156,SAN,False,True,1.524,ŋin təgəčiddən,ŋin tegəčiddən
+v2_01157,SAN,False,True,1.935,bi nadiwu kučuka,bi neǯiwu kučukam
+v2_01158,SAN,False,False,1.451,bi əpkučukam guǯeniw,bi kučukam guǯaniwu
+v2_01159,SAN,False,False,1.373,dəščidden,deščiddən
+v2_01160,SAN,False,False,2.403,kolečan minu kikrənu urriw,kuličan minu kikrin urrim
+v2_01161,SAN,False,False,2.253,indulitken ŋinu ɲonan,indulitkan ŋinu ɲonin
+v2_01162,SAN,False,False,2.1,indulita bi ɲomattiwu,indulitkan bi ɲomattiwu
+v2_01163,SAN,False,False,2.982,kubal andulitka biǯula iriwu ɲoni,kobalandulitkan bi ǯula iriwu ɲoniwu
+v2_01164,SAN,False,False,5.977,kobalan uillin min bin ŋinu ǯuldulan,kobalan illin min ŋinu ǯuldelen
+v2_01165,TJE,False,False,7.176,erew diplew olariten oročildu a tarai čačiwaldu,erew diplu olaritən oročildu tarawši čajčibaldu
+v2_01166,TJE,False,False,2.441,tikši aeč iču,tikəši aič ičun
+v2_01167,TJE,False,False,3.424,erew okatu sillanduk aječ isnan,erew okatu seloduk aič išnən
+v2_01168,TJE,False,False,2.63,tikaič eokattu doldarem,tik aič okatu dolderəm
+v2_01169,TJE,False,False,5.041,dipliŋu mannətan aič oleččewu,dipluŋu mannitən aič oleččiwu
+v2_01170,TJE,False,True,1.699,korodu enellin,koratu enellin
+v2_01171,TJE,True,True,2.063,min korodu enellin,min koratu enellin
+v2_01172,TJE,False,False,2.627,təkŋi korotan ajodin,tik koratən aj odən
+v2_01173,TJE,True,False,2.317,min irkamkawallitən,min irkamu kawallitən
+v2_01174,TJE,False,False,4.063,tik min irkamu kawarrin,tik min irkamu kawarrin
+v2_01175,TJE,False,False,3.081,min irkamutik eməš,min irkamu tik emir
+v2_01176,TJE,False,False,3.564,kuličan aŋatton egdəlliten,kuličan oŋaton egdellitən
+v2_01177,TJE,False,False,5.099,tikna uličan oŋatten eddeku,tik nan kuličan oŋatən egdeku
+v2_01178,TJE,False,False,2.38,bi buduli ŋamewuriwu,bi budeli iŋemewriwu
+v2_01179,TJE,False,False,2.333,bi buduli namala uriwu,bi budeli ɲamaliwriwu
+v2_01180,TJE,False,True,3.252,bi kkuŋaŋi ungal ipriwu,bi kuŋaŋi oŋaliwriwu
+v2_01181,TJE,True,True,2.218,min kuŋamu igrani,min kuŋaŋu igranin
+v2_01182,TJE,False,False,3.983,mindu gurgew jumkum burite,mindu gurgew ejumkum buritən
+v2_01183,TJE,True,True,2.217,min amu ǯurmiriten,min awmu ǯormiritən
+v2_01184,TJE,True,False,2.782,bi awmi ǯonmiri,bi awmi ǯormiwriwu
+v2_01185,TJE,False,True,2.114,min tauu i urin,min togu iwrin
+v2_01186,TJE,False,False,4.935,polina barin išačiklen gurgewčideji,polina barin išačiklan gurgewčidaji
+v2_01187,TJE,False,False,1.008,orol čar,orəlkar
+v2_01188,TJE,False,False,3.484,pal'ina menken oleteddən,polina menken oletedden
+v2_01189,TJE,False,False,4.684,palina minnun olettem čup,polina minnun oletten supu
+v2_01190,TJE,False,False,0.794,innu,innun
+v2_01191,TJE,False,False,1.771,ilan illa,ilan ijul'la
+v2_01192,TJE,False,False,1.88,arčilli mattətən,arčildəmattit
+v2_01193,TJE,False,False,3.964,bi aram anton ajawran nuiw,bi arəm anton ajawren nui
+v2_01194,TJE,False,False,4.261,bi ŋellem ǯalbu butenəlǯiš,bi ŋellem ǯalbu butenelǯir
+v2_01195,TJE,False,False,8.664,l'oša omŋarin timina urdeji onawgaatim,l'oša omŋarin timina urdei anawgajteki
+v2_01196,TJE,False,False,6.103,gerbuttemšto noŋa noŋan butteneli uten,gerbutin što noŋan butenəllin
+v2_01197,TJE,False,False,3.906,bi nunnem badudaj orondu,bi nunnem badudaj orondu
+v2_01198,TJE,False,False,5.336,bi aramle pečaw kuličan kikarin,bi arem p'et'aw kuličan kikrin
+v2_01199,TJE,False,False,3.053,bi arəm okurǯin makšim,bi arem ok urǯin maksim
+v2_01200,TJE,False,False,3.181,bi aremadi inna kuŋa,bi arəm adi inna kuŋalni
+v2_01201,TJE,True,False,3.854,bi eččiwar in emǯiŋaduš,bi ečiwu ar in emdiŋaduš
+v2_01202,TJE,True,True,4.061,bi ŋelliwu kuŋa tikčiŋadur,bi ŋelliwu kuŋa tikčiŋadun
+v2_01203,TJE,False,False,4.14,bi ǯodariwu awlandula pikedde,bi doldariwu awlandula ikedde
+v2_01204,TJE,False,False,5.212,bi ǯoldariwu awlandula kuŋal ikedden,bi doldariwu awlandula kuŋal ikedde
+v2_01205,TJE,False,False,4.714,bi kojetčiwu ašatkan koplečidden,bi kojettiwu ašatkan koplečidden
+v2_01206,TJE,False,False,5.573,bi ajawrem olettei supu memečimi,bi ajawrem olottai supu memmegčimi
+v2_01207,TJE,False,False,3.642,bi ajawriwu kilebu čakankan,bi ajawriwu kilebu čakərlkan
+v2_01208,TJE,False,True,3.995,urukaniwu kuŋabit taleška,bi urukaniwu kuŋaŋi toleški
+v2_01209,TJE,False,True,2.643,ururiwu kuŋaŋi tuleškel,ururiwu kuŋaŋi toleški
+v2_01210,TJE,False,False,2.829,emuriwu ŋinu ǯutki,bi emuriwu ŋinu ǯutki
+v2_01211,TJE,False,False,5.179,bi kuŋaw ǯutki emkeniwu,bi kuŋaw ǯutki emukaniwu
+v2_01212,TJE,False,True,2.671,ŋin ɲomkannin kobalam,ŋin ɲomkanin kobalam
+v2_01213,TJE,False,False,3.94,ŋinduli ɲonin kobalan,induli ɲonin kobalan
+v2_01214,TJE,False,False,2.967,lmu čukačal ɲoneten,ine ŋinduš čukačar ɲonitən
+v2_01215,TJE,False,False,5.677,bi kuŋaw uklešemkaniwu eug,bi kuŋaw uklešemkaniwu
+v2_01216,TJE,False,False,3.021,ekmu emnin buj ǯu očiddiwun,akmə emnin bu ǯu očiddiwun
+v2_01217,TJE,False,False,2.861,pis'mo oɲaddəwu tuŋaw minuta,pis'mow oɲaddiwu tungam minutaw
+v2_01218,TJE,False,False,2.644,tuŋal min utew koplečiddewu,tungam minutaw koplečiddiwu
+v2_01219,TJE,False,False,1.792,tog iurin,tog iwrin
+v2_01220,TJE,False,False,2.192,ou tik iwǯin,tog tik iwǯin
+v2_01221,TJE,False,False,1.538,aminačiddem,agnačiddəm
+v2_01222,TJE,False,False,3.054,bi agnəčiddem irkam,bi agnačiddəm irkam
+v2_01223,TJE,False,False,6.147,təkčimakčan nipkutten awalkan,tik čamakčan nipkuttən awankan
+v2_01224,TJE,False,True,2.338,bi nipkriwu sumka,bi nipkeriwu sumkai
+v2_01225,TJE,False,False,3.5,tig nam sumka nipkəttən,tik nan sumka nipkuttən
+v2_01226,TJE,False,True,3.024,elek nipkuttən,ilek nipkuttən
+v2_01227,TJE,False,False,2.573,bej nipkirin ǯuga,bej nipkerin duwu
+v2_01228,TJE,False,False,3.86,ǯu nuta nipkewatten,du ŋiwte nipkəwattən
+v2_01229,TJE,False,False,4.601,kučukeen kuŋadu menken teturem,kučukanu kuŋadu menken teturəm
+v2_01230,TJE,False,False,2.077,mi eteturem kuŋaw,bi teturəm kuŋaw
+v2_01231,TJE,False,True,1.877,bi eŋənniwu ǯutki,bi ŋənniwu dutki
+v2_01232,TJE,False,False,2.998,bi temčiriwu,bi teŋčiriwu
+v2_01233,TJE,False,True,1.922,ŋim ilačidden,ŋin iləčəddən
+v2_01234,TJE,False,False,4.678,bi kuŋanŋi kuličandu ilawriwu,bi kuŋaŋi kuličandu ilawriwu
+v2_01235,TJE,False,True,1.82,ŋin tegčiddən,ŋin tegčəddən
+v2_01236,TJE,False,True,3.122,bi təwukaniwu ŋiur,bi tegukaniwu ŋinu
+v2_01237,TJE,False,False,5.133,bi gindu tordule tgawriwu,bi ŋindu tordula tegewriwu
+v2_01238,TJE,False,True,6.48,bi kuŋaw stisemkaniwu,bi kuŋaw deščəšəmkaniwu

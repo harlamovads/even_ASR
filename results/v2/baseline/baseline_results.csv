@@ -1,0 +1,4 @@
+model,data,hse_CER_cyr,hse_WER_cyr,hse_CER_red,hse_WER_red,test_CER_lab,test_WER_lab,test_CER_red,test_WER_red,test_n,dev_CER_lab,dev_WER_lab,dev_CER_red,dev_WER_red,dev_n,all_CER_lab,all_WER_lab,all_CER_red,all_WER_red,all_n,minutes
+kazakova_w2vbert2_pakendorf,a23ac87e,25.52,81.76,23.66,78.63,22.95,73.75,20.65,70.05,982,24.65,77.74,21.95,72.97,257,21.91,71.63,19.58,67.56,3742,3.1
+kazakova_mms1b_pakendorf,a23ac87e,28.57,87.45,26.69,85.1,24.24,78.77,22.02,75.84,982,23.19,75.99,20.45,71.07,257,23.21,76.5,20.85,72.83,3742,3.5
+kazakova_mms1b_biblical,a23ac87e,43.32,102.75,40.71,102.16,35.51,99.01,33.52,97.92,982,34.98,100.16,32.72,99.36,257,32.68,96.19,30.62,94.65,3742,3.1
