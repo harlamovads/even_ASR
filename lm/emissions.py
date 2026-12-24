@@ -1,8 +1,8 @@
-"""Шаг 1. Прогоняем CTC-модель по клипам и сохраняем, какие буквы она слышит в каждый момент.
+"""Шаг 1. Прогоняем распознаватель по клипам и сохраняем, какие буквы он слышит в каждый момент.
 
 Дальше все эксперименты с языковой моделью идут по этому файлу, и GPU больше не нужен.
 
-    python lm/emissions.py --model model_w2vbert2_full --data even_asr_dataset --out em_w2vbert2.npz
+    python lm/emissions.py --model model_kazakova_w2vbert2_lr2e5 --data even_asr_dataset --out em.npz
 
 --model  папка модели из ноутбука дообучения или имя на Hugging Face
 --data   папка датасета (metadata.csv и clips/)
@@ -20,6 +20,29 @@ import torch
 from transformers import AutoFeatureExtractor, AutoModelForCTC
 
 
+def load_model(name):
+    """name: папка или имя на Hugging Face. Возвращает модель, подготовку звука и словарь {буква: номер}."""
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    model = AutoModelForCTC.from_pretrained(name, dtype=torch.float32).to(device).eval()
+    vocab_file = os.path.join(name, "vocab.json")
+    if not os.path.exists(vocab_file):
+        from huggingface_hub import hf_hub_download
+        vocab_file = hf_hub_download(name, "vocab.json")
+    return model, AutoFeatureExtractor.from_pretrained(name), json.load(open(vocab_file, encoding="utf-8"))
+
+
+@torch.no_grad()
+def letter_logprobs(model, fe, wavs, fp16=False):
+    """wavs: список клипов, 16 кГц моно. На каждый клип матрица: кадры x символы, логарифмы вероятностей."""
+    x = fe(wavs, sampling_rate=16000, return_tensors="pt", padding=True, return_attention_mask=True).to(model.device)
+    with torch.autocast(model.device.type, dtype=torch.float16, enabled=fp16):
+        logits = model(**x).logits
+    logp = torch.log_softmax(logits.float(), -1).cpu().numpy()
+    # длину без паддинга считаем по маске: у w2v-BERT с адаптером кадр 40 мс, у wav2vec 2.0 20 мс
+    share = x["attention_mask"].sum(1).cpu().numpy() / x["attention_mask"].shape[1]
+    return [p[: max(1, int(np.ceil(len(p) * s)))] for p, s in zip(logp, share)]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--model", required=True)
@@ -30,30 +53,15 @@ def main():
     ap.add_argument("--fp16", action="store_true", help="половинная точность: быстрее на T4")
     a = ap.parse_args()
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
-    fe = AutoFeatureExtractor.from_pretrained(a.model)
-    model = AutoModelForCTC.from_pretrained(a.model, dtype=torch.float32).to(device).eval()
-    vocab_file = os.path.join(a.model, "vocab.json")
-    if not os.path.exists(vocab_file):
-        from huggingface_hub import hf_hub_download
-        vocab_file = hf_hub_download(a.model, "vocab.json")
-    vocab = json.load(open(vocab_file, encoding="utf-8"))
-
+    model, fe, vocab = load_model(a.model)
     meta = pd.read_csv(os.path.join(a.data, "metadata.csv"))
     meta = meta[meta.split.isin(a.splits)].sort_values("duration")
     out, batch, t0 = {}, [], time.time()
 
-    @torch.no_grad()
     def flush():
         wavs = [sf.read(os.path.join(a.data, r.path), dtype="float32", always_2d=True)[0].mean(1) for r in batch]
-        x = fe(wavs, sampling_rate=16000, return_tensors="pt", padding=True, return_attention_mask=True).to(device)
-        with torch.autocast(device, dtype=torch.float16, enabled=a.fp16):
-            logits = model(**x).logits
-        logp = torch.log_softmax(logits.float(), -1).cpu().numpy()
-        # длину без паддинга считаем по маске: у w2v-BERT с адаптером кадр 40 мс, у wav2vec 2.0 20 мс
-        share = x["attention_mask"].sum(1).cpu().numpy() / x["attention_mask"].shape[1]
-        for r, p, s in zip(batch, logp, share):
-            out[r.uid] = p[: max(1, int(np.ceil(len(p) * s)))].astype(np.float16)
+        for r, p in zip(batch, letter_logprobs(model, fe, wavs, a.fp16)):
+            out[r.uid] = p.astype(np.float16)
         batch.clear()
 
     for r in meta.itertuples():

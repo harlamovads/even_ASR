@@ -1,7 +1,7 @@
 """Шаг 3. Расшифровываем клипы с языковой моделью: два числа подбираем на dev, потом один раз считаем test.
 
     pip install --no-deps pyctcdecode pygtrie
-    python lm/decode.py --emissions em_w2vbert2.npz --data even_asr_dataset --lm letters6.arpa --out w2vbert2_lm_test_predictions.csv
+    python lm/decode.py --emissions em.npz --data even_asr_dataset --lm lm/letters6.arpa --out letters_test_predictions.csv
 
 Перебирает варианты готовый декодер pyctcdecode. Он рассчитан на словные модели, поэтому каждую букву
 мы объявляем отдельным "словом", и та же программа работает с буквенной моделью.
@@ -31,6 +31,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from compare import lev
 
 BLANK, UNK = "[PAD]", "[UNK]"
+ALPHA, BETA = 0.65, 1.0  # подобраны на dev для нашей лучшей модели; для другой запустите этот скрипт и возьмите свои
 LN10 = math.log(10)
 
 
@@ -49,7 +50,7 @@ class ArpaLM(AbstractLanguageModel):
         self.n = max(map(len, self.logp))
         self.words = set(words)
         self.starts = {w[:k] for w in self.words for k in range(1, len(w) + 1)}
-        self.reset_params(1.0, 1.0)
+        self.reset_params(ALPHA, BETA)
 
     @property
     def order(self):
