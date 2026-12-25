@@ -1,7 +1,7 @@
 """Шаг 3. Расшифровываем клипы с языковой моделью: два числа подбираем на dev, потом один раз считаем test.
 
     pip install --no-deps pyctcdecode pygtrie
-    python lm/decode.py --emissions em.npz --data even_asr_dataset --lm lm/letters6.arpa --out letters_test_predictions.csv
+    python lm/decode.py --emissions em.npz --data even_asr_dataset --lm letters6.arpa --out letters_test_predictions.csv
 
 Перебирает варианты готовый декодер pyctcdecode. Он рассчитан на словные модели, поэтому каждую букву
 мы объявляем отдельным "словом", и та же программа работает с буквенной моделью.
