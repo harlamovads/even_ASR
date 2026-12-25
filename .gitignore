@@ -1,14 +1,21 @@
-# audio and archives: too heavy for git, and they are field recordings of consultants
+# audio, ELAN files and archives: too heavy for git, and they are field recordings of consultants
 *.zip
 *.wav
 *.WAV
 *.mp3
+*.flac
+*.m4a
+*.eaf
 extracted/
 even_asr_dataset/clips/
 even_asr_splits/
 # caches
 __pycache__/
 .ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
 # local working folders
 verify_work/
 even_asr_dataset*/

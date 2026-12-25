@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "even-asr"
+description = "Finds Even speech in field recordings, transcribes it and saves the result as an ELAN file"
+readme = "README.md"
+requires-python = ">=3.10"
+dynamic = ["version"]
+dependencies = [
+    "av",
+    "huggingface_hub",
+    "numpy",
+    "onnxruntime",
+    "silero-vad>=6.3",
+    "torch",
+    "tqdm",
+    "transformers>=4.56",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+even-asr = "even_asr.cli:main"
+
+[project.urls]
+Repository = "https://github.com/harlamovads/even_ASR"
+Model = "https://huggingface.co/Futyn-Maker/w2v-bert-2.0-even"
+Dataset = "https://huggingface.co/datasets/Futyn-Maker/even-asr-dataset"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+even_asr = ["data/*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "even_asr.__version__" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
